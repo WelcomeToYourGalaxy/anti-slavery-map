@@ -42,6 +42,14 @@
   .ww-note { font-size:10.5px; color:#82837a; line-height:1.5; margin-top:7px; font-style:italic; }
   .intent-phase { font-size:9.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.9px; color:var(--accent-hi); opacity:.85; margin:11px 0 5px; padding-bottom:3px; border-bottom:1px solid var(--accent-soft); }
   .intent-note { font-size:10px; color:#8f9187; line-height:1.5; margin-top:9px; font-style:italic; }
+  .ds-head { font-size:9.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.8px; color:var(--accent-hi); margin:9px 0 5px; }
+  .ds-row { font-size:10.5px; line-height:1.45; margin:2px 0; }
+  .ds-ok { color:#a9ab96; }
+  .ds-no { color:#8f9187; }
+  .ds-n { opacity:.7; }
+  .ds-fix { margin:1px 0 5px 12px; font-size:9.5px; color:#7f8177; line-height:1.4; }
+  .ds-fix code { font-size:9.5px; color:var(--accent-hi); }
+  .ds-note { font-size:9.5px; color:#7f8177; font-style:italic; line-height:1.45; margin-top:6px; }
   .no-data { color:#717782; font-style:italic; font-size:12.5px; padding:4px 0; }
   #controls { position:fixed; top:70px; right:16px; z-index:1001; background:rgba(16,24,25,0.95); border:1px solid var(--accent-soft); border-radius:10px; padding:11px 12px 12px; backdrop-filter:blur(12px); box-shadow:0 4px 22px rgba(0,0,0,0.45); width:252px; max-height:calc(100vh - 88px); overflow-y:auto; scrollbar-width:auto; }
   #controls::-webkit-scrollbar{width:5px;} #controls::-webkit-scrollbar-thumb{background:var(--accent-soft);border-radius:3px;}
@@ -449,12 +457,14 @@ body.info-open.wire-up #indexPanel{top:122px !important;}
   <div id="legBody">
   
   <label class="f-status"><input type="checkbox" id="projChk" checked> Live cases &amp; sites</label>
+  <div id="dataStatus"></div>
   <div id="bgStatus" class="facf-hint" style="display:none;margin:3px 0 6px;color:#aeb19c;"></div>
   <div id="incCount" class="facf-hint" style="margin:3px 0 6px;">Building live incidents from the wire&hellip;</div>
   <div class="proj-size">  <div class="facf-hint" style="margin:2px 0 7px;">Marker colours run <b style="color:#6fd8d0">teal</b> (smallest) → <b style="color:#a8e06a">green</b> → <b style="color:#ffd24a">gold</b> → <b style="color:#ffa53d">amber</b> → <b style="color:#ff6b4a">red</b> (largest). They are deliberately brighter than the rest of the interface so they read against satellite imagery.</div><span class="ps-lab">Severity &mdash; select any</span><span class="ps-pill on" data-ms="all">All</span><span class="ps-pill" data-ms="3">Documented <i>recorded in a named public source</i></span><span class="ps-pill" data-ms="4">Systemic <i>across a sector or region</i></span><span class="ps-pill" data-ms="5">Gravest <i>state-imposed, or a whole national industry</i></span></div><div class="proj-size proj-phase"><span class="ps-lab">Status &mdash; select any</span><span class="ps-pill on" data-ph="pre">Open <i>alleged, under investigation, unresolved</i></span><span class="ps-pill on" data-ph="post">Acted on <i>banned, prosecuted, sanctioned or remediated</i></span></div>
   <div class="proj-search"><input id="projQ" type="search" placeholder="Search cases by name, place or commodity&hellip;" autocomplete="off"><span id="projQn"></span></div>
   <div class="proj-time"><span class="ps-lab">Recency &mdash; dated sources</span><span class="pt-pill on" data-tw="0">All ages</span><span class="pt-pill" data-tw="30">&le;30d</span><span class="pt-pill" data-tw="90">&le;90d</span><span class="pt-pill" data-tw="180">&le;6mo</span><span class="pt-pill" data-tw="365">&le;1yr</span><label class="pt-und"><input type="checkbox" id="pjUndated" checked> Include undated</label></div><div class="lp-detail collapsed"><div class="lp-detail-head" onclick="this.parentNode.classList.toggle('collapsed')"><span class="lp-car">&#9662;</span> Where this data comes from &amp; what's not (yet) in it</div><div class="lp-detail-body">
-<b class="hl-sec">Two kinds of dot, and where each comes from</b><br>
+<b class="hl-sec">If the map looks thin, check the data-layer list in the key</b><br>
+Every layer here lives in a separate file that a harvester writes. A layer that is not present is <b>a file that has not been harvested yet, not an absence of data in the world</b> — and the list under the map key says which is which, with the command that produces each one. Three of them cannot run entirely unattended, and it is worth knowing which before waiting on them: <b>brick kilns</b> (62,671 GPS points) need a one-off extraction from HuggingFace; <b>Brazil’s municipality rescues</b> need the Observatório’s own export, because it is a dashboard rather than an API; and <b>Open Supply Hub</b> needs a free API token. The rest run on their own.<br><br><b class="hl-sec">Two kinds of dot, and where each comes from</b><br>
 The dots are two different things and should not be read as one. <b>Live incidents</b> are press reports — a raid, a rescue, a charge, a conviction, a death, an inspection finding — built in your browser this session from the news wire, filtered to reported events rather than analysis or a report launch, and placed at a country or region centroid because no feed in this field carries coordinates. Every one is a hollow ring for that reason, and a news report is not a finding by any authority: open the article before relying on it. <b>Determinations</b> are the separate, hand-entered set of published government findings — import bans, national employer blacklists, listed goods — which are citable as they stand.<br><br>The wire itself has two paths, and the count under the layer checkbox says which one is in use rather than leaving you to guess. If <code>wire.json</code> has been built by <code>harvest_wire.py</code> and deployed alongside this file, it is used: country and region are tagged once at harvest time against the full country list, over a 30-day window, in six languages. If it is absent, the browser pulls the same feeds live through a public RSS-to-JSON bridge instead — slower, dependent on a third party, country-level only, and a shorter window.<br><br>One thing to carry through all of it: <b>an absence of dots over a country means these feeds do not report there.</b> Coverage tracks journalism, inspectorates and courts, not the distribution of the harm. The blank areas are frequently the ones to worry about most.<br><br><b class="hl-sec">Read this before you trust a dot</b><br>
     <b>The case layer does not ship with this build.</b> The engine reads its dots from a <code>projects.json</code> file that is harvested separately, and that harvester has not been run for this subject yet. What you are looking at right now is a small hand-entered seed set, described below. Saying so plainly is the point: an empty layer is honest, a fabricated one is not.<br><br>
     <b class="hl-sec">What the seed set is</b><br>
@@ -1122,6 +1132,70 @@ function gmsdHTML(country){
     return s;
   }catch(e){ return ''; }
 }
+
+
+/* ---- data layer status ------------------------------------------------
+   What loaded, what did not, and what to do about it. */
+var DATA_LAYERS = [
+  {f:'projects.json', label:'Determinations (customs orders, listed goods)',
+   cmd:'python3 harvest_determinations.py', needs:''},
+  {f:'cases.json', label:'Identified cases by country (CTDC)',
+   cmd:'python3 harvest_cases.py',
+   needs:'CTDC blocks some automated requests. If it fails, download the Global Synthetic Dataset CSV and commit it to data/ (any filename containing "ctdc").'},
+  {f:'prevalence.json', label:'Prevalence estimates (Walk Free)',
+   cmd:'python3 harvest_scale.py --prevalence',
+   needs:'Published as a spreadsheet with no stable URL. If it fails, download the country data and commit it to data/ (filename containing "gsi").'},
+  {f:'points.json', label:'Point data \u2014 mining sites, kilns, facilities',
+   cmd:'python3 harvest_points.py --ipis',
+   needs:'IPIS is the only part that runs unattended. Brick kilns need a one-off HuggingFace extraction (the script prints the command). Open Supply Hub needs a free API token passed with --token.'},
+  {f:'bulk.json', label:'Brazil rescues, UNODC detections, IUU vessels',
+   cmd:'python3 harvest_bulk.py --all',
+   needs:'IUU runs unattended. Brazil needs the Observat\u00f3rio municipality export committed to data/ (filename containing "resgat"); UNODC needs its country table exported to data/ (filename containing "glotip").'},
+  {f:'directory.json', label:'Service providers (Global Modern Slavery Directory)',
+   cmd:'python3 harvest_scale.py --directory',
+   needs:'The GMSD front-end is a JS app; if no endpoint responds the script says how to find it.'},
+  {f:'wire.json', label:'News wire (drives the live incident dots)',
+   cmd:'python3 harvest_wire.py --days 30',
+   needs:'Runs unattended. Without it the map pulls feeds live in your browser instead, which is slower and country-level only.'}
+];
+window.DATA_STATUS = {};
+function noteData(file, ok, n, why){
+  window.DATA_STATUS[file] = {ok:!!ok, n:n||0, why:why||''};
+  try{ renderDataStatus(); }catch(e){}
+}
+function renderDataStatus(){
+  var el = document.getElementById('dataStatus'); if(!el) return;
+  var rows='', missing=0, loaded=0, total=0;
+  DATA_LAYERS.forEach(function(L){
+    var s = window.DATA_STATUS[L.f];
+    if(s && s.ok){
+      loaded++; total += s.n;
+      rows += '<div class="ds-row ds-ok"><b>\u2713</b> '+_esc(L.label)+
+              ' <span class="ds-n">'+s.n.toLocaleString()+'</span></div>';
+    } else if(s){
+      missing++;
+      rows += '<div class="ds-row ds-no"><b>\u2014</b> '+_esc(L.label)+
+              '<div class="ds-fix"><code>'+_esc(L.cmd)+'</code>'+
+              (L.needs?('<br>'+_esc(L.needs)):'')+'</div></div>';
+    }
+  });
+  el.innerHTML = '<div class="ds-head">Data layers &mdash; '+loaded+' loaded, '+
+    missing+' not present'+(total?(' &middot; '+total.toLocaleString()+' records'):'')+
+    '</div>'+rows+
+    (missing?'<div class="ds-note">A layer that is not present is a file that has not been '+
+      'harvested yet, not an absence of data in the world. Run the command shown, from the '+
+      'repository, and commit the file it writes.</div>':'');
+}
+window.dataDiag = function(){
+  var out = {};
+  DATA_LAYERS.forEach(function(L){
+    var s = window.DATA_STATUS[L.f] || {};
+    out[L.f] = {loaded: !!s.ok, records: s.n || 0, reason: s.why || (s.ok?'':'not checked yet')};
+  });
+  out['dots on map'] = ((typeof pjData!=='undefined' && pjData && pjData.projects)||[]).length;
+  console.table ? console.table(out) : console.log(out);
+  return out;
+};
 
 function directoryHTML(country){
   var c = country ? String(country) : '';
@@ -3299,25 +3373,32 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
            cases.json cannot take the determinations down with it. */
         pjData=_pjPlaceByISO(d);
         pjRender();
+        noteData('projects.json',true,((pjData&&pjData.projects)||[]).length,'');
         /* Three optional side files, each loaded independently so one failing
            cannot take the others down. cases.json = detection, prevalence.json
            = modelled estimate, and they are NEVER merged into one number. */
         ['cases.json','prevalence.json','points.json','bulk.json'].forEach(function(fn){
           fetch(fn,{cache:'no-store'})
             .then(function(r){ return r.ok?r.json():null; })
+            /* Fall back to the copy bundled into this file by bundle.py, so a
+               single self-contained HTML works with no side files at all —
+               while a real file on disk still wins, because it is newer. */
+            .then(function(j){ return j || (window.__BUNDLED && window.__BUNDLED[fn]) || null; })
             .then(function(cd){
-              if(!cd||!cd.projects||!cd.projects.length) return;
+              if(!cd||!cd.projects||!cd.projects.length){ noteData(fn,false,0,'absent or empty'); return; }
               var mg=_pjPlaceByISO({projects:cd.projects});
+              noteData(fn,true,(mg.projects||[]).length,'');
               pjData.projects=(pjData.projects||[]).concat(mg.projects||[]);
               pjRender();
               try{ console.log('['+fn+']',(mg.projects||[]).length,'records merged'); }catch(e){}
-            }).catch(function(){});
+            }).catch(function(e){ noteData(fn,false,0,String(e).slice(0,80)); });
         });
         /* the copied service directory, folded into the country lists */
         fetch('directory.json',{cache:'no-store'})
           .then(function(r){ return r.ok?r.json():null; })
+          .then(function(j){ return j || (window.__BUNDLED && window.__BUNDLED['directory.json']) || null; })
           .then(function(dj){
-            if(!dj||!dj.providers||!dj.providers.length) return;
+            if(!dj||!dj.providers||!dj.providers.length){ noteData('directory.json',false,0,'absent or empty'); return; }
             var stale=false;
             try{ stale=(Date.now()-new Date(dj.synced).getTime())>90*864e5; }catch(e){}
             window.GMSD={synced:dj.synced,stale:stale,byIso:{}};
@@ -3327,7 +3408,8 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
             });
             try{ console.log('[directory]',dj.providers.length,'providers, synced',dj.synced,
               stale?'(STALE \u2014 re-run harvest_scale.py --directory)':''); }catch(e){}
-          }).catch(function(){});
+            noteData('directory.json',true,dj.providers.length,'');
+          }).catch(function(e){ noteData('directory.json',false,0,String(e).slice(0,80)); });
         fetch('__unused__',{cache:'no-store'})
           .then(function(r){ return r.ok?r.json():null; })
           .then(function(cd){
@@ -3349,11 +3431,19 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
            drew the 18 records that happen to have explicit lat/lng and looked
            almost empty, which is exactly the "only about 20 dots" symptom, and
            it only showed up when projects.json was absent. */
+        var emb = window.__BUNDLED && window.__BUNDLED['projects.json'];
+        if(emb && emb.projects && emb.projects.length){
+          pjData=_pjPlaceByISO({projects:emb.projects.slice()});
+          pjRender();
+          noteData('projects.json',true,((pjData&&pjData.projects)||[]).length,'from the copy bundled into this file');
+          return;
+        }
         if(window&&window.console)console.warn('projects.json not found; using the '+
           ((PJ_SEED&&PJ_SEED.projects&&PJ_SEED.projects.length)||0)+
           '-record seed set baked into this file. Run the harvesters for the full layer.',err);
         pjData=_pjPlaceByISO({projects:((PJ_SEED&&PJ_SEED.projects)||[]).slice()});
         pjRender();
+        noteData('projects.json',false,0,'not harvested \u2014 showing the seed set baked into index.html');
       });
   }
   function pjShow(){ pjOn=true; if(!pjData){pjLoad();} else { if(!_projLayer){_projLayer=new ProjectLayer();} if(!map.hasLayer(_projLayer))_projLayer.addTo(map); _projLayer.redraw(); } var b=document.getElementById('projChk'); if(b)b.checked=true; }
