@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-05T09:07:08.409723+00:00",
+ "generated": "2026-08-05T14:38:24.978442+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -10697,8 +10697,8 @@
    "name": "Fórum da Comarca de Patrocínio Paulista",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -20.6438166,
-   "lng": -47.2801155,
+   "lat": -20.643893,
+   "lng": -47.2802424,
    "country": "",
    "url": "https://www.openstreetmap.org/node/810248921",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -122451,16 +122451,6 @@
    "lng": 70.4842155,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12060393948",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "牛栏山人民法庭",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 40.208533,
-   "lng": 116.6451292,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/12060837562",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -276727,8 +276717,8 @@
    "name": "河南省漯河市人民检察院",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 33.6041452,
-   "lng": 114.0122059,
+   "lat": 33.6042659,
+   "lng": 114.0122208,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1003525771",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -278417,8 +278407,8 @@
    "name": "Grant County Courthouse",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 42.0002052,
-   "lng": -101.7606577,
+   "lat": 42.0002049,
+   "lng": -101.7606581,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1026533987",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -309941,6 +309931,16 @@
    "lng": 49.9825158,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1547397865",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "顺义区人民法院牛栏山人民法庭",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 40.2070159,
+   "lng": 116.6462403,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1547465443",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -494114,6 +494114,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.5089512,
+   "lng": 114.0739252,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/1492216223",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "Zoll Kreuzlingen-Autobahn",
    "k": "bd",
    "type": "Border / customs post",
@@ -528291,6 +528301,16 @@
    "lng": 114.0739637,
    "country": "",
    "url": "https://www.openstreetmap.org/node/5948648292",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.5089921,
+   "lng": 114.0739909,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/5948648299",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -566254,6 +566274,66 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 25.8965837,
+   "lng": -97.4980296,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074407171",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 25.8918591,
+   "lng": -97.5044872,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074441125",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.5094905,
+   "lng": 114.074465,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074843442",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.5095233,
+   "lng": 114.0745281,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074843443",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.509584,
+   "lng": 114.0746021,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074843444",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.5097849,
+   "lng": 114.0748497,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074843445",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "گمرک مرزی آستارا",
    "k": "bd",
    "type": "Border / customs post",
@@ -572101,16 +572181,6 @@
    "lng": 114.2220408,
    "country": "",
    "url": "https://www.openstreetmap.org/way/558254264",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "落馬洲管制站 Lok Ma Chau Control Point",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 22.5110625,
-   "lng": 114.0747205,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/558261022",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
