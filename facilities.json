@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-08T01:51:54.918652+00:00",
+ "generated": "2026-08-08T07:22:19.870910+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -42804,6 +42804,26 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Justiça Eleitoral Barracão-PR",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -26.2380301,
+   "lng": -53.6295316,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/3776515162",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Fórum da Comarca de Barracão-PR",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -26.2387711,
+   "lng": -53.6293653,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/3776515173",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Juzgado de Paz",
    "k": "ch",
    "type": "Courthouse",
@@ -58407,8 +58427,8 @@
    "name": "Tigaon Hall of Justice",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 13.6357468,
-   "lng": 123.4949897,
+   "lat": 13.6357025,
+   "lng": 123.4950031,
    "country": "",
    "url": "https://www.openstreetmap.org/node/4646616891",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -225364,7 +225384,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Forum da Comarca",
+   "name": "Fórum da Comarca",
    "k": "ch",
    "type": "Courthouse",
    "lat": -26.734165,
@@ -310021,6 +310041,16 @@
    "lng": -87.8918584,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1548015534",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "县人民法院",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 31.4146286,
+   "lng": 116.3463264,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1548051824",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -581931,6 +581961,16 @@
    "lng": -76.5106009,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1547943346",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 43.4125739,
+   "lng": 40.8317517,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1548040549",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   }
  ]
