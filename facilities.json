@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-08T19:03:48.097814+00:00",
+ "generated": "2026-08-09T01:43:42.928042+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -7247,8 +7247,8 @@
    "name": "Perry County's First Courthouse",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 39.8072522,
-   "lng": -82.299664,
+   "lat": 39.8072742,
+   "lng": -82.2996894,
    "country": "",
    "url": "https://www.openstreetmap.org/node/368152136",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -143521,6 +143521,16 @@
    "lng": 47.9010508,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14080512037",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Судебный участок мирового судьи № 170 района Куркино",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 55.8930507,
+   "lng": 37.3934282,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14080827734",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -449697,8 +449707,8 @@
    "name": "Lebanese Embassy",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 8.465062,
-   "lng": -13.2695566,
+   "lat": 8.4650792,
+   "lng": -13.2695438,
    "country": "LB",
    "url": "https://www.openstreetmap.org/way/306985089",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -571371,16 +571381,6 @@
    "lng": 46.0431674,
    "country": "",
    "url": "https://www.openstreetmap.org/way/479046811",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Памежны пункт Грыгораўшчына",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 55.8210739,
-   "lng": 27.632767,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/479896373",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
