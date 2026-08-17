@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-17T04:02:08.066235+00:00",
+ "generated": "2026-08-17T06:58:53.841181+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -168947,9 +168947,9 @@
    "name": "Verwaltungsgericht Ansbach",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 49.3012892,
-   "lng": 10.5765205,
-   "country": "DE",
+   "lat": 49.3012901,
+   "lng": 10.5765153,
+   "country": "",
    "url": "https://www.openstreetmap.org/way/150101717",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
