@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-18T01:22:51.184182+00:00",
+ "generated": "2026-08-18T07:01:03.958375+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -116411,6 +116411,16 @@
    "lng": -84.9368142,
    "country": "",
    "url": "https://www.openstreetmap.org/node/11182205803",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Hall of Justice",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 8.4864549,
+   "lng": 123.7979528,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/11182469837",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -274838,7 +274848,7 @@
    "k": "ch",
    "type": "Courthouse",
    "lat": 32.1715095,
-   "lng": 115.6323173,
+   "lng": 115.6323172,
    "country": "",
    "url": "https://www.openstreetmap.org/way/971215357",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
