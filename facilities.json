@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-20T01:22:48.465254+00:00",
+ "generated": "2026-08-20T07:10:50.166338+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -143781,6 +143781,16 @@
    "lng": 107.5612037,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14105007918",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Balmain Court House",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -33.8566084,
+   "lng": 151.1774124,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14106904472",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
