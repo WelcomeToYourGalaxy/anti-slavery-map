@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-22T12:59:29.093573+00:00",
+ "generated": "2026-08-22T19:04:56.467189+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -143814,6 +143814,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Jedonya Courts",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -1.0417851,
+   "lng": 34.4739911,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14113086901",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -157837,8 +157847,8 @@
    "name": "Октябрьский районный суд",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 51.2385482,
-   "lng": 58.4680706,
+   "lat": 51.2385584,
+   "lng": 58.4680117,
    "country": "",
    "url": "https://www.openstreetmap.org/way/95617729",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -201531,6 +201541,16 @@
    "lng": 33.3125895,
    "country": "",
    "url": "https://www.openstreetmap.org/way/311500160",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Judecătoria Vișeu de Sus",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 47.7080241,
+   "lng": 24.4310834,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/311508792",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -264241,6 +264261,16 @@
    "lng": 50.7675053,
    "country": "",
    "url": "https://www.openstreetmap.org/way/813057507",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Fiscalía de la Nación",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -13.9213474,
+   "lng": -71.6813923,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/813101209",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -425697,8 +425727,8 @@
    "name": "British High Commission",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 8.4718594,
-   "lng": -13.2708848,
+   "lat": 8.471858,
+   "lng": -13.2708736,
    "country": "GB",
    "url": "https://www.openstreetmap.org/way/33300487",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -450277,8 +450307,8 @@
    "name": "Embassy of Ireland",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 8.4718349,
-   "lng": -13.2715284,
+   "lat": 8.4718249,
+   "lng": -13.2715567,
    "country": "IE",
    "url": "https://www.openstreetmap.org/way/306914809",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -450287,8 +450317,8 @@
    "name": "Embassy of the Republic of Liberia",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 8.4712951,
-   "lng": -13.2701434,
+   "lat": 8.4712691,
+   "lng": -13.2701528,
    "country": "LR",
    "url": "https://www.openstreetmap.org/way/306914810",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
