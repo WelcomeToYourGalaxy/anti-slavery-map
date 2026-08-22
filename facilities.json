@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-22T01:12:22.101614+00:00",
+ "generated": "2026-08-22T07:01:26.180224+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -310621,6 +310621,16 @@
    "lng": 124.1447112,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1551226587",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "新站人民法庭",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 43.8432083,
+   "lng": 127.3239741,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1551438796",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
