@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-22T07:01:26.180224+00:00",
+ "generated": "2026-08-22T12:59:29.093573+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -34461,6 +34461,16 @@
    "lng": 2.1457954,
    "country": "",
    "url": "https://www.openstreetmap.org/node/2985719263",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Pengadilan Negeri Sanggau",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 0.1223302,
+   "lng": 110.593164,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/2987493424",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -183287,8 +183297,8 @@
    "name": "Kelmės rajono apylinkės teismas",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 55.6289594,
-   "lng": 22.9304108,
+   "lat": 55.628949,
+   "lng": 22.9304081,
    "country": "",
    "url": "https://www.openstreetmap.org/way/220317515",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -200467,8 +200477,8 @@
    "name": "Courthouse",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 8.4870104,
-   "lng": -13.2411954,
+   "lat": 8.4870332,
+   "lng": -13.2411806,
    "country": "",
    "url": "https://www.openstreetmap.org/way/307308343",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -420089,7 +420099,7 @@
    "type": "Embassy / consulate",
    "lat": 54.571518,
    "lng": -5.9437458,
-   "country": "USA",
+   "country": "US",
    "url": "https://www.openstreetmap.org/node/13198835402",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
@@ -424021,6 +424031,16 @@
    "lng": 4.8634149,
    "country": "FR",
    "url": "https://www.openstreetmap.org/node/14109459027",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Embassy / consulate",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 46.0081783,
+   "lng": 8.9509339,
+   "country": "PT",
+   "url": "https://www.openstreetmap.org/node/14111807919",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
