@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-23T01:28:56.636889+00:00",
+ "generated": "2026-08-23T07:09:55.283074+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -143824,6 +143824,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "North Augusta Municipal Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 33.5048113,
+   "lng": -81.9636078,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14113979923",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -180727,8 +180737,8 @@
    "name": "Saskatchewan Provincial Court Office",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 49.1390887,
-   "lng": -102.9924161,
+   "lat": 49.1390794,
+   "lng": -102.9923795,
    "country": "",
    "url": "https://www.openstreetmap.org/way/207242791",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -305114,16 +305124,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "North Augusta Municipal Court",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 33.5046415,
-   "lng": -81.9636481,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1435998272",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "Tamkuhi Tehsil Parisar",
    "k": "ch",
    "type": "Courthouse",
@@ -310671,6 +310671,16 @@
    "lng": 127.3239741,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1551438796",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Fiscalía de la Nación",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -13.2745946,
+   "lng": -75.314809,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1551654928",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -576131,16 +576141,6 @@
    "lng": 39.8405425,
    "country": "",
    "url": "https://www.openstreetmap.org/way/896568201",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 52.6303286,
-   "lng": 39.5400875,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/897973998",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
