@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-22T19:04:56.467189+00:00",
+ "generated": "2026-08-23T01:28:56.636889+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -34467,8 +34467,8 @@
    "name": "Pengadilan Negeri Sanggau",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 0.1223302,
-   "lng": 110.593164,
+   "lat": 0.1225597,
+   "lng": 110.5930501,
    "country": "",
    "url": "https://www.openstreetmap.org/node/2987493424",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -143947,8 +143947,8 @@
    "name": "High Court of Australia",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -35.2989867,
-   "lng": 149.1357249,
+   "lat": -35.2989594,
+   "lng": 149.1357198,
    "country": "",
    "url": "https://www.openstreetmap.org/way/16188973",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -204944,7 +204944,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tribunal",
+   "name": "Courthouse",
    "k": "ch",
    "type": "Courthouse",
    "lat": 36.8128074,
