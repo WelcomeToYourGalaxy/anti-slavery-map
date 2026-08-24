@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-24T12:56:27.580558+00:00",
+ "generated": "2026-08-24T19:02:01.866300+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -337884,7 +337884,7 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Veľvyslanectvo Zvrchovaného rádu Maltézskych rytierov",
+   "name": "Veľvyslanectvo Zvrchovaného maltézskeho rádu",
    "k": "dp",
    "type": "Embassy / consulate",
    "lat": 48.143473,
@@ -408181,16 +408181,6 @@
    "lng": 27.5866458,
    "country": "BR",
    "url": "https://www.openstreetmap.org/node/12031310767",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
-   "name": "Embassy of India",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 41.3260034,
-   "lng": 69.3105418,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/12032681607",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
