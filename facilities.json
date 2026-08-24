@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-24T04:50:22.282861+00:00",
+ "generated": "2026-08-24T07:01:07.276983+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -203224,7 +203224,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "kantor pengadilan",
+   "name": "Pengadilan Negeri Polewali Kelas IB",
    "k": "ch",
    "type": "Courthouse",
    "lat": -3.4139754,
@@ -310791,6 +310791,16 @@
    "lng": -92.7549642,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1551839383",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "高要区人民法院禄步人民法庭",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 23.1798043,
+   "lng": 112.2872541,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1551932002",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
