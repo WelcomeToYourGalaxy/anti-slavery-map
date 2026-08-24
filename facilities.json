@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-23T18:51:47.175345+00:00",
+ "generated": "2026-08-24T02:02:06.330486+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -2941,16 +2941,6 @@
    "lng": -96.2517076,
    "country": "",
    "url": "https://www.openstreetmap.org/node/367059023",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Dodge County Courthouse",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 44.0682748,
-   "lng": -92.7550379,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/367059027",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -99614,16 +99604,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "天津市河西区人民法院",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 39.10246,
-   "lng": 117.2070063,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/8456870941",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "مديرية تنفيذ الكوفة",
    "k": "ch",
    "type": "Courthouse",
@@ -143831,6 +143811,56 @@
    "lng": -81.9636078,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14113979923",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Aiken Summary Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 33.5824537,
+   "lng": -81.7276946,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14116305929",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "New Ellenton Summary Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 33.3890027,
+   "lng": -81.7138544,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14116305930",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "North Augusta Summary Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 33.5392641,
+   "lng": -81.9418998,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14116312755",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Juzgado de paz",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -39.1876283,
+   "lng": -65.9567619,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14116551038",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Island County Superior Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 48.217424,
+   "lng": -122.6846548,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14117868618",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -215194,16 +215224,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Island County Courthouse",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 48.2173603,
-   "lng": -122.6846312,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/386270353",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "محكمة السعدية",
    "k": "ch",
    "type": "Courthouse",
@@ -270777,8 +270797,8 @@
    "name": "天津市河西区人民法院",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 39.1024556,
-   "lng": 117.2071121,
+   "lat": 39.1024557,
+   "lng": 117.2071074,
    "country": "",
    "url": "https://www.openstreetmap.org/way/910757461",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -271781,6 +271801,16 @@
    "lng": 14.4259283,
    "country": "",
    "url": "https://www.openstreetmap.org/way/927253766",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Aiken County Traffic Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 33.5588986,
+   "lng": -81.7227637,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/927684885",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -305254,6 +305284,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Midland Valley Summary Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 33.5239152,
+   "lng": -81.8474462,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1442954845",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Superior Court of California, Sutter County",
    "k": "ch",
    "type": "Courthouse",
@@ -310691,6 +310731,36 @@
    "lng": 118.5816009,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1551772282",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Monetta Summary Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 33.7641972,
+   "lng": -81.5438266,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1551811524",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Juzgado Mixto / Investigación Preparatoria de Huaytará",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -13.6048122,
+   "lng": -75.3531067,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1551818577",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Dodge County Courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 44.0683796,
+   "lng": -92.7549642,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1551839383",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -424081,6 +424151,16 @@
    "lng": 8.9509339,
    "country": "PT",
    "url": "https://www.openstreetmap.org/node/14111807919",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Consulatul Republicii Moldova",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 47.1899067,
+   "lng": 27.5606221,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14117914201",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
