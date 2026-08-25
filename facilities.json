@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-25T01:21:57.894817+00:00",
+ "generated": "2026-08-25T07:14:34.622277+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -268667,8 +268667,8 @@
    "name": "Tribunal de grande instance",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 17.9251737,
-   "lng": 19.1032629,
+   "lat": 17.9251982,
+   "lng": 19.1032372,
    "country": "",
    "url": "https://www.openstreetmap.org/way/884320973",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
