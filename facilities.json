@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-24T19:02:01.866300+00:00",
+ "generated": "2026-08-25T01:21:57.894817+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -71004,11 +71004,11 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Poder Judicial",
+   "name": "Poder Judicial - Sede Jirón Chavinillo",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -9.8589052,
-   "lng": -76.6088465,
+   "lat": -9.8588998,
+   "lng": -76.608836,
    "country": "",
    "url": "https://www.openstreetmap.org/node/5353551921",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -89611,16 +89611,6 @@
    "lng": 44.9352637,
    "country": "",
    "url": "https://www.openstreetmap.org/node/6871899939",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Poder Judicial Lauricocha",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": -10.0754773,
-   "lng": -76.6321995,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/6874282285",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -111884,13 +111874,13 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "CSJ Sede Puerto Inca",
+   "name": "Poder Judicial - División Médico Legal",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -9.3807364,
-   "lng": -74.9668926,
+   "lat": -9.3805656,
+   "lng": -74.9666618,
    "country": "",
-   "url": "https://www.openstreetmap.org/node/10559727066",
+   "url": "https://www.openstreetmap.org/node/10559727064",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -124167,8 +124157,8 @@
    "name": "1ªVara Cível e de Família de Santo Amaro da Imperatriz",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -27.6859934,
-   "lng": -48.7787059,
+   "lat": -27.6860635,
+   "lng": -48.7786922,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12310174024",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -310794,6 +310784,26 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Poder Judicial - Sede Puerto Inca",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -9.3807391,
+   "lng": -74.9668942,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1552129607",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Poder Judicial - Sede Lauricocha",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -10.0754554,
+   "lng": -76.6320772,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1552136579",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Delegation of the European Commission in South Africa",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -456487,8 +456497,8 @@
    "name": "Конзулат НР Кине",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 44.7912927,
-   "lng": 20.4387009,
+   "lat": 44.791291,
+   "lng": 20.4387371,
    "country": "CN",
    "url": "https://www.openstreetmap.org/way/400109796",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -562674,7 +562684,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Border / customs post",
+   "name": "Eurostar Departures",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 51.5309229,
@@ -567341,6 +567351,16 @@
    "lng": 27.9614305,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14107105165",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Eurostar Premier",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 51.5311201,
+   "lng": -0.125359,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14120966548",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
