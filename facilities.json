@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-25T18:49:58.912927+00:00",
+ "generated": "2026-08-26T01:38:52.266319+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -143884,6 +143884,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Tribunal de Faltas N°2",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -41.1305129,
+   "lng": -71.2720407,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14123967885",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -174157,8 +174167,8 @@
    "name": "Douglas County Judicial and Law Enforcement Center",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 38.9633736,
-   "lng": -95.234366,
+   "lat": 38.9632234,
+   "lng": -95.2343208,
    "country": "",
    "url": "https://www.openstreetmap.org/way/174710510",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -358047,8 +358057,8 @@
    "name": "Embajada de Corea del Sur",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 12.1135337,
-   "lng": -86.2654327,
+   "lat": 12.1135787,
+   "lng": -86.2655564,
    "country": "KR",
    "url": "https://www.openstreetmap.org/node/5370981223",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -424211,6 +424221,16 @@
    "lng": 14.2996574,
    "country": "SK",
    "url": "https://www.openstreetmap.org/node/14122942587",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "JICC: Japan Information & Culture Center, Embassy of Japan",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 38.904515,
+   "lng": -77.0419359,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14123863702",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -582941,6 +582961,16 @@
    "lng": -62.5230311,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1550425859",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 19.8952988,
+   "lng": -70.9597792,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1552375981",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   }
  ]
