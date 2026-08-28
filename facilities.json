@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-28T09:25:18.760034+00:00",
+ "generated": "2026-08-28T21:59:40.670806+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -102604,6 +102604,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "The Hoonah Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 58.1095464,
+   "lng": -135.4454269,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/9015338567",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Courthouse",
    "k": "ch",
    "type": "Courthouse",
@@ -143914,6 +143924,26 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Fórum Bel. Sandoval de Cerqueira Santos",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -11.4287424,
+   "lng": -40.5953013,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14132053036",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "韶关市曲江区人民法院",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 24.6885548,
+   "lng": 113.6053021,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14132128291",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -159097,8 +159127,8 @@
    "name": "Tribunal da Comarca de Melgaço",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 42.112752,
-   "lng": -8.2587428,
+   "lat": 42.1127671,
+   "lng": -8.2587764,
    "country": "",
    "url": "https://www.openstreetmap.org/way/100059236",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -200317,8 +200347,8 @@
    "name": "Geauga County Courthouse",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 41.5828279,
-   "lng": -81.2033433,
+   "lat": 41.58299,
+   "lng": -81.2032691,
    "country": "",
    "url": "https://www.openstreetmap.org/way/305649788",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -214501,6 +214531,16 @@
    "lng": -84.0638076,
    "country": "",
    "url": "https://www.openstreetmap.org/way/381133528",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Specialized Commercial Crime Court Centre",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -33.9332773,
+   "lng": 25.6040939,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/381195402",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -417157,8 +417197,8 @@
    "name": "Consulate of the United States in Nuuk",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 64.1747314,
-   "lng": -51.7380993,
+   "lat": 64.1746395,
+   "lng": -51.737776,
    "country": "US",
    "url": "https://www.openstreetmap.org/node/12668737534",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -423047,8 +423087,8 @@
    "name": "Consulado Honorario de Eslovenia",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": -33.4062922,
-   "lng": -70.5729173,
+   "lat": -33.4063518,
+   "lng": -70.5728924,
    "country": "SI",
    "url": "https://www.openstreetmap.org/node/13767218859",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -424351,6 +424391,16 @@
    "lng": 14.5056759,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14129575422",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Azerbaïdjan",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 48.8566421,
+   "lng": 2.2939614,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14131026177",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -446207,8 +446257,8 @@
    "name": "Islands Generalkonsulat",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 64.1792631,
-   "lng": -51.7431915,
+   "lat": 64.1792632,
+   "lng": -51.7431499,
    "country": "IS",
    "url": "https://www.openstreetmap.org/way/256786457",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -567521,6 +567571,16 @@
    "lng": 9.669529,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14121864037",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 43.5698289,
+   "lng": 40.1114499,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14131425098",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
