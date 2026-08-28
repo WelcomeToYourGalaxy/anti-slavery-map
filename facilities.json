@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-27T22:13:37.996805+00:00",
+ "generated": "2026-08-28T09:25:18.760034+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -143904,6 +143904,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "浈江区司法局",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 24.8202775,
+   "lng": 113.6353881,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14130480657",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -166197,8 +166207,8 @@
    "name": "Shelby County Courthouse",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 40.2850196,
-   "lng": -84.1557672,
+   "lat": 40.285022,
+   "lng": -84.1558351,
    "country": "US",
    "url": "https://www.openstreetmap.org/way/133567325",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -310857,8 +310867,8 @@
    "name": "District & Session Court Kohlu",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 29.8952526,
-   "lng": 69.2388702,
+   "lat": 29.8952852,
+   "lng": 69.2388005,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1552535050",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
