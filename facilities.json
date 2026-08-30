@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-29T20:36:07.547584+00:00",
+ "generated": "2026-08-30T04:12:25.639123+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -183998,7 +183998,7 @@
    "k": "ch",
    "type": "Courthouse",
    "lat": 54.1785766,
-   "lng": 103.0244504,
+   "lng": 103.0245223,
    "country": "",
    "url": "https://www.openstreetmap.org/way/223111325",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -310644,10 +310644,10 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Courthouse",
+   "name": "Vara do Trabalho de Timbó",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -26.8191662,
+   "lat": -26.8192255,
    "lng": -49.2765614,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1549988791",
@@ -375687,8 +375687,8 @@
    "name": "U.S. Consular Agency in Playa del Carmen",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 20.6209256,
-   "lng": -87.0910846,
+   "lat": 20.6209319,
+   "lng": -87.0910947,
    "country": "US",
    "url": "https://www.openstreetmap.org/node/7058930402",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -390344,6 +390344,16 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
+   "name": "Local communal",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 47.7989995,
+   "lng": 4.0933357,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/8893190248",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
    "name": "Gen.konsul'stvo Rossii",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -394714,7 +394724,7 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Đại Sứ Quán Uruguay",
+   "name": "Đại sứ quán Uruguay",
    "k": "dp",
    "type": "Embassy / consulate",
    "lat": 21.0240182,
@@ -424414,13 +424424,33 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "USA Consulate",
+   "name": "Mission of Brazil to the European Union",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 20.620969,
-   "lng": -87.0910072,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/14132338818",
+   "lat": 50.8143493,
+   "lng": 4.3779235,
+   "country": "BR",
+   "url": "https://www.openstreetmap.org/node/14133868422",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Ambassade du Venezuela - Ambassade van Venezuela",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 50.8157444,
+   "lng": 4.3768076,
+   "country": "VE",
+   "url": "https://www.openstreetmap.org/node/14133868423",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Mission du Royaume du Maroc auprès de l'Union Européenne à Bruxelles",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 50.8161694,
+   "lng": 4.3764859,
+   "country": "MA",
+   "url": "https://www.openstreetmap.org/node/14133868425",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -436004,16 +436034,6 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Mission du Royaume du Maroc auprès de l'Union Européenne à Bruxelles",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 50.8161293,
-   "lng": 4.376487,
-   "country": "MA",
-   "url": "https://www.openstreetmap.org/way/132277456",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
    "name": "Τουρκικό Προξενείο",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -436031,16 +436051,6 @@
    "lng": 32.5639769,
    "country": "IQ",
    "url": "https://www.openstreetmap.org/way/132671069",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
-   "name": "Mission of Brazil to the European Union",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 50.8143374,
-   "lng": 4.377899,
-   "country": "BR",
-   "url": "https://www.openstreetmap.org/way/132847531",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -444951,16 +444961,6 @@
    "lng": 149.1136173,
    "country": "ES",
    "url": "https://www.openstreetmap.org/way/239768288",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
-   "name": "Ambassade du Venezuela - Ambassade van Venezuela",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 50.8157676,
-   "lng": 4.3768151,
-   "country": "VE",
-   "url": "https://www.openstreetmap.org/way/239799695",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -470497,8 +470497,8 @@
    "name": "Đại sứ quán Cuba",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 21.0242344,
-   "lng": 105.8462426,
+   "lat": 21.0242156,
+   "lng": 105.8462104,
    "country": "CU",
    "url": "https://www.openstreetmap.org/way/704134581",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -567611,6 +567611,16 @@
    "lng": 40.1114499,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14131425098",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Gyirong Port",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 28.2796916,
+   "lng": 85.3776671,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14133954708",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
