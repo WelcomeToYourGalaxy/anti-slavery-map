@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-30T04:12:25.639123+00:00",
+ "generated": "2026-08-30T11:24:22.053009+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -90537,8 +90537,8 @@
    "name": "Xulgado de Paz de Mos",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 42.1918347,
-   "lng": -8.6378441,
+   "lat": 42.1918481,
+   "lng": -8.6378635,
    "country": "",
    "url": "https://www.openstreetmap.org/node/7004726339",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -211204,7 +211204,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Maseru Margistrate Court",
+   "name": "Maseru Magistrate Court",
    "k": "ch",
    "type": "Courthouse",
    "lat": -29.3178176,
@@ -403857,8 +403857,8 @@
    "name": "Honorary Consulate of the Kingdom of Morocco",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 4.1781214,
-   "lng": 73.5134046,
+   "lat": 4.1781535,
+   "lng": 73.5134251,
    "country": "",
    "url": "https://www.openstreetmap.org/node/11182549343",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -465808,7 +465808,7 @@
    "k": "dp",
    "type": "Embassy / consulate",
    "lat": 36.275336,
-   "lng": 44.0958425,
+   "lng": 44.0959582,
    "country": "US",
    "url": "https://www.openstreetmap.org/way/556600153",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -470537,8 +470537,8 @@
    "name": "Đại sứ quán Ấn Độ",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 21.0221326,
-   "lng": 105.849307,
+   "lat": 21.0221684,
+   "lng": 105.8493303,
    "country": "IN",
    "url": "https://www.openstreetmap.org/way/704147354",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -476407,8 +476407,8 @@
    "name": "Đại sứ quán Qatar",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 21.0205386,
-   "lng": 105.8527781,
+   "lat": 21.0205378,
+   "lng": 105.8527713,
    "country": "QA",
    "url": "https://www.openstreetmap.org/way/946867358",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -477647,8 +477647,8 @@
    "name": "Đại sứ quán Philippines",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 21.0198937,
-   "lng": 105.8547035,
+   "lat": 21.0199104,
+   "lng": 105.8547084,
    "country": "PH",
    "url": "https://www.openstreetmap.org/way/1022749170",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
