@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-30T11:24:22.053009+00:00",
+ "generated": "2026-08-30T16:56:47.554251+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -143944,6 +143944,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "The Malawi Judiciary Likoma District Magistrate Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -12.066128,
+   "lng": 34.7399878,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14134806802",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -280194,6 +280204,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Pengadilan Tata Usaha Negara Tanjung Pinang",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 1.112924,
+   "lng": 103.9482299,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1052605683",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Consejo de la Judicatura",
    "k": "ch",
    "type": "Courthouse",
@@ -280231,6 +280251,16 @@
    "lng": 113.1000128,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1053207763",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Pengadilan Agama Batam Kelas I A",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 1.1112708,
+   "lng": 103.9487551,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1053212865",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -283741,6 +283771,16 @@
    "lng": -83.2347105,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1103138438",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Dingalan Municipal Trial Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 15.3882967,
+   "lng": 121.3905645,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1103198784",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -310981,6 +311021,16 @@
    "lng": 4.4649098,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1553415551",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "مجتمع شورای حل اختلاف بخش شهیون",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 32.6137944,
+   "lng": 48.5823283,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1553600538",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -375687,8 +375737,8 @@
    "name": "U.S. Consular Agency in Playa del Carmen",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 20.6209319,
-   "lng": -87.0910947,
+   "lat": 20.6209828,
+   "lng": -87.091147,
    "country": "US",
    "url": "https://www.openstreetmap.org/node/7058930402",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -567624,6 +567674,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 43.3520509,
+   "lng": 42.194431,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14135153922",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "گمرک مرزی آستارا",
    "k": "bd",
    "type": "Border / customs post",
@@ -573707,8 +573767,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 22.5081966,
-   "lng": 114.0745516,
+   "lat": 22.5081555,
+   "lng": 114.0745467,
    "country": "",
    "url": "https://www.openstreetmap.org/way/629889553",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
