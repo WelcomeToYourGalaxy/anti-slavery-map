@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-31T10:29:28.205273+00:00",
+ "generated": "2026-08-31T13:01:49.641473+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -143981,6 +143981,16 @@
    "lng": 104.2504517,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14136742472",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "دفتر وکالت آتش زر",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 35.7357115,
+   "lng": 51.4873385,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14137138885",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -452131,6 +452141,16 @@
    "lng": 46.6228572,
    "country": "NG",
    "url": "https://www.openstreetmap.org/way/330157670",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "سفارت انگلیس",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 35.6962665,
+   "lng": 51.4183351,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/330197295",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
