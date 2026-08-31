@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-31T05:01:02.026743+00:00",
+ "generated": "2026-08-31T10:29:28.205273+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -143961,6 +143961,26 @@
    "lng": -79.202501,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14135726693",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Loveress Mutevhani Homestead",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -17.3772537,
+   "lng": 30.1962499,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14136595901",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "舟曲县人民法院",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 33.7950467,
+   "lng": 104.2504517,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14136742472",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -532067,8 +532087,8 @@
    "name": "Phou Keau/Bo Y Border Crossing",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 14.7070805,
-   "lng": 107.552969,
+   "lat": 14.7070622,
+   "lng": 107.5528519,
    "country": "",
    "url": "https://www.openstreetmap.org/node/6592134870",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -569377,8 +569397,8 @@
    "name": "Malik chegara bojxona posti",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 40.7903749,
-   "lng": 68.5813834,
+   "lat": 40.790415,
+   "lng": 68.5813572,
    "country": "",
    "url": "https://www.openstreetmap.org/way/190577908",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -583311,6 +583331,16 @@
    "lng": -70.9597792,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1552375981",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Dogana",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 45.6638234,
+   "lng": 13.7632199,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1553793644",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   }
  ]
