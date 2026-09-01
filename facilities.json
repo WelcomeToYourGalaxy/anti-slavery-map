@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-01T03:38:50.762549+00:00",
+ "generated": "2026-09-01T11:29:19.545386+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -1374,7 +1374,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Courthouse",
+   "name": "Budapesti XVIII. és XIX. Kerületi Bíróság - Ügyfél Centrum",
    "k": "ch",
    "type": "Courthouse",
    "lat": 47.4591006,
@@ -66811,16 +66811,6 @@
    "lng": 34.298984,
    "country": "",
    "url": "https://www.openstreetmap.org/node/5087100171",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Аддзел прымусовага выканання Быхаўскага раёна",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 53.5177676,
-   "lng": 30.250324,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/5088004647",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -311124,6 +311114,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Tulare County Superior Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 36.3285166,
+   "lng": -119.3155999,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1554044503",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Delegation of the European Commission in South Africa",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -505697,7 +505697,7 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 51.3340571,
+   "lat": 51.3340299,
    "lng": 119.887745,
    "country": "",
    "url": "https://www.openstreetmap.org/node/2651290688",
