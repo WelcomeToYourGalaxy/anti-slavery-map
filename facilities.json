@@ -1,5 +1,5 @@
 {
- "generated": "2026-08-31T22:52:33.922995+00:00",
+ "generated": "2026-09-01T03:38:50.762549+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -30961,16 +30961,6 @@
    "lng": 19.8165332,
    "country": "",
    "url": "https://www.openstreetmap.org/node/2614424863",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Tribunale di Locri",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 38.2326486,
-   "lng": 16.2597886,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/2615984689",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -280834,6 +280824,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Tribunale di Locri",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 38.2327481,
+   "lng": 16.2596501,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1060054918",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "محكمة النبهانية",
    "k": "ch",
    "type": "Courthouse",
@@ -483761,6 +483761,16 @@
    "lng": -47.8962217,
    "country": "EU",
    "url": "https://www.openstreetmap.org/way/1553972784",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Consulado Honorário da Áustria",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": -26.9497083,
+   "lng": -49.0720568,
+   "country": "AT",
+   "url": "https://www.openstreetmap.org/way/1554016977",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
