@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-02T03:12:17.816520+00:00",
+ "generated": "2026-09-02T10:43:51.579931+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -144014,6 +144014,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Samsun Bölge Adliye Mahkemesi",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 41.2785665,
+   "lng": 36.3476101,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14141397945",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -153431,16 +153441,6 @@
    "lng": 136.9176678,
    "country": "",
    "url": "https://www.openstreetmap.org/way/69013172",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Mestský súd Bratislava IV",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 48.1873836,
-   "lng": 17.0358974,
-   "country": "SK",
-   "url": "https://www.openstreetmap.org/way/69025835",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -174317,8 +174317,8 @@
    "name": "Kastamonu Adalet Sarayı",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 41.4179213,
-   "lng": 33.7808706,
+   "lat": 41.4179356,
+   "lng": 33.7808947,
    "country": "",
    "url": "https://www.openstreetmap.org/way/174994233",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -280687,8 +280687,8 @@
    "name": "Sibuyan Regional Trial Court (Branch 106)",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 12.3682627,
-   "lng": 122.6860731,
+   "lat": 12.368264,
+   "lng": 122.6860691,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1057795280",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -424611,6 +424611,16 @@
    "lng": -80.2634597,
    "country": "EC",
    "url": "https://www.openstreetmap.org/node/14140227688",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Chinese Visa Application Service Centre",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 51.5143979,
+   "lng": -0.0905916,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14141793801",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
