@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-02T10:43:51.579931+00:00",
+ "generated": "2026-09-02T16:18:03.443391+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -144024,6 +144024,26 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "DEVREK ADLİYE SARAYI",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 41.2169339,
+   "lng": 31.9550227,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14141935684",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Cour Nationale du Droit d'Asile",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 48.867778,
+   "lng": 2.4331431,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14142317569",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -144187,8 +144207,8 @@
    "name": "Laganside Courts",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 54.5981422,
-   "lng": -5.9223144,
+   "lat": 54.5981415,
+   "lng": -5.9223278,
    "country": "",
    "url": "https://www.openstreetmap.org/way/17281408",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -170567,8 +170587,8 @@
    "name": "Arlington County Justice Center",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 38.8899095,
-   "lng": -77.0832387,
+   "lat": 38.8899483,
+   "lng": -77.0832412,
    "country": "",
    "url": "https://www.openstreetmap.org/way/156796613",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -236537,8 +236557,8 @@
    "name": "Kantor Pengadilan Agama",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -8.4336215,
-   "lng": 115.6129505,
+   "lat": -8.4336518,
+   "lng": 115.6129679,
    "country": "",
    "url": "https://www.openstreetmap.org/way/540928273",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -287394,6 +287414,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Cour Nationale du Droit d'Asile et Tribunal administratif",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 48.8675498,
+   "lng": 2.4325907,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1158494585",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Dallas County Courthouse",
    "k": "ch",
    "type": "Courthouse",
@@ -311144,6 +311174,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Tribunal Administratif",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 48.8671078,
+   "lng": 2.4322975,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1554502737",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Delegation of the European Commission in South Africa",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -320141,16 +320181,6 @@
    "lng": -84.1020746,
    "country": "NL",
    "url": "https://www.openstreetmap.org/node/1402675987",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
-   "name": "Generalkonsulat der Russischen Föderation",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 48.1415534,
-   "lng": 11.598867,
-   "country": "RU",
-   "url": "https://www.openstreetmap.org/node/1402880893",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -471374,16 +471404,6 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "İstanbul Büyükşehir Belediyesi Beyaz Masa",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 41.0464413,
-   "lng": 28.9327799,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/744554653",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
    "name": "السفارة اليمنية",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -533477,8 +533497,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 40.2118969,
-   "lng": 69.206077,
+   "lat": 40.2119324,
+   "lng": 69.206081,
    "country": "",
    "url": "https://www.openstreetmap.org/node/6829396932",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -554427,8 +554447,8 @@
    "name": "T.C.D.D Halkalı Gümrük Muhafaza Müdürlüğü",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 41.0132978,
-   "lng": 28.7643632,
+   "lat": 41.0129149,
+   "lng": 28.7640756,
    "country": "",
    "url": "https://www.openstreetmap.org/node/10862324015",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
