@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-05T20:58:37.366540+00:00",
+ "generated": "2026-09-06T03:26:19.273034+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -30754,7 +30754,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Josephine co courthouse",
+   "name": "Josephine County Courthouse",
    "k": "ch",
    "type": "Courthouse",
    "lat": 42.4427264,
@@ -329077,8 +329077,8 @@
    "name": "Russlands ambassade",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 59.9127608,
-   "lng": 10.7052983,
+   "lat": 59.9129035,
+   "lng": 10.7055009,
    "country": "RU",
    "url": "https://www.openstreetmap.org/node/2785335141",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -381277,8 +381277,8 @@
    "name": "Romanya Başkonsolosluğu",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 38.440014,
-   "lng": 27.1435051,
+   "lat": 38.4319778,
+   "lng": 27.1678591,
    "country": "RO",
    "url": "https://www.openstreetmap.org/node/8070830267",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -424851,6 +424851,16 @@
    "lng": 21.0738169,
    "country": "LK",
    "url": "https://www.openstreetmap.org/node/14155831243",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Consulate General of the Philippines",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 13.4865234,
+   "lng": 144.782923,
+   "country": "PH",
+   "url": "https://www.openstreetmap.org/node/14156462037",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -558631,6 +558641,16 @@
    "lng": 10.056245,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12074038372",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.3408014,
+   "lng": 12.850135,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/12087755025",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
