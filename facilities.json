@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-07T03:37:28.048589+00:00",
+ "generated": "2026-09-07T08:20:24.823016+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -144044,6 +144044,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Paddhari court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 22.4195558,
+   "lng": 70.6104421,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14158820701",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -226031,6 +226041,16 @@
    "lng": 29.1221858,
    "country": "",
    "url": "https://www.openstreetmap.org/way/462644195",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Alberta Provincial Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 53.4933486,
+   "lng": -112.053926,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/462697685",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
