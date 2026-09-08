@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-08T16:15:26.920686+00:00",
+ "generated": "2026-09-08T20:54:13.151318+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -160474,7 +160474,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Sąd Rejonowy w Rybniku",
+   "name": "Zamek w Rybniku",
    "k": "ch",
    "type": "Courthouse",
    "lat": 50.092946,
@@ -311284,6 +311284,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 41.0388537,
+   "lng": -83.6524018,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1554605475",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Poder Judicial de la Provincia de Río Negro",
    "k": "ch",
    "type": "Courthouse",
@@ -311401,6 +311411,16 @@
    "lng": 19.46337,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1557331715",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Amtsgericht Köln, Nebenstelle \"Am Justizzentrum\"",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 50.9213143,
+   "lng": 6.9387448,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1557394074",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -350807,8 +350827,8 @@
    "name": "Mozambique Embassy",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": -1.2859425,
-   "lng": 36.8204653,
+   "lat": -1.286029,
+   "lng": 36.8205642,
    "country": "MZ",
    "url": "https://www.openstreetmap.org/node/4703417889",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -424931,6 +424951,26 @@
    "lng": 11.075815,
    "country": "CH",
    "url": "https://www.openstreetmap.org/node/14162789519",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "New Zealand Consulate",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 54.5959288,
+   "lng": -5.9360979,
+   "country": "NZ",
+   "url": "https://www.openstreetmap.org/node/14163064702",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "VFS Global - Indian Visa and Consular Application Centre",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 54.5957031,
+   "lng": -5.9341899,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14163127258",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
