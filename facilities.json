@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-10T03:16:12.263066+00:00",
+ "generated": "2026-09-10T11:06:12.601120+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -146868,7 +146868,7 @@
    "k": "ch",
    "type": "Courthouse",
    "lat": 40.424741,
-   "lng": -3.6944731,
+   "lng": -3.6944807,
    "country": "",
    "url": "https://www.openstreetmap.org/way/33457965",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -288274,7 +288274,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Toà án nhân dân Thành phố Bắc Ninh",
+   "name": "Toà án nhân dân Thành phố Bắc Ninh (Cơ sở 2)",
    "k": "ch",
    "type": "Courthouse",
    "lat": 21.2564293,
@@ -310894,16 +310894,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Thành phố Bắc Ninh (cơ sở 2)",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 21.2564181,
-   "lng": 106.2235559,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1549920811",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "Vara do Trabalho de Timbó",
    "k": "ch",
    "type": "Courthouse",
@@ -311461,6 +311451,16 @@
    "lng": 34.7114418,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1557627200",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "商河县人民法院",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 37.2821864,
+   "lng": 117.1631596,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1557780765",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
