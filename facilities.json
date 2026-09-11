@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-11T03:41:00.544129+00:00",
+ "generated": "2026-09-11T10:52:39.295731+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -40537,8 +40537,8 @@
    "name": "Corte de Apelaciones de Iquique",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -20.2097178,
-   "lng": -70.1506018,
+   "lat": -20.2099204,
+   "lng": -70.1505012,
    "country": "",
    "url": "https://www.openstreetmap.org/node/3687628977",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -144031,6 +144031,16 @@
    "lng": 27.4721775,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14169671218",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Amtsgericht St. Blasien",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 47.7609304,
+   "lng": 8.1290848,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14172660029",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -311481,6 +311491,16 @@
    "lng": -87.0644213,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1557985897",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "英德市人民法院",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 24.1983835,
+   "lng": 113.3979061,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1558042812",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -494307,8 +494327,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 60.0993845,
-   "lng": 18.8133861,
+   "lat": 60.0993937,
+   "lng": 18.8134181,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1329558054",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -563364,6 +563384,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "US Preclearance",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 53.4249678,
+   "lng": -6.241249,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/13082068549",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "中国移民管理",
    "k": "bd",
    "type": "Border / customs post",
@@ -577338,7 +577368,7 @@
    "k": "bd",
    "type": "Border / customs post",
    "lat": -41.2724897,
-   "lng": 174.7783757,
+   "lng": 174.7783749,
    "country": "",
    "url": "https://www.openstreetmap.org/way/908338684",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
