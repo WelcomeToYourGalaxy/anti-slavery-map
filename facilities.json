@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-12T10:34:55.622924+00:00",
+ "generated": "2026-09-12T15:24:31.069303+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -412687,8 +412687,8 @@
    "name": "Honorary Consulate of Ireland",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": -31.9545767,
-   "lng": 115.8611008,
+   "lat": -31.9546221,
+   "lng": 115.8611532,
    "country": "IE",
    "url": "https://www.openstreetmap.org/node/12278246551",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -425091,6 +425091,26 @@
    "lng": -97.0602301,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14166906402",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Honorary Consul of the Republic of Honduras",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 32.7886476,
+   "lng": 35.0010347,
+   "country": "HN",
+   "url": "https://www.openstreetmap.org/node/14174949282",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "芬兰大使馆",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 39.9463603,
+   "lng": 116.4506904,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14175266901",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -485541,6 +485561,16 @@
    "lng": 10.6946341,
    "country": "",
    "url": "https://www.openstreetmap.org/node/258957733",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Hranice - Ebmath",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.3216859,
+   "lng": 12.1657339,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/259081363",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
