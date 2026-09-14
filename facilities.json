@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-14T09:08:54.236374+00:00",
+ "generated": "2026-09-14T12:07:21.286083+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -286647,8 +286647,8 @@
    "name": "محكمة بركة السبع",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 30.6375819,
-   "lng": 31.0851299,
+   "lat": 30.6375804,
+   "lng": 31.0851315,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1140717164",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
