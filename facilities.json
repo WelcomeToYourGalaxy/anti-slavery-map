@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-15T21:48:48.534603+00:00",
+ "generated": "2026-09-16T03:34:50.246296+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -347424,7 +347424,7 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "السفارة الايرلندية",
+   "name": "السفارة الهولندية",
    "k": "dp",
    "type": "Embassy / consulate",
    "lat": 33.3036757,
@@ -356294,7 +356294,7 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "جوازات الهندية",
+   "name": "مركز الجوازات الهندية",
    "k": "dp",
    "type": "Embassy / consulate",
    "lat": 21.508399,
@@ -424857,8 +424857,8 @@
    "name": "سفارة جمهورية باكستان الاسلامية",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 30.0362508,
-   "lng": 31.216984,
+   "lat": 30.0362804,
+   "lng": 31.2169391,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14107837420",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -540411,6 +540411,16 @@
    "lng": 70.731634,
    "country": "",
    "url": "https://www.openstreetmap.org/node/7474711414",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": -21.0782834,
+   "lng": -49.0999188,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/7478460967",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
