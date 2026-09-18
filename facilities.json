@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-17T21:58:16.047587+00:00",
+ "generated": "2026-09-18T04:18:10.878039+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -144114,6 +144114,26 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Juzgado Pluripersonal de Primera Instancia de Familia de Cobán",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 15.4676396,
+   "lng": -90.3687203,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14190630001",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Knox City Court",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 41.2986497,
+   "lng": -86.6246662,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14190771485",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -262734,6 +262754,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Centro de Mediación",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -53.745695,
+   "lng": -67.7530997,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/783401618",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Cheshire Coroner’s Court on Museum Street",
    "k": "ch",
    "type": "Courthouse",
@@ -311674,6 +311704,26 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "正定县人民法院",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 38.1511808,
+   "lng": 114.6120981,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1560051219",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "PODER JUDICIAL SAN IGNACIO",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -5.1440583,
+   "lng": -78.9994306,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1560055386",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Delegation of the European Commission in South Africa",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -343621,16 +343671,6 @@
    "lng": 151.1955958,
    "country": "SK",
    "url": "https://www.openstreetmap.org/node/4216608913",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
-   "name": "Consulate of the Syrian Arab Republic",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": -33.85686,
-   "lng": 151.1790415,
-   "country": "SY",
-   "url": "https://www.openstreetmap.org/node/4216608914",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
