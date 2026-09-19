@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-19T10:27:21.233558+00:00",
+ "generated": "2026-09-19T15:29:15.841052+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -194894,16 +194894,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tribunale di Nocera Inferiore",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 40.7507789,
-   "lng": 14.6511513,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/273459960",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "Courthouse",
    "k": "ch",
    "type": "Courthouse",
@@ -311731,6 +311721,16 @@
    "lng": 47.0827247,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1560152108",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "城厢人民法庭",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 30.856145,
+   "lng": 104.3194463,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1560485398",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -434861,16 +434861,6 @@
    "lng": 24.8584216,
    "country": "HU",
    "url": "https://www.openstreetmap.org/way/97677725",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
-   "name": "Генеральное консульство Федеративной Республики Германия",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 59.9447088,
-   "lng": 30.365099,
-   "country": "DE",
-   "url": "https://www.openstreetmap.org/way/97722109",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
