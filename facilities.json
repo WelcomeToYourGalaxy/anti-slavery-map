@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-19T03:16:56.719605+00:00",
+ "generated": "2026-09-19T10:27:21.233558+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -144111,6 +144111,16 @@
    "lng": 86.5414319,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14195960651",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Peterborough courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -32.9723554,
+   "lng": 138.8376563,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14196112601",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -341184,7 +341194,7 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Consulate de Senegal",
+   "name": "Consulat du Senegal",
    "k": "dp",
    "type": "Embassy / consulate",
    "lat": -11.65231,
@@ -484657,8 +484667,8 @@
    "name": "Zoll Stein am Rhein",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 47.6603859,
-   "lng": 8.8759119,
+   "lat": 47.6603954,
+   "lng": 8.8758314,
    "country": "",
    "url": "https://www.openstreetmap.org/node/28281532",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -485121,6 +485131,16 @@
    "lng": 28.805281,
    "country": "",
    "url": "https://www.openstreetmap.org/node/96774005",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 30.3472715,
+   "lng": -87.3005383,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/97522707",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -485754,6 +485774,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Hraniční přechod Hranice - Ebmath",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.3216859,
+   "lng": 12.1657339,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/259081363",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "Sani Pass Border Control",
    "k": "bd",
    "type": "Border / customs post",
@@ -485844,6 +485874,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Hraniční přechod Aš - Selb",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.2125486,
+   "lng": 12.170341,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/268200967",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "Қызылжар шекара бекеті",
    "k": "bd",
    "type": "Border / customs post",
@@ -485919,7 +485959,7 @@
    "type": "Border / customs post",
    "lat": 45.4732909,
    "lng": 28.1987429,
-   "country": "",
+   "country": "MD",
    "url": "https://www.openstreetmap.org/node/273195436",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -486634,6 +486674,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Hraniční přechod Doubrava - Bad Elster",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.2692772,
+   "lng": 12.2499131,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/300972690",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -486821,16 +486871,6 @@
    "lng": 14.4083265,
    "country": "",
    "url": "https://www.openstreetmap.org/node/309371895",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.1010657,
-   "lng": 29.0983589,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/309545616",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -487117,6 +487157,16 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
+   "lat": 54.906093,
+   "lng": 8.8323346,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/323833545",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
    "lat": 47.5951644,
    "lng": 7.6555831,
    "country": "",
@@ -487181,16 +487231,6 @@
    "lng": 34.3260501,
    "country": "",
    "url": "https://www.openstreetmap.org/node/328360744",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "מעבר נחל עוז",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 31.4827202,
-   "lng": 34.4890449,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/328414570",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -487567,8 +487607,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 42.2785779,
-   "lng": 59.9215286,
+   "lat": 42.2787222,
+   "lng": 59.9215263,
    "country": "",
    "url": "https://www.openstreetmap.org/node/349030872",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -487869,7 +487909,7 @@
    "type": "Border / customs post",
    "lat": 45.4685285,
    "lng": 28.1884181,
-   "country": "",
+   "country": "RO",
    "url": "https://www.openstreetmap.org/node/382023679",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -488147,8 +488187,8 @@
    "name": "Islamic Court Junction Checkpoint",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 31.5234808,
-   "lng": 35.108857,
+   "lat": 31.523479,
+   "lng": 35.1088421,
    "country": "",
    "url": "https://www.openstreetmap.org/node/431789872",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -488201,16 +488241,6 @@
    "lng": 35.3178888,
    "country": "",
    "url": "https://www.openstreetmap.org/node/432109161",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Hawwarah Israili Check Point",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 32.1780141,
-   "lng": 35.2734519,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/432123706",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -489484,16 +489514,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Zollamt Bruchsal",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 49.1469045,
-   "lng": 8.5550862,
-   "country": "DE",
-   "url": "https://www.openstreetmap.org/node/623560557",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -490044,16 +490064,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "樟木口岸",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 27.9729964,
-   "lng": 85.9645062,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/764576175",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -490071,16 +490081,6 @@
    "lng": 85.9631092,
    "country": "",
    "url": "https://www.openstreetmap.org/node/765033910",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Chinese border post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 27.9881835,
-   "lng": 85.9820043,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/765450737",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -491667,8 +491667,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 46.6243126,
-   "lng": 10.1901062,
+   "lat": 46.624345,
+   "lng": 10.1901476,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1022860434",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -492637,6 +492637,16 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
+   "lat": 50.2105158,
+   "lng": 17.7575727,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/1134746244",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
    "lat": 14.1840836,
    "lng": -89.6674108,
    "country": "",
@@ -493557,8 +493567,8 @@
    "name": "Phasar Prom Customs",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 12.9277854,
-   "lng": 102.4953548,
+   "lat": 12.9277738,
+   "lng": 102.4952497,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1196927497",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -494607,8 +494617,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 60.0993845,
-   "lng": 18.8133861,
+   "lat": 60.0993937,
+   "lng": 18.8134181,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1329558054",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -494971,16 +494981,6 @@
    "lng": 58.4056069,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1365292671",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "La Línea de la Concepción",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 36.15508,
-   "lng": -5.347762,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/1366555671",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -495567,8 +495567,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 44.0053363,
-   "lng": 22.9072353,
+   "lat": 44.005344,
+   "lng": 22.9072514,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1422985315",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -496174,6 +496174,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.5089512,
+   "lng": 114.0739252,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/1492216223",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "Zoll Kreuzlingen-Autobahn",
    "k": "bd",
    "type": "Border / customs post",
@@ -496447,8 +496457,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 25.8731192,
-   "lng": -97.4752414,
+   "lat": 25.8731191,
+   "lng": -97.4752383,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1502208505",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -496458,7 +496468,7 @@
    "k": "bd",
    "type": "Border / customs post",
    "lat": 25.8890009,
-   "lng": -97.4756964,
+   "lng": -97.4756955,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1502208506",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -496601,16 +496611,6 @@
    "lng": 45.1853037,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1547295492",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 33.1126666,
-   "lng": 35.8159836,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/1550426732",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -497297,8 +497297,8 @@
    "name": "МАПП Акбалшык",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 54.6445423,
-   "lng": 65.827455,
+   "lat": 54.6445719,
+   "lng": 65.8275881,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1628032992",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -497687,8 +497687,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 25.8731288,
-   "lng": -97.4754314,
+   "lat": 25.8731289,
+   "lng": -97.4754336,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1669743561",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -497697,8 +497697,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 25.8888956,
-   "lng": -97.4741439,
+   "lat": 25.8888985,
+   "lng": -97.4741451,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1669743565",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -504799,7 +504799,7 @@
    "type": "Border / customs post",
    "lat": 9.9479929,
    "lng": 98.5949226,
-   "country": "",
+   "country": "Thailand",
    "url": "https://www.openstreetmap.org/node/2427378266",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -505657,6 +505657,16 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
+   "lat": 22.1050263,
+   "lng": 99.5799587,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/2548491213",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
    "lat": 47.6741751,
    "lng": 12.7646174,
    "country": "",
@@ -505747,8 +505757,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 65.2631289,
-   "lng": -14.0041878,
+   "lat": 65.2631596,
+   "lng": -14.0042543,
    "country": "",
    "url": "https://www.openstreetmap.org/node/2572281675",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -505791,16 +505801,6 @@
    "lng": -16.960706,
    "country": "",
    "url": "https://www.openstreetmap.org/node/2577090303",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 43.5398923,
-   "lng": 39.8908047,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/2581473855",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -506414,16 +506414,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 14.7073613,
-   "lng": 107.5538562,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/2643762524",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Canadian Customs Dock",
    "k": "bd",
    "type": "Border / customs post",
@@ -506477,7 +506467,7 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 51.3340571,
+   "lat": 51.3340299,
    "lng": 119.887745,
    "country": "",
    "url": "https://www.openstreetmap.org/node/2651290688",
@@ -506817,8 +506807,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 46.1959458,
-   "lng": 8.1412955,
+   "lat": 46.1959236,
+   "lng": 8.1411999,
    "country": "",
    "url": "https://www.openstreetmap.org/node/2702577637",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -506827,8 +506817,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 46.1960442,
-   "lng": 8.1412689,
+   "lat": 46.1960053,
+   "lng": 8.1411516,
    "country": "",
    "url": "https://www.openstreetmap.org/node/2702577645",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -509187,8 +509177,8 @@
    "name": "Granični prelaz Kusjak",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 44.2986671,
-   "lng": 22.5581496,
+   "lat": 44.298669,
+   "lng": 22.5581241,
    "country": "",
    "url": "https://www.openstreetmap.org/node/3029736919",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -510347,8 +510337,8 @@
    "name": "Schaanwald",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 47.2178851,
-   "lng": 9.5698112,
+   "lat": 47.2178817,
+   "lng": 9.5698212,
    "country": "",
    "url": "https://www.openstreetmap.org/node/3256854624",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -512704,16 +512694,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "מחסום אל-וולג'ה - עין יעל / حاجز الولجة - عين ياعيل",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 31.7425736,
-   "lng": 35.1708226,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/3658366387",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Bettar Terminal",
    "k": "bd",
    "type": "Border / customs post",
@@ -514247,8 +514227,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": -25.5790334,
-   "lng": -54.5579863,
+   "lat": -25.578978,
+   "lng": -54.5577448,
    "country": "",
    "url": "https://www.openstreetmap.org/node/3953663242",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -514257,8 +514237,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": -25.5788728,
-   "lng": -54.5580882,
+   "lat": -25.578811,
+   "lng": -54.5581938,
    "country": "",
    "url": "https://www.openstreetmap.org/node/3953663243",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -515154,16 +515134,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Aduana Ita Enramada",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -25.3610153,
-   "lng": -57.6457847,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/4267496290",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Veľké Slemence - Малі Селменці",
    "k": "bd",
    "type": "Border / customs post",
@@ -515577,8 +515547,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 25.8890023,
-   "lng": -97.4758188,
+   "lat": 25.8890022,
+   "lng": -97.475817,
    "country": "",
    "url": "https://www.openstreetmap.org/node/4337683823",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -515844,7 +515814,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Granični prijelaz Kordunski Ljeskovac",
+   "name": "Granični prijelaz Kordunski Ljeskovac (HR)",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 44.9755338,
@@ -515929,7 +515899,7 @@
    "type": "Border / customs post",
    "lat": 45.46846,
    "lng": 28.1884736,
-   "country": "",
+   "country": "RO",
    "url": "https://www.openstreetmap.org/node/4393272298",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -515939,7 +515909,7 @@
    "type": "Border / customs post",
    "lat": 45.4680954,
    "lng": 28.1887619,
-   "country": "",
+   "country": "RO",
    "url": "https://www.openstreetmap.org/node/4393272301",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -516711,6 +516681,166 @@
    "lng": 8.6501838,
    "country": "",
    "url": "https://www.openstreetmap.org/node/4558902164",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8113362,
+   "lng": -1.0880578,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669446",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8112986,
+   "lng": -1.0880745,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669447",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8112747,
+   "lng": -1.0880852,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669448",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8112329,
+   "lng": -1.0881038,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669449",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8112101,
+   "lng": -1.088114,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669450",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8111681,
+   "lng": -1.0881327,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669451",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8111432,
+   "lng": -1.0881438,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669452",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8111001,
+   "lng": -1.088163,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669453",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8110779,
+   "lng": -1.0881729,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669454",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8110358,
+   "lng": -1.0881916,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669455",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.811012,
+   "lng": -1.0882022,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669456",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8109677,
+   "lng": -1.088222,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669457",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8109443,
+   "lng": -1.0882324,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669458",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8109049,
+   "lng": -1.0882499,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669459",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8108801,
+   "lng": -1.088261,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669460",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Brittany Ferries ticket inspection",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.8108398,
+   "lng": -1.0882782,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4561669461",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -517837,8 +517967,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 25.8890038,
-   "lng": -97.4756274,
+   "lat": 25.8890039,
+   "lng": -97.4756239,
    "country": "",
    "url": "https://www.openstreetmap.org/node/4628859197",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -517847,8 +517977,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 25.8890004,
-   "lng": -97.4757608,
+   "lat": 25.8890003,
+   "lng": -97.4757577,
    "country": "",
    "url": "https://www.openstreetmap.org/node/4628859201",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -518581,16 +518711,6 @@
    "lng": 18.6526191,
    "country": "",
    "url": "https://www.openstreetmap.org/node/4699578694",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -25.5998517,
-   "lng": -54.562332,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/4702461579",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -519824,6 +519944,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 37.8648102,
+   "lng": 70.0079151,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/4858031325",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "Каменны Лог (вяртанне талончыка)",
    "k": "bd",
    "type": "Border / customs post",
@@ -520337,8 +520467,8 @@
    "name": "Ивангород (закрыто)",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 59.3605355,
-   "lng": 28.2005323,
+   "lat": 59.3605297,
+   "lng": 28.2004996,
    "country": "",
    "url": "https://www.openstreetmap.org/node/4936986456",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -520611,16 +520741,6 @@
    "lng": 24.9152217,
    "country": "",
    "url": "https://www.openstreetmap.org/node/4950527821",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Customs",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 8.5468489,
-   "lng": 39.0953517,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/4952598172",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -522477,8 +522597,8 @@
    "name": "Granični prijelaz Hrvatska Dubica",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 45.1864342,
-   "lng": 16.8092562,
+   "lat": 45.1863662,
+   "lng": 16.8091876,
    "country": "",
    "url": "https://www.openstreetmap.org/node/5032468740",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -523981,6 +524101,16 @@
    "lng": 60.0744555,
    "country": "",
    "url": "https://www.openstreetmap.org/node/5098498339",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Poste contrôle kolokani",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 13.5406858,
+   "lng": -8.0420342,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/5103826323",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -525944,16 +526074,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Aduana",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -25.5928205,
-   "lng": -54.596607,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/5253023352",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -526797,8 +526917,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 6.1125718,
-   "lng": 1.1979034,
+   "lat": 6.1125812,
+   "lng": 1.1978994,
    "country": "",
    "url": "https://www.openstreetmap.org/node/5393369814",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -527117,8 +527237,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 20.8221961,
-   "lng": 103.4707805,
+   "lat": 20.8221401,
+   "lng": 103.4707795,
    "country": "",
    "url": "https://www.openstreetmap.org/node/5480276106",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -527327,8 +527447,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 7.9148603,
-   "lng": -72.463905,
+   "lat": 7.9148723,
+   "lng": -72.4639299,
    "country": "",
    "url": "https://www.openstreetmap.org/node/5520578746",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -527737,8 +527857,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": -25.2646866,
-   "lng": -57.726059,
+   "lat": -25.2646623,
+   "lng": -57.7260577,
    "country": "",
    "url": "https://www.openstreetmap.org/node/5644910347",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -530324,6 +530444,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.5089921,
+   "lng": 114.0739909,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/5948648299",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -531844,7 +531974,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "বুড়িমারী জিরো পয়েন্ট",
+   "name": "Burimari Zero Point",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 26.407075,
@@ -532184,7 +532314,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Transnistria Customs",
+   "name": "Миграционный контроль",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 46.7871367,
@@ -532271,6 +532401,16 @@
    "lng": 139.7840809,
    "country": "",
    "url": "https://www.openstreetmap.org/node/6495203746",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Garita Frontera",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 20.0373844,
+   "lng": -75.0788988,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/6496273685",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -532737,8 +532877,8 @@
    "name": "Phou Keau/Bo Y Border Crossing",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 14.7070721,
-   "lng": 107.5529695,
+   "lat": 14.7070622,
+   "lng": 107.5528519,
    "country": "",
    "url": "https://www.openstreetmap.org/node/6592134870",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -532747,8 +532887,8 @@
    "name": "Phou Keau/Bo Y Border Crossing",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 14.7068782,
-   "lng": 107.5528482,
+   "lat": 14.7068719,
+   "lng": 107.5528486,
    "country": "",
    "url": "https://www.openstreetmap.org/node/6592134872",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -534047,8 +534187,8 @@
    "name": "Balutakay Border Control Point",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 6.7211335,
-   "lng": 125.3535949,
+   "lat": 6.7211436,
+   "lng": 125.3536329,
    "country": "",
    "url": "https://www.openstreetmap.org/node/6814493976",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -534077,8 +534217,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 40.2118969,
-   "lng": 69.206077,
+   "lat": 40.2119324,
+   "lng": 69.206081,
    "country": "",
    "url": "https://www.openstreetmap.org/node/6829396932",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -535427,8 +535567,8 @@
    "name": "Nuijamaa",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 60.9590807,
-   "lng": 28.5146538,
+   "lat": 60.9590795,
+   "lng": 28.5147125,
    "country": "",
    "url": "https://www.openstreetmap.org/node/7025958340",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -535861,16 +536001,6 @@
    "lng": 100.4241637,
    "country": "",
    "url": "https://www.openstreetmap.org/node/7093958944",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "สะเดา (รถบรรทุก)",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 6.5194584,
-   "lng": 100.4191468,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/7096487370",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -539157,8 +539287,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": -25.2648614,
-   "lng": -57.7259156,
+   "lat": -25.2648165,
+   "lng": -57.7259357,
    "country": "",
    "url": "https://www.openstreetmap.org/node/7171600406",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -540084,7 +540214,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "新樓街警崗 San Lau Street Police Post",
+   "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 22.544561,
@@ -540307,6 +540437,16 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
+   "lat": 42.4131046,
+   "lng": 107.5719671,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/7474114818",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
    "lat": 42.408762,
    "lng": 107.5751911,
    "country": "",
@@ -540331,6 +540471,16 @@
    "lng": 70.731634,
    "country": "",
    "url": "https://www.openstreetmap.org/node/7474711414",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": -21.0782834,
+   "lng": -49.0999188,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/7478460967",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -542079,7 +542229,7 @@
    "type": "Border / customs post",
    "lat": 45.473227,
    "lng": 28.1988007,
-   "country": "",
+   "country": "MD",
    "url": "https://www.openstreetmap.org/node/8150272562",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -542089,7 +542239,7 @@
    "type": "Border / customs post",
    "lat": 45.4733521,
    "lng": 28.1986915,
-   "country": "",
+   "country": "MD",
    "url": "https://www.openstreetmap.org/node/8150272563",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -542099,7 +542249,7 @@
    "type": "Border / customs post",
    "lat": 45.4735253,
    "lng": 28.1985253,
-   "country": "",
+   "country": "MD",
    "url": "https://www.openstreetmap.org/node/8150272564",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -542109,7 +542259,7 @@
    "type": "Border / customs post",
    "lat": 45.4735867,
    "lng": 28.1984694,
-   "country": "",
+   "country": "MD",
    "url": "https://www.openstreetmap.org/node/8150272565",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -542119,7 +542269,7 @@
    "type": "Border / customs post",
    "lat": 45.4736449,
    "lng": 28.1984051,
-   "country": "",
+   "country": "MD",
    "url": "https://www.openstreetmap.org/node/8150272566",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -542129,7 +542279,7 @@
    "type": "Border / customs post",
    "lat": 45.4738288,
    "lng": 28.1985443,
-   "country": "",
+   "country": "MD",
    "url": "https://www.openstreetmap.org/node/8150272567",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -542139,7 +542289,7 @@
    "type": "Border / customs post",
    "lat": 45.4738936,
    "lng": 28.1984784,
-   "country": "",
+   "country": "MD",
    "url": "https://www.openstreetmap.org/node/8150272568",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -542149,7 +542299,7 @@
    "type": "Border / customs post",
    "lat": 45.4739345,
    "lng": 28.1978486,
-   "country": "",
+   "country": "MD",
    "url": "https://www.openstreetmap.org/node/8150272569",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -542159,7 +542309,7 @@
    "type": "Border / customs post",
    "lat": 45.4738664,
    "lng": 28.1979074,
-   "country": "",
+   "country": "MD",
    "url": "https://www.openstreetmap.org/node/8150272570",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -542194,7 +542344,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "国境管控站",
+   "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 44.1587158,
@@ -542204,7 +542354,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "国境管控站",
+   "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 44.1569638,
@@ -542779,7 +542929,7 @@
    "type": "Border / customs post",
    "lat": 45.4692865,
    "lng": 28.1879228,
-   "country": "",
+   "country": "RO",
    "url": "https://www.openstreetmap.org/node/8222829543",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -545207,16 +545357,6 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 39.0772464,
-   "lng": -96.8618582,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/8731167196",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
    "lat": 31.290537,
    "lng": 121.151776,
    "country": "",
@@ -545894,16 +546034,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Passport check",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 44.5711309,
-   "lng": 26.0779875,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/8947027016",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -546344,11 +546474,11 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Post vamal RMN s. Gîsca",
+   "name": "Таможенный контроль КПП Гыска",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 46.7892852,
-   "lng": 29.4028476,
+   "lat": 46.7893103,
+   "lng": 29.4028547,
    "country": "",
    "url": "https://www.openstreetmap.org/node/9122064726",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -548864,6 +548994,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Hraniční přechod Cetviny - Hammern",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 48.6140083,
+   "lng": 14.5449693,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/9742059843",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -550407,8 +550547,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 32.4570241,
-   "lng": -114.7013304,
+   "lat": 32.4570359,
+   "lng": -114.7013467,
    "country": "",
    "url": "https://www.openstreetmap.org/node/10081288819",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -552029,7 +552169,7 @@
    "type": "Border / customs post",
    "lat": 16.7232121,
    "lng": 98.4950957,
-   "country": "",
+   "country": "ไทย",
    "url": "https://www.openstreetmap.org/node/10543474676",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -552039,27 +552179,27 @@
    "type": "Border / customs post",
    "lat": 16.7231047,
    "lng": 98.4952527,
-   "country": "",
+   "country": "Thailand",
    "url": "https://www.openstreetmap.org/node/10543474677",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Mae Sot",
+   "name": "แม่สอด",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 16.7248882,
    "lng": 98.4957642,
-   "country": "",
+   "country": "Thailand",
    "url": "https://www.openstreetmap.org/node/10543474678",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Mae Sot",
+   "name": "แม่สอด 2",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 16.7254183,
    "lng": 98.4949374,
-   "country": "",
+   "country": "ไทย",
    "url": "https://www.openstreetmap.org/node/10543474679",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -554304,11 +554444,11 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Customs checkpoint",
+   "name": "Customs Checkpoint",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 10.859315,
-   "lng": -1.6701324,
+   "lat": 10.8593676,
+   "lng": -1.6701548,
    "country": "",
    "url": "https://www.openstreetmap.org/node/10751406648",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -554847,46 +554987,6 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 36.1547891,
-   "lng": -5.3485655,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/10807468355",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 36.1549673,
-   "lng": -5.3482001,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/10807813320",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 36.1550773,
-   "lng": -5.3486058,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/10807813323",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 36.1550105,
-   "lng": -5.3485656,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/10807813325",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
    "lat": 41.1318734,
    "lng": 95.4167206,
    "country": "",
@@ -554998,7 +555098,7 @@
    "k": "bd",
    "type": "Border / customs post",
    "lat": 22.5152636,
-   "lng": 114.0656157,
+   "lng": 114.0656188,
    "country": "",
    "url": "https://www.openstreetmap.org/node/10841608426",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -555008,7 +555108,7 @@
    "k": "bd",
    "type": "Border / customs post",
    "lat": 22.5152652,
-   "lng": 114.0656335,
+   "lng": 114.065636,
    "country": "",
    "url": "https://www.openstreetmap.org/node/10841608427",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -555017,8 +555117,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 22.5181774,
-   "lng": 114.065413,
+   "lat": 22.5181776,
+   "lng": 114.0654158,
    "country": "",
    "url": "https://www.openstreetmap.org/node/10841608428",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -555027,8 +555127,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 22.5181759,
-   "lng": 114.0654392,
+   "lat": 22.5181758,
+   "lng": 114.0654383,
    "country": "",
    "url": "https://www.openstreetmap.org/node/10841608429",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -555077,8 +555177,8 @@
    "name": "T.C.D.D Halkalı Gümrük Muhafaza Müdürlüğü",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 41.0132978,
-   "lng": 28.7643632,
+   "lat": 41.0129149,
+   "lng": 28.7640756,
    "country": "",
    "url": "https://www.openstreetmap.org/node/10862324015",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -555171,16 +555271,6 @@
    "lng": 29.2718955,
    "country": "",
    "url": "https://www.openstreetmap.org/node/10877276287",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Tan Group Lojistik LTD. ŞTİ.",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 40.9770463,
-   "lng": 29.1350567,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/10880414158",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -555761,16 +555851,6 @@
    "lng": -73.2963952,
    "country": "",
    "url": "https://www.openstreetmap.org/node/11034139640",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 43.0307986,
-   "lng": 75.9895065,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/11035343661",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -558687,8 +558767,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 46.6142872,
-   "lng": 15.4663236,
+   "lat": 46.6142692,
+   "lng": 15.4663058,
    "country": "",
    "url": "https://www.openstreetmap.org/node/11955914154",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -558711,6 +558791,36 @@
    "lng": 19.4736828,
    "country": "",
    "url": "https://www.openstreetmap.org/node/11956457321",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Starý Spálenec - Prennetriegelweg (Prennet)",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.3506908,
+   "lng": 12.8872221,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/11964880040",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Všeruby - Eschlkam",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.3337759,
+   "lng": 12.9727109,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/11964880326",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Dolní Dvořiště - Wullowitz",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 48.6445522,
+   "lng": 14.4541271,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/11964963153",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -558771,6 +558881,16 @@
    "lng": 114.0016004,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12001081785",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Doubrava - Bad Elster 1",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.2701122,
+   "lng": 12.2477461,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/12003607534",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -559034,6 +559154,26 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Hraniční přechod Tři znaky - Drei Wappen",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.3454565,
+   "lng": 12.785813,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/12087755008",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.3408014,
+   "lng": 12.850135,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/12087755025",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -559149,7 +559289,7 @@
    "type": "Border / customs post",
    "lat": 45.4683863,
    "lng": 28.1885376,
-   "country": "",
+   "country": "RO",
    "url": "https://www.openstreetmap.org/node/12124168152",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -559201,16 +559341,6 @@
    "lng": -76.8731011,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12144986322",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Ministery of foreign afgairs in Osh",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 40.4978646,
-   "lng": 72.8187382,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/12159905404",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -559531,16 +559661,6 @@
    "lng": 15.0650253,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12229471535",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "TRA Customs",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -7.7765846,
-   "lng": 35.6955792,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/12229966626",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -559961,16 +560081,6 @@
    "lng": -66.0041379,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12338117239",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 27.5012607,
-   "lng": -99.5080039,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/12339869514",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -560527,8 +560637,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 20.3178831,
-   "lng": 100.0999537,
+   "lat": 20.3179707,
+   "lng": 100.099851,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12492884505",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -560934,41 +561044,21 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Security Control",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.9892585,
-   "lng": 10.2323075,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/12567447270",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 47.9892441,
-   "lng": 10.2325339,
+   "lat": 47.9892787,
+   "lng": 10.2327339,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12567493807",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Security Control Fast Track Zone C",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.9892874,
-   "lng": 10.2327316,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/12567493833",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 47.9892947,
-   "lng": 10.2330012,
+   "lat": 47.9892777,
+   "lng": 10.2329593,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12567493842",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -563574,6 +563664,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "US Preclearance",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 53.4249678,
+   "lng": -6.241249,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/13082068549",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "中国移民管理",
    "k": "bd",
    "type": "Border / customs post",
@@ -563774,7 +563874,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Border / customs post",
+   "name": "Eurostar Departures",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 51.5309229,
@@ -564077,8 +564177,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 47.989308,
-   "lng": 10.2322265,
+   "lat": 47.9892795,
+   "lng": 10.2322187,
    "country": "",
    "url": "https://www.openstreetmap.org/node/13189060248",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -565064,7 +565164,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Garita de Acceso Vocacional",
+   "name": "Garita",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 20.8845543,
@@ -565291,16 +565391,6 @@
    "lng": 123.5837272,
    "country": "",
    "url": "https://www.openstreetmap.org/node/13539000665",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 36.1549809,
-   "lng": -5.3452423,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13556178092",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -565611,16 +565701,6 @@
    "lng": 72.8934428,
    "country": "",
    "url": "https://www.openstreetmap.org/node/13673806542",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Balutakay Border Control Point",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 6.721121,
-   "lng": 125.353657,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13681869169",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -566337,6 +566417,26 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
+   "lat": 42.2996061,
+   "lng": -83.1000357,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/13826170505",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.299447,
+   "lng": -83.1001842,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/13826170506",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
    "lat": 49.9557664,
    "lng": 23.1123134,
    "country": "",
@@ -566507,8 +566607,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 41.9866303,
-   "lng": 22.8757745,
+   "lat": 41.9866311,
+   "lng": 22.875776,
    "country": "",
    "url": "https://www.openstreetmap.org/node/13885547359",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -566517,8 +566617,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 41.9865122,
-   "lng": 22.8758987,
+   "lat": 41.9864981,
+   "lng": 22.8759079,
    "country": "",
    "url": "https://www.openstreetmap.org/node/13885547360",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -567164,286 +567264,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.1009392,
-   "lng": 24.7438119,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649061",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.0720619,
-   "lng": 24.8230643,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649062",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.0744031,
-   "lng": 24.795438,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649063",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.0722979,
-   "lng": 24.7845872,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649064",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.0510426,
-   "lng": 24.7554256,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649065",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.0453629,
-   "lng": 24.7489736,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649066",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.048121,
-   "lng": 24.7374916,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649067",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.0524026,
-   "lng": 24.7364367,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649068",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.0184391,
-   "lng": 24.738815,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649069",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.0151155,
-   "lng": 24.7661823,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649070",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.0159725,
-   "lng": 24.89464,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649071",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 48.0068923,
-   "lng": 24.8476764,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649072",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.9726009,
-   "lng": 24.8237966,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649073",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.9572388,
-   "lng": 24.8196593,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649074",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.9444024,
-   "lng": 24.8763035,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649075",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.9459624,
-   "lng": 24.835714,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649076",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.8826297,
-   "lng": 25.1639511,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649077",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.8866724,
-   "lng": 25.1693765,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649078",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.9159725,
-   "lng": 25.0852827,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649079",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.9101138,
-   "lng": 25.1118069,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649080",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.8947569,
-   "lng": 25.145565,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649081",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.8251896,
-   "lng": 25.1606356,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649082",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.7814601,
-   "lng": 25.1687737,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649083",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.7749785,
-   "lng": 25.1244662,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649084",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.8170943,
-   "lng": 25.1003533,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649085",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.7936108,
-   "lng": 24.9517573,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649087",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.8571536,
-   "lng": 25.0032987,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649088",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "КПП ДПСУ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 47.903506,
-   "lng": 24.8611057,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/13968649089",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -567477,8 +567297,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 46.6243264,
-   "lng": 10.1903007,
+   "lat": 46.6242874,
+   "lng": 10.1902256,
    "country": "",
    "url": "https://www.openstreetmap.org/node/13972586484",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -567744,6 +567564,826 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 16.0544286,
+   "lng": -16.5063315,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14045534536",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 16.0502534,
+   "lng": -16.5065041,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14045534537",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Cetviny -  Mairspindt",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 48.6035994,
+   "lng": 14.5623719,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14049844393",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Douanes",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 2.2778481,
+   "lng": 12.0638409,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14051846542",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.4081215,
+   "lng": 130.6377049,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14056404214",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.299606,
+   "lng": -83.1012142,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14058986763",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996096,
+   "lng": -83.1013202,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14058986767",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.299608,
+   "lng": -83.1013999,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024425",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996133,
+   "lng": -83.1014879,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024428",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996172,
+   "lng": -83.1015853,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024431",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996199,
+   "lng": -83.1016761,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024434",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996228,
+   "lng": -83.1017773,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024437",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996347,
+   "lng": -83.1018721,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024440",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996422,
+   "lng": -83.1019591,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024444",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996529,
+   "lng": -83.1020658,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024448",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996652,
+   "lng": -83.1021636,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024452",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996727,
+   "lng": -83.1022579,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024456",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996815,
+   "lng": -83.1023581,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024463",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996922,
+   "lng": -83.1024578,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024470",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996014,
+   "lng": -83.1011298,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024473",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2998988,
+   "lng": -83.1036789,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024477",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2998627,
+   "lng": -83.1036361,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024480",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2998277,
+   "lng": -83.1035804,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024483",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2997836,
+   "lng": -83.1035392,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024486",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.299749,
+   "lng": -83.1034901,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024489",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2997107,
+   "lng": -83.1034361,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024492",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996744,
+   "lng": -83.1033888,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024495",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996357,
+   "lng": -83.1033387,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024499",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2996007,
+   "lng": -83.103293,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024502",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2995702,
+   "lng": -83.1032295,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024505",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2999393,
+   "lng": -83.1037257,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024508",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2999751,
+   "lng": -83.1037703,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024511",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.3000225,
+   "lng": -83.1038137,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024514",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.3000686,
+   "lng": -83.1038566,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024517",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.3001069,
+   "lng": -83.1039039,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024520",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.3001522,
+   "lng": -83.1039457,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024523",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.3001901,
+   "lng": -83.1039902,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024526",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.3002338,
+   "lng": -83.1040303,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024529",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.3002795,
+   "lng": -83.1040704,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024532",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.3003236,
+   "lng": -83.1041156,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024535",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.300373,
+   "lng": -83.1041484,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14059024538",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": -25.5092568,
+   "lng": -54.6056667,
+   "country": "PY",
+   "url": "https://www.openstreetmap.org/node/14060976474",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": -25.5097022,
+   "lng": -54.6056701,
+   "country": "PY",
+   "url": "https://www.openstreetmap.org/node/14061046102",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": -25.599914,
+   "lng": -54.5612953,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061151427",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6954935,
+   "lng": 22.8175563,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682011",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6954869,
+   "lng": 22.817632,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682012",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6954786,
+   "lng": 22.8177269,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682013",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6954696,
+   "lng": 22.8178291,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682014",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6954617,
+   "lng": 22.8179186,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682015",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6954535,
+   "lng": 22.8180121,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682016",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6954442,
+   "lng": 22.8181179,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682017",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6955379,
+   "lng": 22.817077,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682082",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6955452,
+   "lng": 22.8169779,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682083",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6955526,
+   "lng": 22.8168782,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682084",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6955588,
+   "lng": 22.8167942,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682085",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6955662,
+   "lng": 22.8166936,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682086",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6957303,
+   "lng": 22.816563,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682087",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.695742,
+   "lng": 22.816417,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682088",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.6955329,
+   "lng": 22.8171418,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14061682089",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Granični prijelaz Tržačka Raštela (BIH)",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 44.9755964,
+   "lng": 15.7835128,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14063423216",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 20.3261962,
+   "lng": 100.097066,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14072288267",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 25.8965837,
+   "lng": -97.4980296,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074407171",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.5094905,
+   "lng": 114.074465,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074843442",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.5095233,
+   "lng": 114.0745281,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074843443",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.509584,
+   "lng": 114.0746021,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074843444",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "落馬洲 Lok Ma Chau",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.5097849,
+   "lng": 114.0748497,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14074843445",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Granični prelaz Kusjak",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 44.2986961,
+   "lng": 22.5580658,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14094356362",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "ММПП «Архангельск»",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 80.8077157,
+   "lng": 47.6602149,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14094715987",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.4049089,
+   "lng": 107.5982007,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14100555162",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": -12.3134613,
+   "lng": 27.9614305,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14107105165",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Eurostar Premier",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 51.5311201,
+   "lng": -0.125359,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14120966548",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 47.3947995,
+   "lng": 9.669529,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14121864037",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 43.5698289,
+   "lng": 40.1114499,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14131425098",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 43.3520509,
+   "lng": 42.194431,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14135153922",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Lísková - Waldmünchen",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.4179471,
+   "lng": 12.7140231,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14145277271",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.0305636,
+   "lng": 8.5805739,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14155813609",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Pod Třemi znaky - Brombeerriegel",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.343847,
+   "lng": 12.7923709,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14159140183",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Všeruby - Gaishof",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 49.3445042,
+   "lng": 12.9313308,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14167190183",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Hranice - Adorf",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.3034134,
+   "lng": 12.1986383,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14175563017",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Hranice - Bad Elster/Bäranloh",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.2941664,
+   "lng": 12.195819,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14175563019",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Hraniční přechod Doubrava - Bad Elster 2",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.2697015,
+   "lng": 12.2383429,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14175654730",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 48.6721738,
+   "lng": 21.2369227,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14191831998",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "گمرک مرزی آستارا",
    "k": "bd",
    "type": "Border / customs post",
@@ -567761,16 +568401,6 @@
    "lng": -71.4316489,
    "country": "",
    "url": "https://www.openstreetmap.org/way/27638602",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Aduana Argentina",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -25.5999625,
-   "lng": -54.5619664,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/28088615",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -567841,16 +568471,6 @@
    "lng": 11.6255964,
    "country": "DE",
    "url": "https://www.openstreetmap.org/way/30824687",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Aduana Brasileira",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -25.5098252,
-   "lng": -54.5968051,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/32275354",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -568101,6 +568721,16 @@
    "lng": -123.3976018,
    "country": "",
    "url": "https://www.openstreetmap.org/way/87105296",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "5",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 44.3019478,
+   "lng": 38.7396167,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/87411756",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -569134,16 +569764,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 36.155036,
-   "lng": -5.3482277,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/177684726",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Guardia Civil-Agencia Tributaria",
    "k": "bd",
    "type": "Border / customs post",
@@ -569387,20 +570007,10 @@
    "name": "Malik chegara bojxona posti",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 40.7903749,
-   "lng": 68.5813834,
+   "lat": 40.790415,
+   "lng": 68.5813572,
    "country": "",
    "url": "https://www.openstreetmap.org/way/190577908",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Aduana de Passageiros",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -26.2548341,
-   "lng": -53.6429545,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/193283536",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -569571,16 +570181,6 @@
    "lng": 23.6259054,
    "country": "",
    "url": "https://www.openstreetmap.org/way/203657595",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 54.5428308,
-   "lng": 25.7042383,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/204355240",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -570444,16 +571044,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Aduana Brasileira",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -25.5093358,
-   "lng": -54.5964393,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/252981106",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "勐康口岸",
    "k": "bd",
    "type": "Border / customs post",
@@ -570534,16 +571124,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 36.1550346,
-   "lng": -5.3485899,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/257431086",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Tulli",
    "k": "bd",
    "type": "Border / customs post",
@@ -570591,26 +571171,6 @@
    "lng": 75.4268772,
    "country": "",
    "url": "https://www.openstreetmap.org/way/260745617",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "МАПП «Багратионовск»",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 54.3731402,
-   "lng": 20.6599388,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/261060394",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "МАПП «Гусев»",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 54.3439285,
-   "lng": 22.2993896,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/261060397",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -570974,16 +571534,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Митниця Славута-центр",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 50.291768,
-   "lng": 26.8854955,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/296078619",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -571024,7 +571574,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Oddział Celny",
+   "name": "ECM IK",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 51.1452797,
@@ -571154,16 +571704,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Aduana Argentina",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -26.2546615,
-   "lng": -53.6440286,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/308480161",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -571181,6 +571721,16 @@
    "lng": 79.1821668,
    "country": "KZ",
    "url": "https://www.openstreetmap.org/way/311062804",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Mandera Border Control",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 3.9336616,
+   "lng": 41.8696305,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/312793636",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -571474,13 +572024,13 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "中英街查验大楼",
+   "name": "Граничен премин Табановце",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 22.5483153,
-   "lng": 114.2269286,
+   "lat": 42.2349243,
+   "lng": 21.7040377,
    "country": "",
-   "url": "https://www.openstreetmap.org/way/333929444",
+   "url": "https://www.openstreetmap.org/way/336401164",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -572037,8 +572587,8 @@
    "name": "U.S. Port of Entry - Gordie Howe International Bridge",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 42.3011322,
-   "lng": -83.10165,
+   "lat": 42.3012067,
+   "lng": -83.1017749,
    "country": "",
    "url": "https://www.openstreetmap.org/way/382966624",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -572121,16 +572671,6 @@
    "lng": 51.5791871,
    "country": "",
    "url": "https://www.openstreetmap.org/way/391671440",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -25.6001049,
-   "lng": -54.5613637,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/392065153",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -572744,16 +573284,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Памежны пункт Грыгораўшчына",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 55.8210739,
-   "lng": 27.632767,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/479896373",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Аператыўная мытня",
    "k": "bd",
    "type": "Border / customs post",
@@ -572861,16 +573391,6 @@
    "lng": -67.7815441,
    "country": "",
    "url": "https://www.openstreetmap.org/way/482937571",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Aduana CDE -ANNP",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -25.5083992,
-   "lng": -54.6049033,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/483242468",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -573284,16 +573804,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Estação Aduaneira",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": -26.0568492,
-   "lng": -53.7304429,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/530867040",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Customs Inspection Facility",
    "k": "bd",
    "type": "Border / customs post",
@@ -573341,6 +573851,16 @@
    "lng": 47.789851,
    "country": "",
    "url": "https://www.openstreetmap.org/way/534919135",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 31.8545387,
+   "lng": 47.8053833,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/534925220",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -573451,16 +573971,6 @@
    "lng": 69.3455699,
    "country": "",
    "url": "https://www.openstreetmap.org/way/542010356",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Kyzyl-Art",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 39.3738197,
-   "lng": 73.3270348,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/543531423",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -573641,16 +574151,6 @@
    "lng": 114.2220408,
    "country": "",
    "url": "https://www.openstreetmap.org/way/558254264",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "落馬洲管制站 Lok Ma Chau Control Point",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 22.5110625,
-   "lng": 114.0747205,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/558261022",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -573937,8 +574437,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 22.5081966,
-   "lng": 114.0745516,
+   "lat": 22.5081555,
+   "lng": 114.0745467,
    "country": "",
    "url": "https://www.openstreetmap.org/way/629889553",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -574274,6 +574774,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "吉木乃口岸",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 47.5029391,
+   "lng": 85.6139453,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/676534736",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -574501,6 +575011,16 @@
    "lng": 48.7418196,
    "country": "",
    "url": "https://www.openstreetmap.org/way/697562008",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Гранични прелаз Прешево",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.2397924,
+   "lng": 21.702427,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/697622826",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -576567,8 +577087,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 31.921335,
-   "lng": 35.2255371,
+   "lat": 31.9213615,
+   "lng": 35.225554,
    "country": "",
    "url": "https://www.openstreetmap.org/way/888091601",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -576737,16 +577257,6 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 52.6303286,
-   "lng": 39.5400875,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/897973998",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
    "lat": 44.160402,
    "lng": 80.395377,
    "country": "",
@@ -576878,7 +577388,7 @@
    "k": "bd",
    "type": "Border / customs post",
    "lat": -41.2724897,
-   "lng": 174.7783757,
+   "lng": 174.7783749,
    "country": "",
    "url": "https://www.openstreetmap.org/way/908338684",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -577014,7 +577524,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Arrival Passport Control (South)",
+   "name": "到着入管",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 35.7731715,
@@ -577091,6 +577601,16 @@
    "lng": 131.9862281,
    "country": "",
    "url": "https://www.openstreetmap.org/way/945160254",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Cửa khẩu Tân Thanh",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 22.0028433,
+   "lng": 106.6827746,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/946173208",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -577307,16 +577827,6 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 31.5553776,
-   "lng": 34.5372431,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/971360246",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
    "lat": 28.5621675,
    "lng": 97.0837202,
    "country": "",
@@ -577331,16 +577841,6 @@
    "lng": 38.5231031,
    "country": "",
    "url": "https://www.openstreetmap.org/way/973298536",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 31.554232,
-   "lng": 34.5350654,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/974000971",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -577504,7 +578004,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Post vamal RMN Gîsca",
+   "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 46.7893321,
@@ -577641,6 +578141,16 @@
    "lng": 26.3697235,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1005828316",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Cửa khẩu Quốc tế Hữu Nghị",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 21.9711025,
+   "lng": 106.710891,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1010380617",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -580497,8 +581007,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 37.0318525,
-   "lng": 35.1203963,
+   "lat": 37.0322771,
+   "lng": 35.1212916,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1221066726",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -580564,7 +581074,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "ဝ နယ်ခြားစစ်ဆေးရေးဂိတ်",
+   "name": "ဝ နယ်ခြားစစ်ဆေးရေးဂိတ် 缅甸佤邦南邓特区检查站",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 23.4788807,
@@ -581627,8 +582137,8 @@
    "name": "Kajo keji County & Moyo District Border Crossing (South Sudan & Uganda Border Crossing)",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 3.7048215,
-   "lng": 31.6761748,
+   "lat": 3.7063632,
+   "lng": 31.6764162,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1353908497",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -583064,16 +583574,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Контрольный пост",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 54.7717354,
-   "lng": 25.9305897,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1509165258",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -583244,16 +583744,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Buko Dai Security Peaje",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 8.2774849,
-   "lng": -81.6666335,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1535107272",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -583291,6 +583781,236 @@
    "lng": -5.3456522,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1539469984",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 45.1350895,
+   "lng": 18.0125597,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1539707995",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 25.667003,
+   "lng": 89.2997174,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1541237327",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 25.6661782,
+   "lng": 89.3002235,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1541237328",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 16.0501419,
+   "lng": -16.5066608,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1545095930",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 42.4080915,
+   "lng": 130.6375877,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1545421583",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Dogana di Saint-Rhemy-En-Bosses",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 45.8685703,
+   "lng": 7.165313,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1546995505",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 36.6179142,
+   "lng": 27.8390818,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1547133630",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 43.4628964,
+   "lng": -76.5110802,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1547943345",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 43.464157,
+   "lng": -76.5106009,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1547943346",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 43.4125739,
+   "lng": 40.8317517,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1548040549",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 53.1783973,
+   "lng": 7.2203951,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1548340288",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": -22.3790683,
+   "lng": -62.5230311,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1550425859",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 19.8952988,
+   "lng": -70.9597792,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1552375981",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Dogana",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 45.6638234,
+   "lng": 13.7632199,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1553793644",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 27.3850928,
+   "lng": 83.7969336,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1554232795",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 33.7548013,
+   "lng": 74.008275,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1556264668",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 33.754722,
+   "lng": 74.0077715,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1556264669",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 33.7540276,
+   "lng": 74.0073232,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1556264670",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 33.7537323,
+   "lng": 74.0073532,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1556264671",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.0293319,
+   "lng": 8.5803567,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1556402690",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 50.029793,
+   "lng": 8.5804758,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1556402723",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Portineria Autobotti ISAB Nord",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 37.1823705,
+   "lng": 15.1817572,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1556867312",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
+   "name": "Border / customs post",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 57.0063912,
+   "lng": 24.1087711,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1559282287",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   }
  ]
