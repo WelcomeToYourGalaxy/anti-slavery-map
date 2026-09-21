@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-21T09:37:37.030382+00:00",
+ "generated": "2026-09-21T12:36:06.995268+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -425344,6 +425344,16 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
+   "name": "Kasachisches Honorarkonsulat",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 49.2291064,
+   "lng": 6.9952687,
+   "country": "KZ",
+   "url": "https://www.openstreetmap.org/node/14203393987",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
    "name": "باغ قلهک سفارت انگلستان",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -431338,7 +431348,7 @@
    "k": "dp",
    "type": "Embassy / consulate",
    "lat": 38.9088663,
-   "lng": -77.0361257,
+   "lng": -77.036125,
    "country": "KZ",
    "url": "https://www.openstreetmap.org/way/67087057",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
