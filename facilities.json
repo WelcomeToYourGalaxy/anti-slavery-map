@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-21T22:13:32.783452+00:00",
+ "generated": "2026-09-22T03:34:42.293025+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -165774,16 +165774,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Federal Courthouse",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 36.1651449,
-   "lng": -115.1426154,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/130585560",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "Amtsgericht Husum",
    "k": "ch",
    "type": "Courthouse",
@@ -180751,6 +180741,16 @@
    "lng": -115.1430191,
    "country": "",
    "url": "https://www.openstreetmap.org/way/206147645",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Federal Courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 36.165059,
+   "lng": -115.1425451,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/206147648",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -557144,11 +557144,11 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Attari Border",
+   "name": "Attari/Wagah Border",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 31.6046362,
-   "lng": 74.5731156,
+   "lat": 31.6046353,
+   "lng": 74.5731088,
    "country": "",
    "url": "https://www.openstreetmap.org/node/11397384982",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -559174,16 +559174,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "سرحد واہگہ",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 31.6046353,
-   "lng": 74.5731088,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/12069529032",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -559397,8 +559387,8 @@
    "name": "Passport Control",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 55.948548,
-   "lng": -3.3620152,
+   "lat": 55.949344,
+   "lng": -3.3621439,
    "country": "",
    "url": "https://www.openstreetmap.org/node/12144833824",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -574368,7 +574358,7 @@
    "k": "bd",
    "type": "Border / customs post",
    "lat": 31.6009418,
-   "lng": 74.5697927,
+   "lng": 74.5697937,
    "country": "",
    "url": "https://www.openstreetmap.org/way/586692563",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
