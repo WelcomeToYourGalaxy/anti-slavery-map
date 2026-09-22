@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-22T11:15:30.460175+00:00",
+ "generated": "2026-09-22T16:41:46.217248+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -425414,6 +425414,16 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
+   "name": "Embassy of Georgia to the State of Kuwait",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 29.2771683,
+   "lng": 48.0842874,
+   "country": "GE",
+   "url": "https://www.openstreetmap.org/node/14206674752",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
    "name": "باغ قلهک سفارت انگلستان",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -439074,7 +439084,7 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Die Taipeh Vertretung in der Bundesrepublik Deutschland (Taiwan)",
+   "name": "Taipeh Vertretung in der Bundesrepublik Deutschland",
    "k": "dp",
    "type": "Embassy / consulate",
    "lat": 53.5698309,
