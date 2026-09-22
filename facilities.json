@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-22T03:34:42.293025+00:00",
+ "generated": "2026-09-22T11:15:30.460175+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -144161,6 +144161,16 @@
    "lng": -57.1290451,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14204603932",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Juzgado de Paz Realicó",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -35.0388527,
+   "lng": -64.2476629,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14205557466",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -425394,6 +425404,16 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
+   "name": "UNRC",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 39.0226794,
+   "lng": 125.7958725,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14205978401",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
    "name": "باغ قلهک سفارت انگلستان",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -490274,7 +490294,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "ГКПП \"Капитан Андреево - Капъкуле\"",
+   "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 41.7180355,
@@ -490284,7 +490304,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "ГКПП \"Капитан Андреево - Капъкуле\"",
+   "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 41.7169911,
@@ -492061,16 +492081,6 @@
    "lng": 22.4587411,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1063852172",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "ГКПП \"Капитан Андреево - Капъкуле\"",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 41.7177037,
-   "lng": 26.351169,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/1064562491",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
@@ -533374,7 +533384,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "ГКПП \"Капитан Андреево - Капъкуле\"",
+   "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 41.7173978,
