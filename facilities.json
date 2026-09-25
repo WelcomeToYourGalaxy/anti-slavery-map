@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-25T03:49:14.191173+00:00",
+ "generated": "2026-09-25T11:34:11.325013+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -70954,36 +70954,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Ubon Ratchathani Kwaeng Court",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 15.2317712,
-   "lng": 104.8575153,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/5372106237",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Ubon Ratchathani Provincial Court",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 15.23338,
-   "lng": 104.8570561,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/5372106238",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Ubon Ratchathani Juvenile and Family Court",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 15.2331426,
-   "lng": 104.8547075,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/5372106239",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "Courthouse",
    "k": "ch",
    "type": "Courthouse",
@@ -111164,16 +111134,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Уставен суд на Северна Македонија",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 41.9966906,
-   "lng": 21.4347067,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/10267084007",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "Palais de Justice de Bankass",
    "k": "ch",
    "type": "Courthouse",
@@ -142471,16 +142431,6 @@
    "lng": 77.2353696,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14019358401",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Удомельский городской суд",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 57.871467,
-   "lng": 35.0015911,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/14021742679",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -266714,6 +266664,26 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "ศาลแขวงอุบลราชธานี",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 15.2318133,
+   "lng": 104.8575432,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/841644182",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "ศาลจังหวัดอุบลราชธานี",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 15.2328557,
+   "lng": 104.8573459,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/841644183",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "دادسرای ناحیه ۱۸",
    "k": "ch",
    "type": "Courthouse",
@@ -306944,6 +306914,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "ศาลเยาวชนและครอบครัวจังหวัดอุบลราชธานี",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 15.2331086,
+   "lng": 104.8546975,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1459673508",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Municipal Circuit Trial Court of Rizal-Sibutad",
    "k": "ch",
    "type": "Courthouse",
@@ -311901,6 +311881,16 @@
    "lng": -82.6435479,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1562084268",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Уставен суд на Северна Македонија",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 41.9966165,
+   "lng": 21.4347574,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1562150985",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -375681,16 +375671,6 @@
    "lng": -99.2096718,
    "country": "NZ",
    "url": "https://www.openstreetmap.org/node/6992623920",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
-   "name": "Embassy of New Zealand",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 41.9200854,
-   "lng": 12.5031755,
-   "country": "NZ",
-   "url": "https://www.openstreetmap.org/node/6992668915",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
