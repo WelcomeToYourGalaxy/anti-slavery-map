@@ -1,5 +1,5 @@
 {
- "generated": "2026-09-25T21:39:51.785617+00:00",
+ "generated": "2026-09-26T04:26:48.193332+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -144174,6 +144174,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "平度市人民法院旧店法庭",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 36.9912733,
+   "lng": 120.2036667,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14217618475",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -167087,7 +167097,7 @@
    "name": "Corte Superior de Justicia de Áncash",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -9.5307442,
+   "lat": -9.5307615,
    "lng": -77.5289847,
    "country": "",
    "url": "https://www.openstreetmap.org/way/136789256",
@@ -311764,7 +311774,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Courthouse",
+   "name": "Macoupin County Courthouse",
    "k": "ch",
    "type": "Courthouse",
    "lat": 39.2792253,
