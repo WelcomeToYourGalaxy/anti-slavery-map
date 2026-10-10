@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-10T12:07:42.171128+00:00",
+ "generated": "2026-10-10T17:14:15.097728+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -312504,6 +312504,26 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Hodgeman County Courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 38.0841159,
+   "lng": -99.8931973,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1567105125",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "茨榆坨人民法庭",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 41.5141925,
+   "lng": 122.8763864,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1567111745",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Delegation of the European Commission in South Africa",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -401167,8 +401187,8 @@
    "name": "Botschaft des Königreichs Lesotho",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 52.3934839,
-   "lng": 13.2709697,
+   "lat": 52.3933773,
+   "lng": 13.2713042,
    "country": "LS",
    "url": "https://www.openstreetmap.org/node/10078539466",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
