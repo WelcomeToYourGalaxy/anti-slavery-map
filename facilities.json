@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:23:35.092161+00:00",
+ "generated": "2026-12-05T06:01:43.275767+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -140084,6 +140084,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 8.5172568,
+   "lng": -80.3553207,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14454253857",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -140547,8 +140557,8 @@
    "name": "Complejo Judicial de Paloquemao",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 4.616982,
-   "lng": -74.0878255,
+   "lat": 4.6171262,
+   "lng": -74.0878441,
    "country": "",
    "url": "https://www.openstreetmap.org/way/24421904",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -156864,7 +156874,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Sąd rejonowy w Pruszkowie",
+   "name": "Sąd Rejonowy w Pruszkowie",
    "k": "ch",
    "type": "Courthouse",
    "lat": 52.1628343,
@@ -220051,16 +220061,6 @@
    "lng": -79.1551367,
    "country": "",
    "url": "https://www.openstreetmap.org/way/446709405",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Courthouse",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 40.6232308,
-   "lng": -79.1511833,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/446709437",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
