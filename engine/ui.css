@@ -191,3 +191,7 @@ html body #indexPanel.collapsed { bottom: auto !important; }
 #uiAbout .uib-b p, #uiHow .uib-b p { margin: 0 0 9px; }
 #uiAbout .uib-b a, #uiWorld .uib-b a:not(.tw-visit), #infoBody .tracker-desc + div > a { color: var(--accent-hi, #a9c79a); }
 #uiWorld .tracker-name { font-size: 12.5px; }
+/* Drag the inner edge of a side column to change its width */
+.colgrip { position: fixed; top: 70px; bottom: 18px; width: 8px; z-index: 1003; cursor: ew-resize; touch-action: none; }
+.colgrip::after { content: ""; position: absolute; top: 0; bottom: 0; left: 3px; width: 2px; border-radius: 1px; background: transparent; transition: background .15s; }
+.colgrip:hover::after, .colgrip.on::after { background: var(--accent-hi, #a9c79a); opacity: .7; }

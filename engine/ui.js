@@ -100,7 +100,7 @@
     document.body.appendChild(b);
     drag(b, b.querySelector(".uib-h"));
     boxNav(b, b.querySelector(".uib-h"), b.querySelector(".uib-h > button")); sizable(b);
-    b.querySelector(".uib-h button").addEventListener("click", function () { b.classList.remove("open"); if (b._onClose) b._onClose(); place(); });
+    b.querySelector(".uib-h > button").addEventListener("click", function () { b.classList.remove("open"); if (b._onClose) b._onClose(); place(); });
     ["mousedown", "wheel", "dblclick", "click", "touchstart"].forEach(function (t) { b.addEventListener(t, function (e) { e.stopPropagation(); }, { passive: true }); });
     return b;
   }
@@ -169,6 +169,53 @@
       '<p class="ww-intro" style="margin-top:10px">International bodies (the ILO, UN mechanisms, regional courts and commissions, complaint procedures) are the round INT markers on the map. Click one for its sources. If someone is in immediate danger, call the local emergency number first.</p>';
   }
 
+  /* When the top-left box is folded up, the index moves up to sit right under it. */
+  function hugIndex() {
+    var ip = $("#indexPanel"); if (!ip || !keyPanel) return;
+    if (keyPanel.classList.contains("collapsed") && innerWidth > 900) ip.style.setProperty("top", Math.round(keyPanel.getBoundingClientRect().bottom + 9) + "px", "important");
+    else ip.style.removeProperty("top");
+  }
+  /* ---------- side columns: drag their inner edge to change their width ---------- */
+  var COLW = { l: 300, r: 0 };
+  try { var sv = JSON.parse(localStorage.getItem("asmColW") || "null"); if (sv) COLW = sv; } catch (e) {}
+  function setColW(side, w) {
+    if (side === "l") {
+      w = Math.max(220, Math.min(560, Math.round(w))); COLW.l = w;
+      var c = $("#cnCol"); if (c) c.style.width = w + "px";
+      var ip = $("#indexPanel"); if (ip) ip.style.setProperty("width", w + "px", "important");
+    } else {
+      w = Math.max(200, Math.min(560, Math.round(w))); COLW.r = w;
+      var rb = $("#rightbar"); if (rb) rb.style.setProperty("width", w + "px", "important");
+      var lg = $("#legend"); if (lg) lg.style.setProperty("max-width", "none", "important");
+    }
+    try { localStorage.setItem("asmColW", JSON.stringify(COLW)); } catch (e) {}
+    placeGrips(); reflowInfo(); place(); placeBar(); hugIndex();
+  }
+  var gripL, gripR;
+  function placeGrips() {
+    var c = $("#cnCol"), rb = $("#rightbar");
+    if (gripL && c) { var r = c.getBoundingClientRect(); gripL.style.display = r.width && innerWidth > 640 ? "" : "none"; gripL.style.left = Math.round(r.right - 3) + "px"; }
+    if (gripR && rb) { var q = rb.getBoundingClientRect(); gripR.style.display = q.width && innerWidth > 640 ? "" : "none"; gripR.style.left = Math.round(q.left - 5) + "px"; }
+  }
+  function grip(side) {
+    var g = mk('<div class="colgrip" title="Drag to change the width"></div>'); document.body.appendChild(g);
+    g.addEventListener("pointerdown", function (e) {
+      if (e.button !== 0) return; e.preventDefault(); e.stopPropagation(); g.setPointerCapture(e.pointerId); g.classList.add("on");
+      var x0 = e.clientX, w0 = side === "l" ? $("#cnCol").getBoundingClientRect().width : $("#rightbar").getBoundingClientRect().width;
+      var mv = function (ev) { setColW(side, side === "l" ? w0 + ev.clientX - x0 : w0 - (ev.clientX - x0)); };
+      var up = function () { g.classList.remove("on"); g.removeEventListener("pointermove", mv); g.removeEventListener("pointerup", up); };
+      g.addEventListener("pointermove", mv); g.addEventListener("pointerup", up);
+    });
+    return g;
+  }
+  function columns() {
+    gripL = grip("l"); gripR = grip("r");
+    if (COLW.l && COLW.l !== 300) setColW("l", COLW.l);
+    if (COLW.r) setColW("r", COLW.r);
+    placeGrips(); setTimeout(placeGrips, 1500);
+    addEventListener("resize", function () { placeGrips(); hugIndex(); });
+  }
+
   /* ---------- layout ---------- */
   var col, keyPanel, patPanel, summary, country, how, about, world, hint;
   function openWorldwide() { if (!world) return; world.classList.add("open"); world.querySelector(".uib-b").scrollTop = 0; centre(world, 560); world.style.zIndex = 1300; }
@@ -187,7 +234,7 @@
     var wp = $("#wirePanel"); if (wp) wp.style.display = "none";
     [keyPanel, patPanel].forEach(function (p) {
       var h = p.querySelector(".uip-h");
-      h.addEventListener("click", function (e) { if (e.target.closest(".ib")) return; p.classList.toggle("collapsed"); h.querySelector(".uip-t").textContent = p.classList.contains("collapsed") ? "+" : "−"; reflowInfo(); });
+      h.addEventListener("click", function (e) { if (e.target.closest(".ib")) return; p.classList.toggle("collapsed"); h.querySelector(".uip-t").textContent = p.classList.contains("collapsed") ? "+" : "−"; hugIndex(); reflowInfo(); });
       ["wheel", "mousedown", "dblclick", "click"].forEach(function (t) { p.addEventListener(t, function (e) { e.stopPropagation(); }, { passive: true }); });
     });
 
@@ -218,6 +265,7 @@
       $("#worldBtn").addEventListener("click", function () { toggle(world, 560); });
     }
     window.__uiPlace = place;
+    columns();
     addEventListener("resize", function () { place(); placeBar(); });
   }
   function toggle(b, w) { if (b.classList.contains("open")) { b.classList.remove("open"); return; } b.classList.add("open"); b.scrollTop = 0; centre(b, w); }
