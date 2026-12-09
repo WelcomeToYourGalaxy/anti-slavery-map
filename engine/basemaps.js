@@ -772,6 +772,23 @@ function placeLayers() {
   ];
 }
 
+/* ---------- polar caps ----------
+   On the globe MapLibre fills the area past 85 degrees by stretching the last row of
+   each map square to the pole, which draws the imagery there as radial streaks. A
+   band in the colour of the sea (north) and the ice (south) fades in short of 85 degrees and covers the cap evenly. Only
+   the imagery basemaps need it, and only on the globe. */
+// [north: the Arctic Ocean as each basemap draws it, south: the Antarctic ice]
+const POLE_COLOUR = { atlas: ["#469484", "#fcfbe0"], satellite: ["#20384a", "#e4e8e8"] };
+const poleFill = (c) => ["case", ["==", ["get", "s"], 1], c[1], c[0]];
+function poleBands() {
+  const f = [], band = (a, b, o) => ({ type: "Feature", properties: { o, s: b <= 0 ? 1 : 0 }, geometry: { type: "Polygon", coordinates: [[[-180, a], [180, a], [180, b], [-180, b], [-180, a]]] } });
+  // North: open ocean only from about 83.8 degrees (Greenland and Ellesmere reach 83.6), so the fade is short.
+  [[83.8, 84.1, 0.2], [84.1, 84.4, 0.45], [84.4, 84.7, 0.72], [84.7, 90, 1]].forEach(([a, b, o]) => f.push(band(a, b, o)));
+  // South: the Antarctic ice is the colour of the cap, so it can fade in over a wider band.
+  [[77, 79, 0.15], [79, 81, 0.35], [81, 83, 0.6], [83, 84.3, 0.85], [84.3, 90, 1]].forEach(([a, b, o]) => f.push(band(-b, -a, o)));
+  return { type: "FeatureCollection", features: f };
+}
+
 /* ---------- attach to a Leaflet map ---------- */
 function create(container, opts) {
   opts = opts || {};
@@ -841,6 +858,7 @@ function create(container, opts) {
     if (k === "atlas" || k === "satellite") for (const p in BASE_GRADE[k]) map.setPaintProperty("base", p, BASE_GRADE[k][p]);
     show("hillshade", k === "atlas");
     show("plate-base", k === "atlas");
+    poles();
     // CARTO's picture of names only where the basemap has no names of its own.
     show("labels", k === "night" || k === "outlines");
     for (const n of ["atlas", "satellite"]) for (const l of nameLayers(n)) show(l.id, n === k);
@@ -850,10 +868,20 @@ function create(container, opts) {
     if (opts.onApply) opts.onApply(k);
   }
   function attribution() {}
+  function poles() {
+    if (!map.getLayer("pole-caps")) return;
+    let globe = true; try { const pr = map.getProjection && map.getProjection(); globe = !pr || pr.type !== "mercator"; } catch (e) {}
+    const c = POLE_COLOUR[state.kind];
+    if (c) map.setPaintProperty("pole-caps", "fill-color", poleFill(c));
+    show("pole-caps", !!c && globe);
+  }
   map.on("load", () => {
     map.addLayer(washLayer(state));
     map.addLayer({ id: "plate-base", type: "raster", source: "plate-base", layout: { visibility: "none" },
       paint: { "raster-opacity": zs(PLATE.fadeIn, 1, PLATE.fadeOut, 0), "raster-fade-duration": 0 } });
+    map.addSource("pole-caps", { type: "geojson", data: poleBands() });
+    map.addLayer({ id: "pole-caps", type: "fill", source: "pole-caps", layout: { visibility: "none" },
+      paint: { "fill-color": poleFill(POLE_COLOUR.atlas), "fill-opacity": ["get", "o"], "fill-antialias": false } });
     share("osm", OSM_SOURCE);
     add(placeLayers());
     for (const id of ["outline-places-dot", "outline-places-name"]) show(id, true);
@@ -866,6 +894,7 @@ function create(container, opts) {
   return {
     set(k) { if (!build[k]) throw new Error("unknown basemap " + k); state.want = k; if (state.ready) apply(k); },
     current() { return state.ready ? state.kind : state.want; },
+    poles() { if (state.ready) poles(); },
     maplibre: map,
   };
 }

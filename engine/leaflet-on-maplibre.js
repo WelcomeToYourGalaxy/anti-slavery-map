@@ -636,7 +636,17 @@ Marker.prototype._onAddTo = function (map) {
   var self = this, icon = this.options.icon || new DivIcon({ html: '<div style="width:12px;height:12px;border-radius:50%;background:#ffd24a;border:2px solid #06090a"></div>', className: "", iconSize: [12, 12] });
   var el = this._el = icon.createIcon();
   var o = icon.options, s = o.iconSize ? toPoint(o.iconSize) : new Point(12, 12), a = o.iconAnchor ? toPoint(o.iconAnchor) : new Point(s.x / 2, s.y / 2);
-  this._mk = new ml.Marker({ element: el, anchor: "top-left", offset: [-a.x, -a.y], opacityWhenCovered: "0" }).setLngLat([this._latlng.lng, this._latlng.lat]).addTo(map._ml);
+  var mk = this._mk = new ml.Marker({ element: el, anchor: "top-left", offset: [-a.x, -a.y], opacityWhenCovered: "0" });
+  // MapLibre moves a marker to whichever copy of the world is nearest the centre. On the flat map there is only one
+  // world (renderWorldCopies is off), so that put markers out past the map's edge. Keep each marker at its own place.
+  var upd0 = mk._update;
+  if (typeof upd0 === "function") mk._update = function (e) {
+    var m = map._ml, t = m && m.transform, dp = t && t.getCoveringTilesDetailsProvider && t.getCoveringTilesDetailsProvider();
+    if (!dp || t.renderWorldCopies !== false || typeof dp.allowWorldCopies !== "function") return upd0(e);
+    var keep = dp.allowWorldCopies; dp.allowWorldCopies = function () { return false; };
+    try { return upd0(e); } finally { dp.allowWorldCopies = keep; }
+  };
+  mk.setLngLat([this._latlng.lng, this._latlng.lat]).addTo(map._ml);
   if (this.options.interactive !== false) {
     el.style.cursor = "pointer";
     el.addEventListener("click", function (ev) { ev.stopPropagation(); var e = { latlng: self._latlng, originalEvent: ev, containerPoint: map.mouseEventToContainerPoint(ev) }; if (self.listens("click") || self._popupContent != null) { self.fire("click", e, true); if (self._popupContent != null) self.openPopup(); } else map.fire("click", e); });

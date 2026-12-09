@@ -146,3 +146,48 @@ html body #indexPanel.collapsed { bottom: auto !important; }
 /* the child networks box starts right under its title */
 #cnKeyHost > #cnSec.cn-blk { margin-top: 0; padding-top: 0; border-top: 0; }
 #cnKeyHost #cnCov > p:first-child { margin-top: 0 !important; }
+
+/* Back and forward on every box */
+.bnav { display: inline-flex; gap: 3px; flex: 0 0 auto; }
+.bnav button { width: 22px; height: 20px; padding: 0; border-radius: 5px; border: 1px solid var(--line, rgba(149,171,150,.35)); background: rgba(255,255,255,.05); color: #dcdcd4; font: 700 14px/1 Georgia, serif; cursor: pointer; }
+.bnav button:hover:not(:disabled) { background: var(--accent, rgba(63,107,69,.8)); }
+.bnav button:disabled { opacity: .3; cursor: default; }
+#infoPanel > .bnav { position: absolute; top: 7px; left: 9px; z-index: 2; padding: 2px; border-radius: 7px; background: var(--card, rgba(13,22,23,.97)); }
+.cnbox .grip .bnav { position: absolute; left: 12px; top: 2px; }
+#guideHead .bnav { margin-right: 4px; }
+#guideHead #guideTitle { flex: 1; }
+
+/* Every box can be resized from its bottom-right corner */
+.sizable { resize: both; min-width: 240px; min-height: 120px; }
+.uibox.sizable, #infoPanel.sizable, #guidePanel.sizable { overflow: hidden; }
+.cnbox.sizable { overflow: auto; }
+
+/* The Worldwide box, and the row that opens it at the end of each country's list */
+.ww-link { margin: 12px 0 2px; padding: 8px 10px; border: 1px solid var(--accent-soft); border-radius: 8px; cursor: pointer; background: rgba(255,255,255,.03); }
+.ww-link:hover { background: rgba(255,255,255,.07); }
+.ww-link-t { display: block; font-weight: 700; font-size: 11.5px; color: #dcdcd4; }
+.ww-link-d { display: block; font-size: 10.5px; color: #a9ab9c; line-height: 1.45; margin-top: 2px; }
+#uiWorld .uib-b { font-size: 12px; line-height: 1.5; }
+#uiWorld .ww-intro { margin: 0 0 8px; color: #d3d4cc; }
+#uiAbout .uib-b h4 { margin: 14px 0 4px; font-size: 12.5px; color: #e6e6e1; }
+#uiAbout .uib-b ul { margin: 4px 0 8px; padding-left: 18px; }
+#uiAbout .uib-b li { margin: 3px 0; }
+.top-src-h .ts-why { font-weight: 400; color: #8f927f; margin-left: 4px; font-size: 10px; letter-spacing: 0; }
+
+/* The top-left box */
+#cnKeyHost .cn-intro { margin: 2px 0 4px !important; }
+#cnKeyHost .cn-intro-l { margin: 0 0 6px; padding-left: 15px; }
+#cnKeyHost .cn-intro-l li { margin: 2px 0; }
+#cnKeyHost label.chk.sub { margin-left: 18px; }
+#cnKeyHost .kindbar { margin: 4px 0 8px; padding: 6px 8px; border: 1px solid var(--accent-soft); border-radius: 7px; font-size: 10.5px; line-height: 1.45; background: rgba(255,255,255,.04); }
+.kindrow.on b { color: #fff; }
+.kindgo { text-decoration: none; }
+.kindgo:hover b { text-decoration: underline; }
+.scale-dir { margin: -2px 0 6px !important; }
+/* Title and header buttons leave room for the basemap bar */
+@media (max-width: 1560px) { #header h1 { font-size: 18px !important; } }
+@media (max-width: 1300px) { #header h1 { font-size: 15px !important; } #hdrBtns button { padding: 4px 7px; } }
+.uibox > .uib-h > span.bnav { flex: 0 0 auto; }
+#uiAbout .uib-b p, #uiHow .uib-b p { margin: 0 0 9px; }
+#uiAbout .uib-b a, #uiWorld .uib-b a:not(.tw-visit), #infoBody .tracker-desc + div > a { color: var(--accent-hi, #a9c79a); }
+#uiWorld .tracker-name { font-size: 12.5px; }

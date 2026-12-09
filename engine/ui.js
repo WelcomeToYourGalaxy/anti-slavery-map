@@ -52,10 +52,54 @@
     });
     document.addEventListener("mouseup", function () { on = false; });
   }
+  /* ---------- back and forward, on every box ----------
+     Each box keeps its own list of what it has shown. A step back re-runs what
+     opened that view, so the map's selection follows the box. */
+  function boxNav(box, host, before) {
+    if (box._nav) return box._nav;
+    var H = { list: [], i: -1, busy: false };
+    var nav = mk('<span class="bnav"><button type="button" class="bnav-b" title="Back" aria-label="Back">\u2039</button><button type="button" class="bnav-f" title="Forward" aria-label="Forward">\u203a</button></span>');
+    host.insertBefore(nav, before === undefined ? host.firstChild : before);
+    var bb = nav.children[0], ff = nav.children[1];
+    function upd() { bb.disabled = H.i <= 0; ff.disabled = H.i >= H.list.length - 1; }
+    H.push = function (key, run) {
+      if (H.busy) return;
+      if (H.i >= 0 && H.list[H.i].key === key) { H.list[H.i].run = run; return; }
+      H.list = H.list.slice(0, H.i + 1); H.list.push({ key: key, run: run });
+      if (H.list.length > 80) H.list.shift();
+      H.i = H.list.length - 1; upd();
+    };
+    H.go = function (d) {
+      var j = H.i + d; if (j < 0 || j >= H.list.length) return;
+      H.i = j; H.busy = true;
+      try { H.list[j].run(); } catch (e) { console.warn("[box history]", e); }
+      H.busy = false; upd();
+    };
+    bb.addEventListener("click", function (e) { e.stopPropagation(); H.go(-1); });
+    ff.addEventListener("click", function (e) { e.stopPropagation(); H.go(1); });
+    ["mousedown", "pointerdown"].forEach(function (t) { nav.addEventListener(t, function (e) { e.stopPropagation(); }); });
+    upd(); box._nav = H; return H;
+  }
+  window.__boxNav = boxNav;
+  /* Every box can be resized from its bottom-right corner. Grabbing the corner pins
+     the box where it is, so the layout code stops placing it. */
+  function sizable(el) {
+    if (!el || el._szb) return; el._szb = true; el.classList.add("sizable");
+    el.addEventListener("pointerdown", function (e) {
+      var r = el.getBoundingClientRect();
+      if (e.button !== 0 || e.clientX < r.right - 18 || e.clientY < r.bottom - 18) return;
+      el.style.left = r.left + "px"; el.style.top = r.top + "px"; el.style.right = "auto"; el.style.bottom = "auto";
+      el.style.transform = "none"; el.style.transition = "none"; el.classList.add("moved");
+      el.style.width = r.width + "px"; el.style.height = r.height + "px"; el.style.maxHeight = "none"; el.style.maxWidth = "none";
+      el._moved = true; el._sized = true;
+    }, true);
+  }
+  window.__sizable = sizable;
   function box(id, title, cls) {
     var b = mk('<div id="' + id + '" class="uibox ' + (cls || "") + '" role="dialog"><div class="uib-h"><span>' + esc(title) + '</span><button type="button" title="Close" aria-label="Close">×</button></div><div class="uib-b"></div></div>');
     document.body.appendChild(b);
     drag(b, b.querySelector(".uib-h"));
+    boxNav(b, b.querySelector(".uib-h"), b.querySelector(".uib-h > button")); sizable(b);
     b.querySelector(".uib-h button").addEventListener("click", function () { b.classList.remove("open"); if (b._onClose) b._onClose(); place(); });
     ["mousedown", "wheel", "dblclick", "click", "touchstart"].forEach(function (t) { b.addEventListener(t, function (e) { e.stopPropagation(); }, { passive: true }); });
     return b;
@@ -66,7 +110,8 @@
     w = Math.min(w, m.r - m.l, innerWidth - 24);
     b.style.width = w + "px"; b.style.maxHeight = (maxH || innerHeight - 100) + "px";
     b.style.left = Math.round(m.l + (m.r - m.l - w) / 2) + "px";
-    b.style.top = Math.max(70, Math.round((innerHeight - Math.min(b.offsetHeight || 300, maxH || 600)) / 2)) + "px";
+    var mh = maxH || innerHeight - 100, top = Math.max(70, Math.round((innerHeight - Math.min(b.offsetHeight || 300, mh)) / 2));
+    b.style.top = top + "px"; b.style.maxHeight = Math.min(mh, innerHeight - top - 14) + "px";
   }
 
   /* The free middle of the screen: right of the second column, left of the right-hand bar. */
@@ -79,14 +124,61 @@
     return { l: l, r: r };
   }
 
+  /* ---------- the About box ---------- */
+  var ABOUT_HTML =
+    '<p>Forced labour is work a person cannot refuse and cannot leave. The ILO, Walk Free and IOM put the number at <b>27.6 million people</b> on any given day in 2021, with a further 22 million in forced marriage. Child labour is counted separately: the ILO and UNICEF found <b>138 million children</b> in child labour in 2024, 54 million of them in work classed as hazardous. Both figures are estimates built from household surveys in a minority of countries. Nobody has counted this directly, so every number here is a floor rather than a total.</p>' +
+    '<p>Almost none of it looks like a chain. It looks like a recruitment fee that turns into a debt, a passport held &ldquo;for safekeeping&rdquo;, a contract signed in a language the worker does not read, wages docked for housing and food until nothing is left, and a manager who says the police will be called if anyone walks. The coercion is financial and legal far more often than it is physical, which is why it survives inside ordinary companies with ordinary paperwork.</p>' +
+    '<p>That paperwork is also where it becomes findable. Customs entries, factory audits, labour-inspection findings, court judgments, company statements filed under supply-chain laws, and import-ban lists naming specific firms are all public records. So are the US list of goods produced by child or forced labour and the EU rules that, from December 2027, bar such goods from the single market.</p>' +
+    '<h4>What the map holds</h4>' +
+    '<ul>' +
+    '<li><b>Forced labour and child labour cases and sites:</b> raids, rescues, prosecutions, inspections and reports, placed where they happened. Colour shows how serious the record is.</li>' +
+    '<li><b>Trafficking corridors:</b> where identified victims were taken from and to, from the Counter-Trafficking Data Collaborative. Thicker lines mean more people.</li>' +
+    '<li><b>Child abuse networks and child trafficking:</b> cases tied to networks, institutions or official findings, the networks and institutions behind them, the documented movements of children, offenders and money, and the patterns that repeat across countries. <a href="#" id="abChild">A separate page</a> explains what this part covers and lists its sources.</li>' +
+    '<li><b>Each country&rsquo;s sources:</b> hotlines, legal help, inspectorates, registers, courts and watchdogs, grouped by what you are trying to do. Routes that work in every country are in the <a href="#" id="abWorld">Worldwide</a> box.</li>' +
+    '<li><b>Country shading:</b> the Walk Free estimate of people in modern slavery per 1,000, and other national measures you can switch to in the Map key.</li>' +
+    '</ul>' +
+    '<h4>How it is sourced</h4>' +
+    '<p>Every entry links to a named source, and every case names the body that established it: a court, an inspectorate, an inquiry, a government list or a published investigation. Where nothing is documented for a place, the map says so rather than filling the gap. An empty country means nothing has been catalogued here yet, not that nothing happens there.</p>' +
+    '<p>If someone is in immediate danger, call the local emergency number first.</p>';
+
+  /* ---------- the Worldwide box: sources that cover every country, kept in one place ---------- */
+  function wwItem(t, u, d, badge) {
+    return '<div class="tracker-item collapsed"><div class="tracker-name" onclick="this.parentNode.classList.toggle(\'collapsed\')"><span class="tw-caret">&#9656;</span>' + esc(t) +
+      (badge ? '<span class="intl-badge">' + esc(badge) + '</span>' : '') + '</div><div class="tracker-body"><div class="tracker-desc">' + d + '</div>' +
+      '<a class="tw-visit" href="' + esc(u) + '" target="_blank" rel="noopener">Visit source &#8599;</a></div></div>';
+  }
+  function wwGroup(title, items) {
+    return '<div class="media-group collapsed"><div class="mg-head" onclick="this.parentNode.classList.toggle(\'collapsed\')"><span class="mg-caret">&#9662;</span><span>' + esc(title) + '</span><span class="mg-count">' + items.length + '</span></div><div class="mg-body">' + items.join("") + '</div></div>';
+  }
+  function worldHTML() {
+    var W = (typeof WORLDWIDE !== "undefined" && WORLDWIDE) || [];
+    var pick = function (re) { for (var i = 0; i < W.length; i++) if (re.test(W[i].u)) return W[i]; return null; };
+    var child = pick(/childhelpline/), ncp = pick(/oecd/), fund = pick(/freedomfund/);
+    var groups = [
+      wwGroup("Find a helpline or service in any country", [
+        wwItem("Global Modern Slavery Directory: service providers by country", "https://globalmodernslavery.org/directory/",
+          "Polaris&rsquo;s directory of roughly 2,600 verified organisations across about 200 countries, filterable by the service you need (hotline, shelter, legal aid, case management, repatriation) and by trafficking type and population served. Choose the country in its selector. It is linked rather than copied here because organisations update and remove their entries all the time, and a stale copy could send someone to a service that has closed.", "2,600+ orgs"),
+        wwItem("National trafficking helplines: worldwide index", "https://www.state.gov/human-trafficking-hotlines/",
+          "The US State Department&rsquo;s country-by-country index of national helplines, kept alongside the Trafficking in Persons report. Most lines take an anonymous report about another person, and none require you to be certain. Check who runs the line before calling: for a worker without legal status, a police-run line and an NGO-run line can lead to very different outcomes.", "Official")
+      ].concat(child ? [wwItem("Child helplines, by country", child.u, esc(child.d), "Children")] : []))
+    ];
+    if (ncp) groups.push(wwGroup("Complain about a company, from anywhere", [wwItem("OECD National Contact Points", ncp.u, esc(ncp.d), "No lawyer needed")]));
+    if (fund) groups.push(wwGroup("Give money where it reaches the work", [wwItem("The Freedom Fund", fund.u, esc(fund.d))]));
+    return '<p class="ww-intro">Most of this map is filed by place. These sources are different: each one covers every country, so they are kept here once instead of being repeated at the bottom of every country&rsquo;s list. Use them when a country has few entries on the map, when you are not sure which country is responsible, or to check a local number against an index that is kept up to date.</p>' +
+      groups.join("") +
+      '<p class="ww-intro" style="margin-top:10px">International bodies (the ILO, UN mechanisms, regional courts and commissions, complaint procedures) are the round INT markers on the map. Click one for its sources. If someone is in immediate danger, call the local emergency number first.</p>';
+  }
+
   /* ---------- layout ---------- */
-  var col, keyPanel, patPanel, summary, country, how, about, hint;
+  var col, keyPanel, patPanel, summary, country, how, about, world, hint;
+  function openWorldwide() { if (!world) return; world.classList.add("open"); world.querySelector(".uib-b").scrollTop = 0; centre(world, 560); world.style.zIndex = 1300; }
+  window.openWorldwide = openWorldwide;
   function layout() {
     var sb = $("#sidebar");
     ["#wirePanel", "#indexPanel"].forEach(function (q) { var e = $(q); if (e && sb && sb.contains(e)) document.body.appendChild(e); });
 
     col = mk('<div id="cnCol"></div>');
-    keyPanel = mk('<div id="cnKeyPanel" class="uip"><div class="uip-h"><span>Child abuse networks and child trafficking</span><span class="uip-t">−</span></div><div class="uip-b cnui" id="cnKeyHost"></div></div>');
+    keyPanel = mk('<div id="cnKeyPanel" class="uip"><div class="uip-h"><span>What is on this map</span><span class="uip-t">−</span></div><div class="uip-b cnui" id="cnKeyHost"></div></div>');
     patPanel = mk('<div id="cnPatPanel" class="uip"><div class="uip-h"><span>Patterns behind the scenes</span><span class="uip-t">−</span></div><div class="uip-b cnui" id="cnPatHost"></div></div>');
     // top left: the child networks box (the Global Wire is now its own feed site); top right: the patterns, folded
     col.appendChild(keyPanel); document.body.appendChild(col);
@@ -106,19 +198,24 @@
     country = box("cnCountry", "Child abuse networks and child trafficking");
     country.querySelector(".uib-b").className = "cnc-body cnui";
     how = box("uiHow", "How to use this map");
-    about = box("uiAbout", "About");
+    about = box("uiAbout", "About this map");
+    world = box("uiWorld", "Worldwide: works in every country");
     hint = box("uiHint", "");
+    how._nav.push("how", function () {}); about._nav.push("about", function () {}); world._nav.push("world", function () {});
 
     var hb = $("#helpPanel .help-body"); if (hb) { while (hb.firstChild) how.querySelector(".uib-b").appendChild(hb.firstChild); }
-    var lead = $("#wirePanel .wire-lead"); if (lead) about.querySelector(".uib-b").appendChild(lead);
-    about.querySelector(".uib-b").appendChild(mk('<p style="margin-top:12px">The news wire for this map is its own page: <a href="https://welcometoyourgalaxy.github.io/anti-slavery-feed/" target="_blank" rel="noopener">Global Wire: forced labour, trafficking and child labour</a>, collected every two hours in 24 languages.</p>'));
+    about.querySelector(".uib-b").innerHTML = ABOUT_HTML;
+    var ab2 = about.querySelector("#abChild"); if (ab2) ab2.addEventListener("click", function (e) { e.preventDefault(); if (window.__cnAbout) window.__cnAbout(); });
+    var ab3 = about.querySelector("#abWorld"); if (ab3) ab3.addEventListener("click", function (e) { e.preventDefault(); openWorldwide(); });
+    world.querySelector(".uib-b").innerHTML = worldHTML();
 
     var hdr = $("#header");
     if (hdr) {
-      var btns = mk('<div id="hdrBtns"><button type="button" id="howBtn">How to use this map</button><button type="button" id="aboutBtn">About</button></div>');
+      var btns = mk('<div id="hdrBtns"><button type="button" id="howBtn">How to use this map</button><button type="button" id="aboutBtn">About</button><button type="button" id="worldBtn" title="Helplines, directories and complaint routes that work in every country">Worldwide</button></div>');
       hdr.appendChild(btns);
       $("#howBtn").addEventListener("click", function () { toggle(how, 640); });
       $("#aboutBtn").addEventListener("click", function () { toggle(about, 620); });
+      $("#worldBtn").addEventListener("click", function () { toggle(world, 560); });
     }
     window.__uiPlace = place;
     addEventListener("resize", function () { place(); placeBar(); });
@@ -151,6 +248,7 @@
   /* A country's resources stay in their box in the second column, under the two panels' headings. */
   function reflowInfo() {
     var p = $("#infoPanel"); if (!p || !p.classList.contains("open")) return;
+    if (p._sized || p._moved) return;
     if (innerWidth <= 640) { p.style.left = p.style.width = p.style.top = p.style.bottom = p.style.maxHeight = ""; return; }
     var c = col && col.getBoundingClientRect(), top = 70;
     p.style.right = "auto"; p.style.left = (c && c.width ? Math.round(c.right) + 8 : 322) + "px"; p.style.width = "270px";
@@ -169,6 +267,7 @@
     var rate = window.prevOn && window.PREV_RATE && window.PREV_RATE[a3];
     o.fillColor = rate ? ramp5()[prevClass(rate)] : HAS(); o.fillOpacity = rate ? 0.55 : 0;
     if (OVON) { rate = 0; var oc = ovColour(OVON, a3); o.fillColor = oc || HAS(); o.fillOpacity = oc ? 0.62 : 0; if (oc) rate = 1; }
+    if (a3 === "ATA") { o.weight = 0; o.opacity = 0; }   // its outline runs along the pole and draws a ring there on the globe
     if (LINKED && LINKED[a3]) { o.color = LINKC(); o.weight = 2.8; o.opacity = 1; if (!rate) { o.fillColor = LINKC(); o.fillOpacity = 0.22; } }
     if (SEL === a3) { o.color = SELC(); o.weight = 3.6; o.opacity = 1; if (!rate) { o.fillColor = SELC(); o.fillOpacity = 0.14; } }
     return o;
@@ -198,7 +297,8 @@
     var b = summary.querySelector(".uib-b"), h = "";
     try { window._chvIso = null; if (window.CLEVEL && window.CLEVEL[a3] && window.CLEVEL[a3].length) { clevelShow(a3, name, { x: 0, y: 0 }); h = $("#cHover").innerHTML; } } catch (e) {}
     var ov = ovText(a3); if (ov) h = ov + h;
-    if (h) { summary.querySelector(".uib-h span").textContent = name + ": on record"; b.innerHTML = h; summary.classList.add("open"); summary.scrollTop = 0; }
+    if (h) { summary.querySelector(".uib-h span").textContent = name + ": on record"; b.innerHTML = h; summary.classList.add("open"); summary.scrollTop = 0;
+      summary._nav.push(a3, function () { select(a3, name); }); }
     else summary.classList.remove("open");
     place();
   }
@@ -277,7 +377,8 @@
     hint.querySelector(".uib-b").innerHTML = '<div>' + esc(text) + '</div><div class="uih-go">Click a country to see these resources for it. Outlined countries have at least one.</div>' +
       '<div class="uih-row"><button type="button" class="uibtn" id="uihBack">Show the other map layers again</button></div>';
     $("#uihBack").addEventListener("click", function () { restoreMap(); hint.classList.remove("open"); });
-    hint.classList.add("open"); hint._moved = false; centre(hint, 460, 360);
+    hint.classList.add("open"); if (!hint._sized) hint._moved = false; centre(hint, 460, 360);
+    hint._nav.push(title + "|" + text, function () { showHint(title, text); });
   }
   function hookSelectors() {
     var oi = window.applyIntent, oa = window.applyAngle;
@@ -304,6 +405,9 @@
     if (kind === "shade") return ramp5().map(function (c) { return '<span class="sw-o" style="background:' + c + ';width:6px;border-radius:0"></span>'; }).join("");
     if (kind === "lines") return [0, 2, 4].map(function (i) { return '<span class="sw-l" style="border-color:' + P.b[i] + ';width:8px"></span>'; }).join("");
     if (kind === "facilities") return dot(P.p[0]) + dot(P.p[1]) + dot(P.p[2]) + dot(P.p[3]);
+    if (kind === "ccases") return dot(P.b[0]) + dot(P.b[3]) + '<span class="sw-d" style="background:none;border:1.5px solid ' + P.b[4] + '"></span>';
+    if (kind === "clines") return '<span class="sw-l" style="border-color:' + P.b[3] + ';width:9px"></span><span class="sw-l" style="border-color:' + P.b[7] + ';width:9px;border-top-style:dashed"></span>';
+    if (kind === "cnets") return '<span class="sw-d" style="background:' + P.b[1] + ';border-radius:1px;transform:rotate(45deg);width:8px;height:8px"></span>';
     if (kind === "list") return '<span class="sw-o" style="border:1px solid ' + HAS() + ';background:repeating-linear-gradient(180deg,' + HAS() + ' 0 1px,transparent 1px 3px)"></span>';
     return '<span class="sw-o" style="border:2px solid ' + SELC() + '"></span>';
   }
@@ -343,7 +447,7 @@
       src: $("#projSrcBox"), type: $("#projTypeBox"), fac: $("#facFilter"), detail: $("#legBody .lp-detail") };
     var hold = mk('<div id="ukHold" style="display:none"></div>');
     while (lb.firstChild) hold.appendChild(lb.firstChild);
-    var facInfo = 'Police stations, courthouses, town halls, government offices, agency headquarters and embassies, from OpenStreetMap: where reports are made and records are kept. Switch each type on or off below.';
+    var facInfo = 'Police stations, courthouses, agency headquarters and embassies, from OpenStreetMap: where reports are made and records are kept. They can be clicked from about zoom 8. Switch each type on or off below.';
     var shadeRows = SHADES.concat(OVS.map(function (m) { return [m.k, m.label]; })).concat([["child", "Child abuse networks and child trafficking"]]).map(function (x) {
       return '<label class="uk-row uk-radio"><input type="radio" name="ukShade" value="' + x[0] + '"><span class="uk-l">' + esc(x[1]) + '</span><span class="uk-st" data-ukst="' + x[0] + '"></span></label>';
     }).join("");
@@ -352,7 +456,10 @@
       sec("on", "On the map",
         cat("proj", "markers", "Forced labour cases and sites", chk("projChk"), '<div class="uk-info ukey open" data-ukinfo="proj"></div><div id="ukFilt"></div>') +
         cat("route", "lines", "Trafficking corridors", chk("routeChk"), '<div class="uk-info ukey open" data-ukinfo="route"></div>') +
-        cat("fac", "facilities", "Government buildings", chk("facToggle"), '<div class="uk-info open">' + facInfo + '</div><div id="ukFac"></div>'), true) +
+        cat("fac", "facilities", "Government buildings", chk("facToggle"), '<div class="uk-info open">' + facInfo + '</div><div id="ukFac"></div>') +
+        cat("cpts", "ccases", "Child abuse and child trafficking cases", chk("ptsOn"), '<div class="uk-info open">Cases tied to a network, an institution or an official finding. A filled dot is the town or site; a ring means the source names only the country; a grey ring is unproven, acquitted or disproved. Size shows the number of children, where known. Filter them by setting and by years in the box at the top left.</div>') +
+        cat("clines", "clines", "Child abuse and child trafficking lines", chk("linesOn"), '<div class="uk-info open">Documented movements of children, offenders and money: trafficking routes, travelling offenders, abusers moved by institutions, adoptions, removals by the state, payments and abuse-material hosting. Choose which kinds in the box at the top left.</div>') +
+        cat("cnet", "cnets", "Networks and institutions", chk("netOn"), '<div class="uk-info open">Organisations, institutions, platforms and armed groups that recur across the child abuse cases, each at its headquarters. Click one to draw where it is documented.</div>'), true) +
       sec("shade", "Shade the countries by", shadeRows + '<div id="ukChild" class="cnui"></div><div id="ukLeg" class="ukey"></div>' + outl, true) +
       '<div id="ukMore"></div>';
     lb.appendChild(hold);
@@ -367,7 +474,7 @@
       c.querySelector(".uk-car").addEventListener("click", function (e) { e.preventDefault(); open(); });
       c.querySelector(".uk-l").addEventListener("click", open);
     });
-    var map0 = { proj: "projChk", route: "routeChk", fac: "facToggle" };
+    var map0 = { proj: "projChk", route: "routeChk", fac: "facToggle", cpts: "ptsOn", clines: "linesOn", cnet: "netOn" };
     lb.querySelectorAll("input[data-uk]").forEach(function (cb) {
       var orig = document.getElementById(map0[cb.dataset.uk]);
       cb.addEventListener("change", function () { setChk(map0[cb.dataset.uk], cb.checked); });
@@ -376,6 +483,7 @@
     lb.querySelectorAll("input[name=ukShade]").forEach(function (r) { r.addEventListener("change", function () { if (r.checked) setShade(r.value); }); });
     keyBuilt = true; fillKey(); shadeLegend();
     setInterval(function () { lb.querySelectorAll("input[data-uk]").forEach(function (cb) { var o = document.getElementById(map0[cb.dataset.uk]); if (o && cb.checked !== o.checked) cb.checked = o.checked; }); }, 800);
+    document.addEventListener("change", function (e) { var t = e.target; if (!t || !t.id) return; lb.querySelectorAll("input[data-uk]").forEach(function (cb) { if (map0[cb.dataset.uk] === t.id) cb.checked = t.checked; }); });
     /* the child layer's own "colour the countries by" moves here, so there is one place that shades the countries */
     (function moveChild() {
       var sel = childSel(); if (!sel) return setTimeout(moveChild, 300);
@@ -522,10 +630,25 @@
     window._reflowInfo = reflowInfo;
     var oh = window.hideInfoPanel;
     window.hideInfoPanel = function () { var r = oh.apply(this, arguments); unselect(); return r; };
-    var os = window.showInfoPanel;
-    window.showInfoPanel = function () {
+    var os = window.showInfoPanel, ip = $("#infoPanel");
+    var infoNav = ip ? boxNav(ip, ip) : null; sizable(ip);
+    window.showInfoPanel = function (html) {
       var r = os.apply(this, arguments);
+      if (infoNav) infoNav.push(String(html || ""), function () { window.showInfoPanel(html); followCountry(html); });
       reflowInfo(); place(); return r;
+    };
+    /* Going back to a country's page selects that country again, so its "on record" box matches. */
+    function followCountry(html) {
+      var m = String(html || "").match(/<div class="popup-country">([^<]*)/); if (!m) return;
+      var n = m[1].trim(), a3 = null;
+      for (var k in trackerData) { if (trackerData[k] && trackerData[k].name === n) { a3 = k; break; } }
+      if (a3) select(a3, n);
+    }
+    /* "Higher level" from a country's national box goes to the Worldwide box: the level above a country. */
+    var up0 = window.gbUnitUp;
+    if (typeof up0 === "function") window.gbUnitUp = function () {
+      if (typeof gbNav !== "undefined" && gbNav && window.gbPopupCtx && gbPopupCtx.lvl === "ADM0") { try { gbToWorld(); } catch (e) {} openWorldwide(); return; }
+      return up0.apply(this, arguments);
     };
     if (!window.prevOn) window.togglePrevalence(true);
     (function key() { var ob = $("#overlayBox"); if (!ob || ob.getAttribute("data-built") !== "1" || !$("#facFilter")) return setTimeout(key, 300); buildKey(); })();
