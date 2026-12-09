@@ -54,7 +54,7 @@ function inWindow(c) {
   if (a == null && b == null) return true;
   return Math.max(a, b) >= S.from && Math.min(a, b) <= S.to;
 }
-const caseOn = (c) => S.sets.has(c.set) && inWindow(c) && (S.unproven || COUNTS(c));
+const caseOn = (c) => S.sets.has(c.set) && inWindow(c) && (S.unproven || COUNTS(c)) && (!S.kind || S.kind.ids.has(c.id));
 const casesOf = (k) => C.filter((c) => (c.iso === k || (c.also || []).includes(k)) && caseOn(c));
 // How much one case adds to its country's documented record: how firmly it was established, how many children,
 // whether officials took part or covered it up. A country named in a case as a second place gets half.
@@ -326,7 +326,8 @@ function drawCases() {
 function drawNets() {
   const src = map.getSource("nets"); if (!src) return;
   if (!S.nets || patCids()) { src.setData({ type: "FeatureCollection", features: [] }); return; }
-  src.setData({ type: "FeatureCollection", features: N.map((n, i) => n.ll ? { type: "Feature", properties: { i, col: setColor(n.type === "state" ? "conflict" : n.type), s: 0.42 + Math.min(0.5, (n.reach || []).length / 40), o: S.selNet == null || S.selNet === i ? 1 : 0.45 }, geometry: { type: "Point", coordinates: n.ll } } : null).filter(Boolean) });
+  const kn = S.kind ? new Set(C.filter((c) => S.kind.ids.has(c.id) && c.net != null).map((c) => c.net)) : null;
+  src.setData({ type: "FeatureCollection", features: N.map((n, i) => n.ll && (!kn || kn.has(i)) ? { type: "Feature", properties: { i, col: setColor(n.type === "state" ? "conflict" : n.type), s: 0.42 + Math.min(0.5, (n.reach || []).length / 40), o: S.selNet == null || S.selNet === i ? 1 : 0.45 }, geometry: { type: "Point", coordinates: n.ll } } : null).filter(Boolean) });
 }
 function bearing(a, b) { return Math.atan2(b[0] - a[0], b[1] - a[1]) * 180 / Math.PI - 90; }
 function drawLines() {
@@ -339,7 +340,7 @@ function drawLines() {
   };
   // flows
   F.forEach((f) => {
-    if (!S.linesOn || !S.flows.has(f.type) || !f.a || !f.b || patCids()) return;
+    if (!S.linesOn || S.kind || !S.flows.has(f.type) || !f.a || !f.b || patCids()) return;
     if (!(f.y1 == null && f.y0 == null) && (Math.max(f.y0 || f.y1, f.y1 || f.y0) < S.from || Math.min(f.y0 || f.y1, f.y1 || f.y0) > S.to)) return;
     const on = S.sel && (f.iso_a === S.sel || f.iso_b === S.sel), dim = S.sel && !on;
     const ft = FLOWT.find((x) => x[0] === f.type) || [];
@@ -385,15 +386,19 @@ function buildKey() {
     '<div class="lrow"><select id="layer" aria-label="What to color the countries by">' + groups.map((g) => '<optgroup label="' + esc(g) + '">' + L.filter((l) => l.group === g && !l.pat).map((l) => '<option value="' + l.id + '">' + esc(l.label.trim()) + '</option>').join("") + '</optgroup>').join("") + '</select>' +
     '<button type="button" class="ib" id="layerI" title="What this layer shows" aria-label="What this layer shows">?</button></div>' +
     '<div id="ldesc" class="ipop"></div><div id="cnLegend"></div>' +
-    '<div class="psec">Years</div><div class="yrs"><label>From <input type="number" id="yFrom" min="' + YMIN + '" max="' + YMAX + '" value="' + S.from + '"></label><label>to <input type="number" id="yTo" min="' + YMIN + '" max="' + YMAX + '" value="' + S.to + '"></label><button type="button" class="btn" id="yAll">All years</button></div>' +
+    '<div class="psec">Years</div><p class="lsrc" style="margin:0 0 4px">For the child abuse cases and lines. The forced labour cases have their own date filter in the Map key.</p><div class="yrs"><label>From <input type="number" id="yFrom" min="' + YMIN + '" max="' + YMAX + '" value="' + S.from + '"></label><label>to <input type="number" id="yTo" min="' + YMIN + '" max="' + YMAX + '" value="' + S.to + '"></label><button type="button" class="btn" id="yAll">All years</button></div>' +
     '<div class="seg" style="margin-top:4px">' + D.ERAS.map((e) => '<button type="button" class="btn era" data-a="' + e[1] + '" data-b="' + e[2] + '">' + esc(e[0]) + '</button>').join("") + '</div>' +
     '<p class="lsrc">Cases and lines follow the years chosen. A case counts if any part of it falls inside them; cases with no date always show.</p>' +
-    '<div class="psec tg"><label><input type="checkbox" id="ptsOn" checked title="Show or hide the cases on the map"> Documented cases <span class="mute">(' + C.length + ')</span></label></div>' +
+    '<div class="psec tg"><label><input type="checkbox" id="allPts" checked title="Show or hide every case on the map"> Documented cases</label></div>' +
+    '<label class="chk sub"><input type="checkbox" data-host="projChk" checked> Forced labour and child labour cases and sites</label>' +
+    '<label class="chk sub"><input type="checkbox" id="ptsOn" checked> Child abuse and child trafficking cases <span class="mute">(' + C.length + ')</span></label>' +
     '<div id="setList">' + SETS.map((s) => '<label class="lg" style="cursor:pointer" title="' + esc(s[2]) + '"><input type="checkbox" data-set="' + s[0] + '" checked><span class="sw pt" data-sw="' + s[0] + '"></span>' + esc(s[1]) + '<span class="n">' + nset(s[0]) + '</span></label>').join("") + '</div>' +
     '<label class="chk"><input type="checkbox" id="unpOn" checked> Include press findings, charges and allegations not yet tried</label>' +
     '<label class="chk"><input type="checkbox" id="ringOn" checked> Include cases placed only at a country\'s center</label>' +
     '<div class="lrow"><span class="lsrc" style="flex:1">Filled dot: the town or site. Ring: no town in the source. Grey ring: acquitted, disproved or unproven. Size: number of children, where known.</span></div>' +
-    '<div class="psec tg"><label><input type="checkbox" id="linesOn" checked title="Show or hide all lines"> Lines <span class="mute">(' + F.length + ')</span></label></div>' +
+    '<div class="psec tg"><label><input type="checkbox" id="allLines" checked title="Show or hide every line on the map"> Lines</label></div>' +
+    '<label class="chk sub"><input type="checkbox" data-host="routeChk" checked> Trafficking corridors, from identified victims</label>' +
+    '<label class="chk sub"><input type="checkbox" id="linesOn" checked> Child abuse and child trafficking lines <span class="mute">(' + F.length + ')</span></label>' +
     FLOWT.map((f) => '<div class="lrow"><label class="chk"><input type="checkbox" data-flow="' + f[0] + '" checked> ' + esc(f[1]) + ' <span class="mute">(' + F.filter((x) => x.type === f[0]).length + ')</span></label><button type="button" class="ib" data-i="fl_' + f[0] + '" title="What is this?" aria-label="About this line">i</button></div><div class="ipop" id="fl_' + f[0] + '">' + esc(f[2]) + '</div>').join("") +
     '<div class="psec tg"><label><input type="checkbox" id="netOn" checked title="Show or hide networks and institutions"> Networks and institutions <span class="mute">(' + N.length + ')</span></label><button type="button" class="ib" data-i="netI" title="What is this?" aria-label="About networks">i</button></div>' +
     '<div class="ipop" id="netI">The organisations, institutions, platforms and armed groups that recur across the cases, each placed at its headquarters and sized by how many countries it is documented in. Click one to draw where it is documented (dotted lines) and where its presence is only likely (grey). Presence is not proof of abuse in that country; the box says which countries have a case.</div>' +
@@ -409,15 +414,29 @@ function buildKey() {
   $("#yFrom").addEventListener("change", setY); $("#yTo").addEventListener("change", setY);
   $("#yAll").addEventListener("click", () => { $("#yFrom").value = YMIN; $("#yTo").value = YMAX; setY(); });
   $("#cnKeyBody").querySelectorAll(".era").forEach((b) => b.addEventListener("click", () => { $("#yFrom").value = b.dataset.a; $("#yTo").value = b.dataset.b; setY(); }));
-  $("#ptsOn").addEventListener("change", (e) => { S.pts = e.target.checked; paint(); });
+  $("#ptsOn").addEventListener("change", (e) => { S.pts = e.target.checked; paint(); syncAll(); });
+  $("#allPts").addEventListener("change", (e) => { const v = e.target.checked; S.pts = v; $("#ptsOn").checked = v; paint(); hostChk("projChk", v); syncAll(); });
+  $("#allLines").addEventListener("change", (e) => { const v = e.target.checked; S.linesOn = v; $("#linesOn").checked = v; $("#cnKeyBody").querySelectorAll("[data-flow]").forEach((cb) => { cb.disabled = !v; }); drawLines(); hostChk("routeChk", v); syncAll(); });
+  $("#cnKeyBody").querySelectorAll("[data-host]").forEach((cb) => cb.addEventListener("change", () => { hostChk(cb.dataset.host, cb.checked); syncAll(); }));
+  document.addEventListener("change", (e) => { if (e.target && /^(projChk|routeChk|ptsOn|linesOn|netOn)$/.test(e.target.id || "")) syncAll(); });
+  setInterval(syncAll, 900);
   $("#unpOn").addEventListener("change", (e) => { S.unproven = e.target.checked; update(); });
   $("#ringOn").addEventListener("change", (e) => { S.ring = e.target.checked; paint(); });
   $("#setList").querySelectorAll("[data-set]").forEach((cb) => cb.addEventListener("change", () => { if (cb.checked) S.sets.add(cb.dataset.set); else S.sets.delete(cb.dataset.set); update(); }));
   $("#cnKeyBody").querySelectorAll("[data-flow]").forEach((cb) => cb.addEventListener("change", () => { if (cb.checked) S.flows.add(cb.dataset.flow); else S.flows.delete(cb.dataset.flow); drawLines(); drawLinesLegend(); }));
-  $("#linesOn").addEventListener("change", (e) => { S.linesOn = e.target.checked; $("#cnKeyBody").querySelectorAll("[data-flow]").forEach((cb) => { cb.disabled = !S.linesOn; }); drawLines(); });
+  $("#linesOn").addEventListener("change", (e) => { S.linesOn = e.target.checked; $("#cnKeyBody").querySelectorAll("[data-flow]").forEach((cb) => { cb.disabled = !S.linesOn; }); drawLines(); syncAll(); });
   $("#netOn").addEventListener("change", (e) => { S.nets = e.target.checked; if (!S.nets) S.selNet = null; paint(); });
   $("#cnKeyBody").querySelectorAll(".ib[data-i]").forEach((b) => b.addEventListener("click", () => { const el = $("#" + b.dataset.i); el.classList.toggle("open"); b.classList.toggle("on", el.classList.contains("open")); }));
   $("#find").addEventListener("input", (e) => { S.q = e.target.value.toLowerCase(); drawList(); });
+}
+/* The master switches show "on" while anything in their group is on, so the top-left box and the Map key never disagree. */
+function syncAll() {
+  const host = (id) => document.getElementById(id);
+  document.querySelectorAll("#cnKeyBody [data-host]").forEach((cb) => { const e = host(cb.dataset.host); cb.disabled = !e; if (e) cb.checked = e.checked; });
+  const on = (id) => { const e = host(id); return !!(e && e.checked); };
+  const t = (id, v) => { const e = $("#" + id); if (e && e.checked !== v) e.checked = v; };
+  t("ptsOn", S.pts); t("linesOn", S.linesOn); t("netOn", S.nets);
+  t("allPts", S.pts || on("projChk")); t("allLines", S.linesOn || on("routeChk"));
 }
 function drawSwatches() {
   document.querySelectorAll("[data-sw]").forEach((el) => { el.style.background = setColor(el.dataset.sw); });
@@ -454,7 +473,8 @@ function drawLegend() {
   if (l.kind === "seq") {
     const d = dom(l), r = ramp();
     h += '<div class="ramp">' + r.map((c) => '<span style="background:' + c + '"></span>').join("") + '</div>' +
-      '<div class="rampl"><span>' + l.f(d[0]) + (l.dom ? "" : " (lowest)") + '</span>' + (l.log ? '<span>spaced by powers of ten</span>' : '') + '<span>' + l.f(d[1]) + (l.dom ? "" : " (highest)") + '</span></div>';
+      '<div class="rampl"><span>' + l.f(d[0]) + (l.dom ? "" : " (lowest)") + '</span>' + (l.log ? '<span>spaced by powers of ten</span>' : '') + '<span>' + l.f(d[1]) + (l.dom ? "" : " (highest)") + '</span></div>' +
+      (/^(all|market|shield)$/.test(l.id) ? '<p class="lsrc" style="margin:3px 0 0">Higher is worse: ' + (l.id === "market" ? "a larger trade" : l.id === "shield" ? "less stands in the way" : "a larger trade with less standing in its way") + '.</p>' : '');
   } else {
     l.classes.forEach((c, i) => { const n = rs.filter(([, r]) => r && r.v === c[0]).length; h += '<div class="lg"><span class="sw" style="background:' + CATC[i] + '"></span>' + esc(c[1]) + '<span class="n">' + n + '</span></div>'; });
     const no = rs.filter(([, r]) => r && r.other).length;
@@ -494,7 +514,7 @@ function buildTr() {
     '<label class="chk" style="margin-top:8px"><input type="checkbox" id="namesOn" checked> Place names</label>';
   $("#bmBody").querySelectorAll("input[name=basemap]").forEach((r) => r.addEventListener("change", () => BM.set(r.value)));
   $("#namesOn").addEventListener("change", (e) => { S.names = e.target.checked; if (S.names) BM.set(BM.current()); else hideNames(); });
-  $("#bmBody").querySelectorAll("[data-proj]").forEach((b) => b.addEventListener("click", () => { proj = b.dataset.proj; map.setProjection({ type: proj }); freeFlat(); $("#bmBody").querySelectorAll("[data-proj]").forEach((x) => x.classList.toggle("on", x === b)); wholeWorld(); }));
+  $("#bmBody").querySelectorAll("[data-proj]").forEach((b) => b.addEventListener("click", () => { proj = b.dataset.proj; map.setProjection({ type: proj }); if (BM.poles) BM.poles(); freeFlat(); $("#bmBody").querySelectorAll("[data-proj]").forEach((x) => x.classList.toggle("on", x === b)); wholeWorld(); }));
 }
 
 /* ---------- boxes ---------- */
@@ -546,6 +566,7 @@ function syncLayerSelect() {
 }
 function openPattern(id, noFit) {
   const pt = PAT.find((p) => p.id === id); if (!pt) return;
+  boxPush("#patBox", "p:" + id, () => openPattern(id, true));
   if (!/^pat_/.test(S.layer)) S.lastLayer = S.layer;
   S.layer = "pat_" + id; S.patOnly = false;
   if (!noFit && pt.view) fitView(pt.view);
@@ -564,6 +585,7 @@ function raise(el) { el.style.zIndex = ++zBox; }
 function dragBox(el) {
   el.addEventListener("pointerdown", () => raise(el));
   el.addEventListener("pointerdown", (e) => {
+    if (e.target.closest("button, a, input, select")) return;
     const h = e.target.closest(".grip, h3, .hp-k"); if (!h || !el.contains(h) || e.button !== 0) return;
     e.preventDefault();
     const r = el.getBoundingClientRect(), dx = e.clientX - r.left, dy = e.clientY - r.top;
@@ -582,14 +604,15 @@ function countryHTML(k, embed) {
   h.push('<div class="hp-h">Likely scale and impunity</div>');
   if (a) {
     h.push('<p><span class="big">' + fmt(a.v, 0) + '</span> of 100' + rankOf("all", k) + '</p>');
+    h.push('<p class="note scale-dir"><b>Higher is worse.</b> 0 would mean no trade and strong protection; 100 a large trade with little standing in its way. Rank 1 is the highest score.</p>');
     const rows = [];
-    if (a.m != null) rows.push(["Likely size of the trade", a.m / 100, fmt(a.m, 0)]);
-    if (a.s != null) rows.push(["How little stands in the way", a.s / 100, fmt(a.s, 0)]);
+    if (a.m != null) rows.push(["Likely size of the trade (higher: larger)", a.m / 100, fmt(a.m, 0)]);
+    if (a.s != null) rows.push(["How little stands in the way (higher: weaker protection)", a.s / 100, fmt(a.s, 0)]);
     h.push(bars(rows));
   } else h.push('<p class="note">No indicator covers this place and nothing is documented here.</p>');
   if (p.proxy) h.push('<p class="note">' + esc(p.proxy) + '</p>');
   const mp = marketParts(p), sp = shieldParts(p);
-  if (mp.length || sp.length) h.push('<details><summary>The indicators</summary>' + (mp.length ? '<p class="note">Size of the trade</p>' + bars(mp) : '') + (sp.length ? '<p class="note">What stands in the way (more = less)</p>' + bars(sp) : '') + (i.ht21 != null && i.ht25 != null ? '<p class="note">GI-TOC trafficking score: ' + fmt(i.ht21, 1) + ' (2021), ' + fmt(i.ht23, 1) + ' (2023), ' + fmt(i.ht25, 1) + ' (2025).</p>' : '') + (i.ncm != null ? '<p class="note">NCMEC CyberTipline reports, 2024: ' + fmt(i.ncm, 0) + '.</p>' : '') + (i.gsin ? '<p class="note">Walk Free estimate: ' + fmt(i.gsin, 0) + ' people in modern slavery (2023).</p>' : '') + '</details>');
+  if (mp.length || sp.length) h.push('<details><summary>The indicators</summary>' + (mp.length ? '<p class="note">Size of the trade (a longer bar means a larger trade)</p>' + bars(mp) : '') + (sp.length ? '<p class="note">What stands in the way (a longer bar means less stands in the way, which is worse)</p>' + bars(sp) : '') + (i.ht21 != null && i.ht25 != null ? '<p class="note">GI-TOC trafficking score: ' + fmt(i.ht21, 1) + ' (2021), ' + fmt(i.ht23, 1) + ' (2023), ' + fmt(i.ht25, 1) + ' (2025).</p>' : '') + (i.ncm != null ? '<p class="note">NCMEC CyberTipline reports, 2024: ' + fmt(i.ncm, 0) + '.</p>' : '') + (i.gsin ? '<p class="note">Walk Free estimate: ' + fmt(i.gsin, 0) + ' people in modern slavery (2023).</p>' : '') + '</details>');
   // behind the scenes: the country's story, then links to the pattern layers it belongs to
   const roles = PAT.map((pt) => [pt, pt.countries.find((c) => c.iso3 === k)]).filter((x) => x[1]);
   const st = (D.STORY || {})[k];
@@ -610,18 +633,22 @@ function select(k, fly) {
   if (window._openUnitByIso && window._openUnitByIso(k)) { S.sel = k; paint(); return; }
   openChildCountry(k, fly);
 }
+function boxPush(id, key, run) { const el = $(id); if (el && el._nav) el._nav.push(key, run); }
 function openChildCountry(k, fly) {
+  boxPush("#det", "k:" + k, () => openChildCountry(k));
   tip(null); S.sel = k; S.selCase = null; S.selNet = null; detail(k); $("#det").classList.add("open"); raise($("#det")); $("#det").scrollTop = 0;
   paint(); drawList(); drawCharts();
   if (fly && P[k].pt) { const fb = freeBox(); map.easeTo({ center: P[k].pt, zoom: Math.max(map.getZoom(), proj === "globe" ? 2.2 : 3), padding: { left: fb.L, right: fb.R, top: 10, bottom: 10 }, duration: 800 }); }
 }
 function openCase(i, fly) {
+  boxPush("#det", "c:" + i, () => openCase(i));
   const c = C[i]; tip(null); S.selCase = i; S.selNet = null; S.sel = null;
   $("#detBody").innerHTML = '<div class="hp-k">' + esc(setLabel(c.set)) + '</div><h3>' + esc(c.n) + '</h3>' + caseBody(c, i) + (P[c.iso] ? '<p class="note"><a href="#" data-k="' + c.iso + '">Open ' + esc(P[c.iso].n) + '</a></p>' : '');
   wireBox(); $("#det").classList.add("open"); raise($("#det")); $("#det").scrollTop = 0; paint(); drawCharts();
   if (fly && c.ll) { const fb = freeBox(); map.easeTo({ center: c.ll, zoom: Math.max(map.getZoom(), 3.2), padding: { left: fb.L, right: fb.R, top: 10, bottom: 10 }, duration: 800 }); }
 }
 function openNet(i, fly) {
+  boxPush("#det", "n:" + i, () => openNet(i));
   const n = N[i]; tip(null); S.selNet = i; S.selCase = null; S.sel = null;
   if (!S.nets) { S.nets = true; const cb = $("#netOn"); if (cb) cb.checked = true; }
   const cs = C.map((c, ci) => [c, ci]).filter(([c]) => c.net === i).sort((a, b) => (a[0].y0 || 0) - (b[0].y0 || 0));
@@ -672,7 +699,7 @@ function closeWin(id) { const w = WINS[id]; if (!w) return; w.ro.disconnect(); w
 function drawCharts() { Object.keys(WINS).forEach(drawWin); }
 function drawWin(id) { const w = WINS[id]; if (!w) return; if (id === "table") drawTable(w); else if (id === "time") drawTime(w); else if (id === "delay") drawDelay(w); else drawNetWin(w); }
 
-const TCOLS = [["n", "Place"], ["all", "Combined (0–100)"], ["cases", "Cases"], ["offc", "Officials involved"], ["delay", "Median delay, years"], ["market", "Size of trade (0–100)"], ["shield", "Little in the way (0–100)"], ["ht25", "Trafficking (GI-TOC)"], ["tip", "US ranking"], ["prev", "Slavery /1,000"], ["ncm", "Online reports /100k"], ["sea", "Officials w/ criminals"], ["pats", "Patterns"]];
+const TCOLS = [["n", "Place"], ["all", "Combined (0–100, higher worse)"], ["cases", "Cases"], ["offc", "Officials involved"], ["delay", "Median delay, years"], ["market", "Size of trade (0–100, higher larger)"], ["shield", "Little in the way (0–100, higher weaker)"], ["ht25", "Trafficking (GI-TOC)"], ["tip", "US ranking"], ["prev", "Slavery /1,000"], ["ncm", "Online reports /100k"], ["sea", "Officials w/ criminals"], ["pats", "Patterns"]];
 function cellVal(id, k) {
   const p = P[k];
   if (id === "n") return p.n;
@@ -762,7 +789,7 @@ function stars() {
   map.on("move", drift); drift();
 }
 
-function update() { computeDoc(); drawLegend(); drawSwatches(); paint(); drawList(); drawCharts(); if (S.sel) detail(S.sel); }
+function update() { computeDoc(); drawLegend(); drawSwatches(); paint(); drawList(); drawCharts(); if (S.sel) detail(S.sel); drawKindBar(); }
 function init() {
   window.__cnAbout = openAbout;
   if (document.getElementById("cnKeyHost")) S.layer = "none";
@@ -774,11 +801,13 @@ function init() {
   let saved = null;
   window.cnHide = () => { if (saved) return; saved = { pts: S.pts, linesOn: S.linesOn, nets: S.nets, layer: S.layer }; S.pts = false; S.linesOn = false; S.nets = false; S.layer = "none"; syncToggles(); update(); };
   window.cnRestore = () => { if (!saved) return; Object.assign(S, saved); saved = null; syncToggles(); update(); };
-  function syncToggles() { const t = (id, v) => { const e = $("#" + id); if (e) e.checked = v; }; t("ptsOn", S.pts); t("linesOn", S.linesOn); t("netOn", S.nets); const l = $("#layer"); if (l && !/^pat_/.test(S.layer)) l.value = S.layer; }
+  function syncToggles() { const t = (id, v) => { const e = $("#" + id); if (e) e.checked = v; }; t("ptsOn", S.pts); t("linesOn", S.linesOn); t("netOn", S.nets); const l = $("#layer"); if (l && !/^pat_/.test(S.layer)) l.value = S.layer; syncAll(); }
   fetch(BOUND_URL).then((r) => r.json()).then((geo) => { addLayers(geo); ready = true; update(); }).catch((e) => { console.warn("boundaries", e); });
   $("#detX").addEventListener("click", deselect);
   $("#patX").addEventListener("click", closePat);
   dragBox($("#det")); dragBox($("#patBox"));
+  if (window.__boxNav) { ["#det", "#patBox"].forEach((q) => { const el = $(q), g = el && el.querySelector(".grip"); if (g) window.__boxNav(el, g); }); const gh = $("#guideHead"), gp = $("#guidePanel"); if (gh && gp) window.__boxNav(gp, gh); }
+  if (window.__sizable) ["#det", "#patBox", "#guidePanel", "#cnCountry"].forEach((q) => { const el = $(q); if (el) window.__sizable(el); });
   drawLegend(); drawList();
   hookInfo();
 }
@@ -811,6 +840,7 @@ function addPanel(html) {
     const b = box.querySelector(".cnc-body");
     b.innerHTML = '<div class="hp-k">Child abuse networks and child trafficking</div><h3>' + esc(P[k].n) + '</h3>' + countryHTML(k, true);
     wireIn(b); box.classList.add("open"); box.scrollTop = 0; if (window.__uiPlace) window.__uiPlace();
+    if (box._nav) box._nav.push(k, () => addPanel(html));
   } else {
     const body = $("#infoBody"); if (!body) return;
     const d = document.createElement("div"); d.className = "cnui cn-panel hp"; d.id = "cnPanel";
@@ -833,11 +863,15 @@ function drawCoverage() {
   const el = $("#cnCov"); if (!el) return;
   const s = covStats(); if (!s.fs.length && !s.ks.length) { el.innerHTML = ""; return; }
   const pc = (a, b) => b ? Math.round(100 * a / b) : 0;
-  el.innerHTML = '<p class="lsrc" style="margin:2px 0 6px">Organised abuse, sale and trafficking of children, the institutions that shield it, and the patterns that repeat across countries. The map covers all major official findings (' + s.fOn.length + ' of ' + s.fs.length + '), reports by an inquiry, commission, grand jury, parliament, court, UN body or an institution’s own commissioned investigation that covers a whole country, state, institution or 100 or more children. ' +
-    'Everything else on the map is a small part of all the connected cases ever documented (roughly 1 to 5 percent, by this map’s estimate), and most abuse is never reported at all. Click a dot or a diamond for its record; click a country for a writeup on it.</p>' +
-    '<p class="lsrc"><a href="#" id="covF">See the findings checklist</a> · <a href="#" id="covK">See the kinds</a></p>';
+  el.innerHTML = '<p class="lsrc cn-intro">Where people are held in forced labour, trafficked, or put to work as children, and where children are abused, sold or trafficked by organised groups and inside institutions. The map holds three kinds of record:</p>' +
+    '<ul class="lsrc cn-intro-l"><li><b>Forced labour and child labour cases and sites</b>: raids, rescues, prosecutions, inspections and reports, from brick kilns and mines to fishing boats and farms.</li>' +
+    '<li><b>Trafficking lines</b>: where identified victims were taken from and to, and documented movements of children, offenders and money.</li>' +
+    '<li><b>Child abuse networks and child trafficking</b>: ' + C.length + ' cases tied to networks, institutions or official findings, and the ' + N.length + ' networks and institutions behind them.</li></ul>' +
+    '<p class="lsrc">Click a dot, line or diamond for its record. Click a country for where to get help, where to report, and the record there.</p>' +
+    '<p class="lsrc">For child abuse networks the map covers every major official finding the research found (' + s.fOn.length + ' of ' + s.fs.length + '): reports by an inquiry, commission, grand jury, parliament, court, UN body or an institution’s own commissioned investigation covering a whole country, state, institution or 100 or more children. The other cases are a small part of all the connected cases ever documented (roughly 1 to 5 percent, by this map’s estimate), and most abuse is never reported. ' +
+    '<a href="#" id="covF">The findings checklist</a> · <a href="#" id="covK">The kinds of abuse and trafficking</a></p>';
   $("#covF").addEventListener("click", (e) => { e.preventDefault(); openList("Major official findings: the checklist", findingsHTML()); });
-  $("#covK").addEventListener("click", (e) => { e.preventDefault(); openList("Kinds of abuse and trafficking: the checklist", kindsHTML()); });
+  $("#covK").addEventListener("click", (e) => { e.preventDefault(); openList("Kinds of abuse and trafficking: the checklist", "", kindsHTML); });
 }
 function caseLink(id) { const i = CIDX[id]; return i == null ? '' : '<a href="#" data-case="' + i + '">on the map</a>'; }
 function findingsHTML() {
@@ -849,22 +883,60 @@ function findingsHTML() {
 }
 function kindsHTML() {
   const s = covStats();
-  return '<p>' + s.kOn.length + ' of ' + s.ks.length + ' kinds have documented cases on the map.</p>' +
-    s.ks.map((k) => '<div class="lg" style="display:block;padding:7px 0"><b>' + esc(k.label) + '</b> <span class="n">' + k.cids.length + ' case' + (k.cids.length === 1 ? '' : 's') + '</span><br><span class="note">' + esc(k.def) + (k.src ? ' Source: ' + (k.url ? link(k.src, k.url) : esc(k.src)) + '.' : '') + '</span>' +
+  return '<p>' + s.kOn.length + ' of ' + s.ks.length + ' kinds have documented cases on the map. Click a kind to show only its cases on the map; the box at the top left has a link to show everything again.</p>' +
+    s.ks.map((k) => '<div class="lg kindrow' + (S.kind && S.kind.k === k.k ? ' on' : '') + '" style="display:block;padding:7px 0">' + (k.cids.length ? '<a href="#" class="kindgo" data-kind="' + esc(k.k) + '" title="Show only these cases on the map"><b>' + esc(k.label) + '</b></a>' : '<b>' + esc(k.label) + '</b>') + ' <span class="n">' + k.cids.length + ' case' + (k.cids.length === 1 ? '' : 's') + '</span><br><span class="note">' + esc(k.def) + (k.src ? ' Source: ' + (k.url ? link(k.src, k.url) : esc(k.src)) + '.' : '') + '</span>' +
       (k.cids.length ? '<br><span class="note">' + k.cids.slice(0, 12).map((id) => { const i = CIDX[id]; return i == null ? '' : '<a href="#" data-case="' + i + '">' + esc(C[i].n) + '</a>'; }).filter(Boolean).join(" · ") + (k.cids.length > 12 ? ' · and ' + (k.cids.length - 12) + ' more' : '') + '</span>' : '') + '</div>').join("");
 }
-function openList(title, html) {
+function openList(title, html, mk) {
   const p = $("#guidePanel"), t = $("#guideTitle"), b = $("#guideBody"); if (!p || !b) return;
+  if (mk) html = mk();
   t.textContent = title; b.innerHTML = '<div class="pb-body cnui cn-about cnwin" style="position:static;resize:none;border:0;box-shadow:none;background:none;display:block">' + html + '</div>'; b.scrollTop = 0;
   p.classList.add("open"); p.setAttribute("aria-hidden", "false"); wireIn(b);
+  b.querySelectorAll("[data-kind]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); showKind(a.dataset.kind); }));
+  guideNav((mk ? "fn:" : "l:") + title, () => openList(title, html, mk));
+}
+function guideNav(key, run) { const h = $("#guideHead"); if (!h || !window.__boxNav) return; window.__boxNav($("#guidePanel"), h).push(key, run); }
+/* ---------- one kind at a time: the map shows only that kind's cases ---------- */
+let kindSaved = null;
+function hostChk(id, v) { const e = document.getElementById(id); if (!e || e.checked === v) return; e.checked = v; e.dispatchEvent(new Event("change", { bubbles: true })); }
+function showKind(key) {
+  const k = covStats().ks.find((x) => x.k === key); if (!k || !k.cids.length) return;
+  if (!kindSaved) { const g = (id) => { const e = document.getElementById(id); return e ? e.checked : null; }; kindSaved = { proj: g("projChk"), route: g("routeChk"), fac: g("facToggle"), pts: S.pts, nets: S.nets, lines: S.linesOn }; }
+  hostChk("projChk", false); hostChk("routeChk", false); hostChk("facToggle", false);
+  S.kind = { k: k.k, label: k.label, ids: new Set(k.cids) }; S.pts = true; S.nets = true; S.linesOn = false; syncAll();
+  const kh = document.getElementById("cnKeyHost"); if (kh) kh.scrollTop = 0;
+  update(); drawKindBar();
+  if (typeof window._closeGuide === "function") window._closeGuide(); else { const gp = $("#guidePanel"); if (gp) gp.classList.remove("open"); }
+  const lls = C.filter((c) => S.kind.ids.has(c.id) && c.ll).map((c) => c.ll);
+  if (lls.length) { const xs = lls.map((x) => x[0]), ys = lls.map((x) => x[1]); fitView([[Math.min(...xs) - 2, Math.min(...ys) - 2], [Math.max(...xs) + 2, Math.max(...ys) + 2]]); }
+}
+function clearKind() {
+  if (!S.kind) return; S.kind = null;
+  if (kindSaved) { const v = kindSaved; kindSaved = null; S.pts = v.pts; S.nets = v.nets; S.linesOn = v.lines; if (v.proj) hostChk("projChk", true); if (v.route) hostChk("routeChk", true); if (v.fac) hostChk("facToggle", true); }
+  syncAll(); update(); drawKindBar();
+}
+function drawKindBar() {
+  const el = $("#cnKindBar"); if (!el) return;
+  if (!S.kind) { el.innerHTML = ""; el.style.display = "none"; return; }
+  const n = C.filter((c) => S.kind.ids.has(c.id) && caseOn(c)).length;
+  el.style.display = "";
+  el.innerHTML = 'Showing only: <b>' + esc(S.kind.label) + '</b> (' + n + ' case' + (n === 1 ? '' : 's') + ' in these years). <a href="#" id="kindAll">Show everything again</a> · <a href="#" id="kindList">other kinds</a>';
+  $("#kindAll").addEventListener("click", (e) => { e.preventDefault(); clearKind(); });
+  $("#kindList").addEventListener("click", (e) => { e.preventDefault(); openList("Kinds of abuse and trafficking: the checklist", "", kindsHTML); });
 }
 /* ---------- about and sources: shown in the host map's guide reader ---------- */
 function openAbout() {
   const p = $("#guidePanel"), t = $("#guideTitle"), b = $("#guideBody");
   if (!p || !b) return;
   t.textContent = "Child abuse networks and child trafficking: about and sources";
-  b.innerHTML = '<div class="pb-body cnui cn-about">' + D.ABOUT + '</div>'; b.scrollTop = 0;
+  // The layer's text was written for its own map; a few lines name controls that sit elsewhere here.
+  const about = String(D.ABOUT || "")
+    .replace("Both checklists are in the layer's \"How complete this is\" box.", "Both checklists are linked from the box at the top left of the map, \"What is on this map\". Clicking a kind there shows only its cases on the map.")
+    .replace("<b>Likely scale and impunity</b> (the default) is 0 to 100.", "<b>Likely scale and impunity</b> is 0 to 100, and higher is worse. To see it on this map, choose \"Child abuse networks and child trafficking\" under \"Shade the countries by\" in the Map key.")
+    .replace("each can be turned off in the key, or all at once with the switch beside \"Lines\".", "each can be turned off in the box at the top left. The switch beside \"Lines\" there turns off every line on the map at once, including the trafficking corridors from identified victims.");
+  b.innerHTML = '<div class="pb-body cnui cn-about">' + about + '</div>'; b.scrollTop = 0;
   p.classList.add("open"); p.setAttribute("aria-hidden", "false");
+  guideNav("about", openAbout);
 }
 document.addEventListener("keydown", (e) => { if (e.key !== "Escape") return; if ($("#patBox").classList.contains("open")) closePat(); else if (S.selCase != null || S.selNet != null || $("#det").classList.contains("open")) deselect(); });
 init();
@@ -875,8 +947,8 @@ function mountUI() {
   const bm = document.createElement("div"); bm.id = "bmBox"; bm.className = "cnui cn-blk"; bm.innerHTML = '<div id="bmBody"></div>';
   const sec = document.createElement("div"); sec.id = "cnSec"; sec.className = "cnui cn-blk";
   sec.innerHTML = '<div class="cn-head">Child abuse networks and child trafficking</div>' +
-    '<div id="cnCov"></div><div id="cnKeyBody"></div><div class="psec">Charts</div><div id="dockBtns"></div>' +
-    '<p class="lsrc" style="margin-top:8px"><a href="#" id="cnAbout">About this layer and its sources</a></p>';
+    '<div id="cnKindBar" class="kindbar" style="display:none"></div><div id="cnCov"></div><div id="cnKeyBody"></div><div class="psec">Charts</div><div id="dockBtns"></div>' +
+    '<p class="lsrc" style="margin-top:8px"><a href="#" id="cnAbout">About the child abuse networks layer and its sources</a></p>';
   if (bmHost) bmHost.appendChild(bm); else if (lb) lb.insertBefore(bm, lb.firstChild); else document.body.appendChild(bm);
   if (keyHost) { sec.querySelector(".cn-head").remove(); keyHost.appendChild(sec); } else if (lb) lb.appendChild(sec); else document.body.appendChild(sec);
   const add = (html) => { const d = document.createElement("div"); d.innerHTML = html; const el = d.firstChild; document.body.appendChild(el); return el; };
