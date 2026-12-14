@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T11:35:46.536139+00:00",
+ "generated": "2026-12-14T03:13:21.351083+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -65957,8 +65957,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 45.6358959,
-   "lng": 13.765695,
+   "lat": 45.6358332,
+   "lng": 13.7658127,
    "country": "",
    "url": "https://www.openstreetmap.org/node/9175486658",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
