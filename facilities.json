@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:13:03.758760+00:00",
+ "generated": "2026-12-15T00:53:17.274830+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -5991,16 +5991,6 @@
    "lng": -84.0601858,
    "country": "",
    "url": "https://www.openstreetmap.org/node/367912967",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Meriwether County Courthouse",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 33.0286867,
-   "lng": -84.7131551,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/367912968",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -168044,16 +168034,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Lys Biwmares / Old Court House",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 53.264003,
-   "lng": -4.0900202,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/164369884",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "Magistrates' Court",
    "k": "ch",
    "type": "Courthouse",
@@ -296294,16 +296274,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Llangefni County Court",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 53.2542972,
-   "lng": -4.3117937,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1331329848",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "Panola County Courthouse",
    "k": "ch",
    "type": "Courthouse",
@@ -309721,6 +309691,16 @@
    "lng": -47.8812144,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1594344265",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Meriwether County Courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 33.0286696,
+   "lng": -84.7130991,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1594431756",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
