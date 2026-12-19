@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:42:27.923165+00:00",
+ "generated": "2026-12-19T03:56:19.272424+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -1381,16 +1381,6 @@
    "lng": 29.3375136,
    "country": "",
    "url": "https://www.openstreetmap.org/node/317543511",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Regional Trial Court",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 7.0553223,
-   "lng": 125.6019299,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/319137930",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -141594,6 +141584,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Benigno S. Aquino Hall of Justice",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 7.0552544,
+   "lng": 125.6019902,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/28996212",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Naczelny Sąd Administracyjny",
    "k": "ch",
    "type": "Courthouse",
@@ -151219,7 +151219,7 @@
    "type": "Courthouse",
    "lat": 50.5463574,
    "lng": 7.2536444,
-   "country": "",
+   "country": "DE",
    "url": "https://www.openstreetmap.org/way/81295223",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
@@ -238887,8 +238887,8 @@
    "name": "TAND huyện Xuyên Mộc",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 10.5379591,
-   "lng": 107.4100806,
+   "lat": 10.5379388,
+   "lng": 107.4101386,
    "country": "",
    "url": "https://www.openstreetmap.org/way/575037816",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -513274,16 +513274,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Qafe Bote",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 39.6522651,
-   "lng": 20.1602004,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/3721611442",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
@@ -513337,8 +513327,8 @@
    "name": "Qafe Bote",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 39.6521697,
-   "lng": 20.1598565,
+   "lat": 39.6521752,
+   "lng": 20.1598133,
    "country": "",
    "url": "https://www.openstreetmap.org/node/3744071544",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -513348,7 +513338,7 @@
    "k": "bd",
    "type": "Border / customs post",
    "lat": 39.652101,
-   "lng": 20.1595861,
+   "lng": 20.1595705,
    "country": "",
    "url": "https://www.openstreetmap.org/node/3744071545",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -569494,6 +569484,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Qafe Bote",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 39.6520594,
+   "lng": 20.1594283,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14502962717",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "گمرک مرزی آستارا",
    "k": "bd",
    "type": "Border / customs post",
@@ -574081,26 +574081,6 @@
    "lng": 23.0138328,
    "country": "",
    "url": "https://www.openstreetmap.org/way/439594667",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 39.6521788,
-   "lng": 20.1598517,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/439794189",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 39.6520956,
-   "lng": 20.159589,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/439794190",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
