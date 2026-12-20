@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:44:43.729514+00:00",
+ "generated": "2026-12-20T16:56:30.369910+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -483781,16 +483781,6 @@
    "lng": 69.1751084,
    "country": "IR",
    "url": "https://www.openstreetmap.org/way/1494767427",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
-   "name": "Embassy / consulate",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 38.5794602,
-   "lng": 68.7091444,
-   "country": "UZ",
-   "url": "https://www.openstreetmap.org/way/1495034149",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
