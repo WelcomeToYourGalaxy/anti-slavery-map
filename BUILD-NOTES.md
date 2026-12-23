@@ -4619,3 +4619,22 @@ The data is `child_networks.json` (built in the WelcomeToYourGalaxy/maps repo, c
 `engine/` holds the four pieces (`basemaps.js`, `leaflet-on-maplibre.js`, `child.js`, `child.css`). `engine/inline.py`
 places them in `index.html` between the ENGINE markers; run it after editing anything in `engine/`, then `bundle.py`.
 The smoke test still passes: without MapLibre (as under jsdom) the engine stands aside and the test's Leaflet stub runs.
+
+# Seventy-fourth pass — the story played on the map
+
+**Play the story**, first in the top bar, plays *Still in Business* on this map: 6 parts, 13 chapters and 41 slides that explain
+forced labour, trafficking and child labour as one system from the top down. The chapter list is on the left, the slide on the
+right, the controls along the bottom, and each chapter opens with an introduction in the middle. It can be read aloud.
+
+- While it plays, the map's own layers are switched off and the map is shown flat, so that a slide about the whole world shows
+  the whole world. Both are put back when the story closes. Clicks and hover on countries are held by the story meanwhile.
+- A slide can shade every country from one of three country maps (Walk Free prevalence, G20 at-risk imports, ratifications of
+  the 2014 Protocol), pick out named countries, place labelled points and lines, ring organisations, and switch on one of the
+  map's own layers: the corridors, the located records from named sources, or every square of `vessels.json`.
+- 35 organisations from the story can be shown outside it: **Bodies named in the story**, at the foot of "On the map" in the
+  Map key, with **Only the bodies with the most weight** beside it.
+- About and How to use this map each gained a paragraph on the story.
+
+Files: `story-src/` (text and build), `engine/story.js`, `engine/story.css`, `engine/story_data.json`. `engine/inline.py` folds
+them in and adds one page hook, `window.__pjSrc`, beside the source filter. See `story-src/README.md`.
+
