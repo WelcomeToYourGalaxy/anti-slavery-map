@@ -1,0 +1,137 @@
+/* story.css -- the story "Still in Business", played on this map. Colours come from the basemap's
+   palette through the page's own variables (--card, --line, --accent, --accent-hi, --accent-soft). */
+
+/* ---------- the button in the top bar ---------- */
+#playStory{display:inline-flex;align-items:center;gap:7px;cursor:pointer;background:var(--accent,#3f6b45) !important;color:#f3f1ea !important;border-color:var(--accent-hi,#a9c79a) !important;}
+#playStory:hover{filter:brightness(1.15);}
+#playStory .tri{width:0;height:0;border-left:8px solid #f3f1ea;border-top:5px solid transparent;border-bottom:5px solid transparent;}
+body.story #playStory .tri{border:0;width:8px;height:8px;background:#f3f1ea;}
+
+/* ---------- what the story hides while it plays ---------- */
+#stChap,#stPanel,#stBar,#stIntro,#stRead,#stTab{display:none;}
+body.story #cnCol,body.story #indexPanel,body.story #rightbar,body.story #infoPanel,body.story #cHover,body.story #gbCrumb,
+body.story #cnSummary,body.story #cnCountry,body.story #uiHint,body.story .colgrip,body.story #sidebar{display:none !important;}
+body.story .maplibregl-marker:not(.st-pin):not(.leaflet-popup){display:none !important;}
+body.story #stChap,body.story #stBar{display:flex;}
+body.story #stPanel.on{display:flex;}
+body.story #stTab.on{display:block;}
+
+/* ---------- shared pieces ---------- */
+.st-box{position:fixed;z-index:1100;flex-direction:column;background:var(--card,rgba(12,20,14,.94));border:1px solid var(--line,#2f4632);border-radius:10px;box-shadow:0 8px 32px rgba(0,0,0,.45);color:#e0ddd5;font-family:'Marcellus','Georgia',serif;}
+.st-hd{padding:10px 14px 8px;border-bottom:1px solid rgba(255,255,255,.08);font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#a9ad9f;display:flex;justify-content:space-between;align-items:center;gap:8px;}
+.st-hd a{color:var(--accent-hi,#a9c79a);text-decoration:none;text-transform:none;letter-spacing:.2px;font-size:11.5px;white-space:nowrap;}
+.st-hd a:hover{text-decoration:underline;}
+.st-x{font-size:20px;line-height:1;color:#a9ad9f;background:none;border:0;cursor:pointer;padding:0 2px;}
+.st-x:hover{color:#f0ece4;}
+.st-imp{font-size:14px;line-height:1.5;color:#f0ece4;margin:4px 0 10px;}
+.st-chip{display:inline-block;margin:3px 4px 0 0;padding:3px 8px;border-radius:12px;font-size:11.5px;color:#dcdccf;text-decoration:none;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);}
+.st-chip:hover{border-color:var(--accent-hi,#a9c79a);color:#fff;}
+.st-chips{margin-bottom:6px;}
+.st-mh{font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#a0a493;margin:12px 0 4px;}
+.st-src{font-size:11.5px;line-height:1.5;color:#a0a493;margin-top:10px;}
+.st-src a,.st-in-rd a,#stRdBody a,.st-pop a{color:var(--accent-hi,#a9c79a);}
+.st-leg{display:flex;flex-wrap:wrap;gap:4px 12px;margin:4px 0 8px;font-size:11.5px;color:#cfd0c4;}
+.st-leg span{display:inline-flex;align-items:center;gap:5px;}
+.st-leg i{display:inline-block;width:14px;height:9px;border-radius:2px;}
+.st-legh{font-size:11.5px;color:#d8d4cc;margin-top:8px;}
+.gl{border-bottom:1px dotted rgba(220,220,205,.65);cursor:help;}
+.gl:hover{border-bottom-style:solid;}
+#glTip,#stTip{position:fixed;z-index:9000;display:none;max-width:300px;padding:8px 10px;border-radius:6px;background:var(--card,rgba(12,20,14,.97));border:1px solid var(--line,#2f4632);color:#e0ddd5;font:12px/1.45 'Marcellus','Georgia',serif;pointer-events:none;box-shadow:0 6px 24px rgba(0,0,0,.5);}
+#glTip b,#stTip b{color:#f0ece4;font-weight:400;}
+#stTip span{opacity:.75;}
+
+/* ---------- chapter list, on the left ---------- */
+#stChap{left:14px;top:70px;bottom:78px;width:300px;}
+#stChap .st-scroll{overflow-y:auto;padding:4px 10px 10px;scrollbar-width:thin;flex:1;}
+.st-ch-part{font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#a0a493;margin:12px 4px 4px;}
+.st-ch{display:flex;gap:9px;padding:7px 6px;border-radius:6px;color:#dcdccf;text-decoration:none;}
+.st-ch .n{flex:0 0 20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:11px;border:1px solid rgba(255,255,255,.2);color:#cfd0c4;}
+.st-ch b{display:block;font-weight:400;font-size:12.5px;color:#f0ece4;}
+.st-ch em{display:block;font-style:normal;font-size:11px;line-height:1.4;color:#a0a493;margin-top:2px;}
+.st-ch:hover{background:rgba(255,255,255,.05);}
+.st-ch.now{background:var(--accent-soft,rgba(63,107,69,.4));}
+.st-ch.now .n{background:var(--accent-hi,#a9c79a);color:#0c140e;border-color:transparent;}
+
+/* ---------- the slide, on the right ---------- */
+#stPanel{right:14px;top:70px;bottom:78px;width:min(580px,40vw);}
+#stPBody{overflow-y:auto;padding:14px 20px 16px;flex:1;scrollbar-width:thin;}
+#stPBody h2{font:400 21px/1.25 'Marcellus','Georgia',serif;color:#f0ece4;margin:4px 0 10px;}
+.st-meta{font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:#a0a493;}
+.st-text{font-size:14.5px;line-height:1.6;color:#e0ddd5;}
+.st-text p,.st-in-sum p{margin:0 0 11px;}
+.st-text b{color:#f0ece4;font-weight:400;border-bottom:1px solid rgba(255,255,255,.22);}
+.st-note{margin:12px 0 8px;padding:8px 10px;border-left:2px solid var(--accent,#3f6b45);background:rgba(255,255,255,.03);font-size:12px;line-height:1.5;color:#b9bcae;}
+.st-note b{color:#dcdccf;font-weight:400;}
+#stTab{position:fixed;z-index:1100;right:14px;top:70px;padding:8px 12px;border-radius:8px;cursor:pointer;font:400 12px/1 'Marcellus','Georgia',serif;letter-spacing:.4px;color:#f0ece4;background:var(--card,rgba(12,20,14,.94));border:1px solid var(--accent-hi,#a9c79a);box-shadow:0 6px 20px rgba(0,0,0,.45);}
+#stTab:hover{background:var(--accent,#3f6b45);}
+
+/* ---------- the bar along the bottom ---------- */
+#stBar{left:50%;transform:translateX(-50%);bottom:14px;width:max-content;align-items:center;gap:6px;padding:7px 10px;flex-direction:row;flex-wrap:wrap;justify-content:center;max-width:calc(100vw - 24px);}
+#stBar button,#stBar select{font:400 12px/1 'Marcellus','Georgia',serif;color:#e0ddd5;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:7px 10px;cursor:pointer;}
+#stBar select option{color:#111;}
+#stBar button:hover{background:var(--accent,#3f6b45);}
+#stBar #stPlay{min-width:42px;background:var(--accent,#3f6b45);}
+#stBar .st-exit{border-color:var(--accent-hi,#a9c79a);}
+#stBar button.on{background:var(--accent,#3f6b45);border-color:var(--accent-hi,#a9c79a);}
+#stBar .rd-g{color:#a0a493;padding:7px 8px;}
+#stBar .rd-g.on{color:#f0ece4;border-color:var(--accent-hi,#a9c79a);}
+#stProg{display:flex;gap:3px;align-items:center;margin:0 6px;}
+#stProg i{width:9px;height:9px;border-radius:50%;border:1px solid rgba(255,255,255,.3);cursor:pointer;}
+#stProg i.done{background:var(--accent-soft,rgba(63,107,69,.6));}
+#stProg i.now{background:var(--accent-hi,#a9c79a);border-color:var(--accent-hi,#a9c79a);}
+#stPos{font-size:11px;color:#a0a493;margin:0 6px;white-space:nowrap;}
+.st-chap-btn{display:none !important;}
+
+/* ---------- the chapter introduction, in the middle ---------- */
+#stIntro{position:fixed;z-index:1200;left:50%;top:50%;transform:translate(-50%,-50%);width:min(680px,calc(100vw - 32px));max-height:76vh;overflow-y:auto;padding:22px 28px;scrollbar-width:thin;
+  background:var(--card,rgba(12,20,14,.96));border:1px solid var(--line,#2f4632);border-radius:12px;box-shadow:0 14px 50px rgba(0,0,0,.6);color:#e0ddd5;font-family:'Marcellus','Georgia',serif;}
+body.story #stIntro.open{display:block;}
+#stIntro h2{font:400 27px/1.2 'Marcellus','Georgia',serif;color:#f0ece4;margin:4px 0 8px;}
+.st-in-part,.st-in-n{font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#a0a493;}
+.st-in-rec{font-size:12.5px;line-height:1.5;color:#b9bcae;margin:0 0 12px;padding:8px 10px;background:rgba(255,255,255,.04);border-radius:6px;}
+.st-in-rec b{color:#dcdccf;font-weight:400;letter-spacing:.6px;text-transform:uppercase;font-size:10.5px;}
+.st-in-sum{font-size:14.5px;line-height:1.6;}
+.st-in-sum b{color:#f0ece4;font-weight:400;border-bottom:1px solid rgba(255,255,255,.22);}
+.st-in-rd{font-size:11.5px;line-height:1.5;color:#a0a493;margin-top:10px;}
+.st-in-go{margin-top:16px;text-align:right;}
+.st-in-go button{font:400 12.5px/1 'Marcellus','Georgia',serif;letter-spacing:.8px;text-transform:uppercase;padding:10px 15px;border-radius:7px;cursor:pointer;color:#f3f1ea;background:var(--accent,#3f6b45);border:1px solid var(--accent-hi,#a9c79a);}
+.st-in-go button:hover{filter:brightness(1.15);}
+
+/* ---------- the reader: About the story ---------- */
+#stRead{position:fixed;inset:0;z-index:5000;background:rgba(4,7,6,.72);align-items:center;justify-content:center;}
+#stRead.open{display:flex;}
+#stRead .st-rd-card{position:relative;width:min(720px,calc(100vw - 28px));max-height:86vh;display:flex;flex-direction:column;background:#0f1711;border:1px solid var(--line,#2f4632);border-radius:12px;box-shadow:0 14px 60px rgba(0,0,0,.7);}
+#stRdBody{overflow-y:auto;padding:22px 28px 24px;color:#e0ddd5;font:14px/1.66 'Marcellus','Georgia',serif;}
+#stRdBody h2{font:400 25px/1.2 'Marcellus','Georgia',serif;color:#f0ece4;margin:4px 0 12px;}
+#stRdBody h3{font:400 16px/1.3 'Marcellus','Georgia',serif;color:#f0ece4;margin:18px 0 6px;}
+#stRdBody p{margin:0 0 10px;} #stRdBody ul{margin:4px 0 12px 18px;padding:0;} #stRdBody li{margin:0 0 6px;}
+#stRdBody b{color:#f0ece4;font-weight:400;}
+#stRead .st-x{position:absolute;right:10px;top:8px;z-index:2;font-size:22px;}
+
+/* ---------- pins, and the card for an organisation ---------- */
+.st-pin{pointer-events:none;display:flex;flex-direction:column;align-items:center;font-family:'Marcellus','Georgia',serif;}
+.st-pin i{display:block;width:9px;height:9px;border-radius:50%;background:#f3f1ea;border:2px solid #101812;box-shadow:0 0 0 1px rgba(243,241,234,.55);}
+.st-pin span{margin-top:4px;max-width:190px;padding:3px 7px;border-radius:5px;background:rgba(12,18,14,.9);border:1px solid rgba(255,255,255,.18);color:#f3f1ea;font-size:12px;line-height:1.3;text-align:center;}
+.st-pop{z-index:1300;font-family:'Marcellus','Georgia',serif;}
+.st-pop .maplibregl-popup-content{background:#0f1711;border:1px solid var(--line,#2f4632);border-radius:10px;box-shadow:0 8px 40px rgba(0,0,0,.5);color:#e0ddd5;padding:14px 16px;font-size:13px;line-height:1.5;}
+.st-pop .maplibregl-popup-close-button{color:#a9ad9f;font-size:20px;padding:2px 8px;background:none;}
+.st-pop .maplibregl-popup-tip{display:none;}
+.st-pop h4{font:400 16px/1.25 'Marcellus','Georgia',serif;color:#f0ece4;margin:0 0 3px;}
+.st-pop .k{font-size:11px;color:#a0a493;margin-bottom:8px;}
+
+/* ---------- the rows the story adds to the Map key and the About box ---------- */
+#stKey{margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:#cfd0c4;}
+#stKey label{display:flex;align-items:flex-start;gap:7px;margin:4px 0;cursor:pointer;line-height:1.35;}
+#stKey .d{font-size:11px;color:#a0a493;margin:2px 0 4px 22px;line-height:1.4;}
+.st-about{margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.1);}
+.st-about button{font:400 12px/1 'Marcellus','Georgia',serif;padding:7px 11px;border-radius:6px;cursor:pointer;color:#f3f1ea;background:var(--accent,#3f6b45);border:1px solid var(--accent-hi,#a9c79a);margin-right:6px;}
+
+@media (max-width:900px){
+  #stChap{top:64px;bottom:auto;max-height:55vh;width:calc(100vw - 24px);left:12px;display:none !important;}
+  body.story #stChap.open{display:flex !important;}
+  #stPanel{left:8px;right:8px;width:auto;top:auto;bottom:118px;max-height:40vh;}
+  #stTab{top:auto;bottom:118px;}
+  .st-chap-btn{display:inline-block !important;}
+  #stPos{display:none;}
+  #stIntro{max-height:70vh;padding:16px 18px;}
+}
