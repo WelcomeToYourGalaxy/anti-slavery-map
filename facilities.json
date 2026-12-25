@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:28:42.471427+00:00",
+ "generated": "2026-12-25T04:35:52.638439+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -125474,7 +125474,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Каменнобродский районный суд г. Луганска",
+   "name": "Кам'янобрідський суд",
    "k": "ch",
    "type": "Courthouse",
    "lat": 48.5788111,
@@ -425451,6 +425451,26 @@
    "lng": -93.0672568,
    "country": "MX",
    "url": "https://www.openstreetmap.org/node/14519391083",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "RYCO - Regionalni ured za saradnju mladih",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 43.8535346,
+   "lng": 18.3947245,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14519772072",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Ambasada Republike Irske",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 43.8553364,
+   "lng": 18.4160659,
+   "country": "IE",
+   "url": "https://www.openstreetmap.org/node/14519774934",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
