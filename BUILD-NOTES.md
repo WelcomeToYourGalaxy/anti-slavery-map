@@ -4658,3 +4658,4 @@ The link check on fd29c1e listed 30 failing addresses. Each was opened in a real
 - 12 were working and only refuse the script or the GitHub runner's network. Left alone.
 - 4 are down with no replacement found, and were left as they were: Liberty Shared (site expired), Migrant CARE (maintenance page), Australia's Modern Slavery Statements Register (temporary disruption notice), India's PENCiL portal (no connection from here).
 - The ILO seafarer database blocks scripts, so the checker may report it as BLOCKED. It opens in a browser.
+- Follow-up: the EU Forced Labour Single Portal entry now says the submission point opens on 14 December 2027 and the risk database is still in development (both stated on the Commission's pages). The Liberty Shared entry notes its website had expired when checked.
