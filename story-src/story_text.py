@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+import json
 """The text of the story played on the map: parts, chapters, slides, organisations and glossary.
 
 build_story.py reads this file, adds the country figures and writes engine/story_data.json.
@@ -45,6 +46,7 @@ P029N = S("https://www.ilo.org/resource/news/nepal-ratifies-key-ilo-instruments-
 P029L = S("https://treatydatabase.overheid.nl/en/Treaty/Details/013145_p", "Netherlands Treaty Database, parties to the Protocol of 2014")
 MYAN = S("https://www.ilo.org/resource/news/international-labour-conference-adopts-resolution-targeting-forced-labour", "ILO, resolution on forced labour in Myanmar (June 2000)")
 MYAN2 = S("https://www.ilo.org/resource/news/ilo-lifts-remaining-restrictions-myanmar", "ILO lifts remaining restrictions on Myanmar (June 2013)")
+TIP26 = S("https://www.knowyourcountry.com/insights/article/what-the-2026-trafficking-in-persons-report-means-for-country-aml-risk/", "KnowYourCountry, summary of the 2026 Trafficking in Persons Report's world table (October 2026)")
 TIP25 = S("https://www.state.gov/reports/2025-trafficking-in-persons-report/", "US Department of State, 2025 Trafficking in Persons Report, table of global law enforcement data")
 ART33 = S("https://guide-supervision.ilo.org/defending/practice-on-the-use-of-article-33-of-the-ilo-constitution/", "ILO, practice on the use of article 33 of the ILO Constitution")
 ART33B = S("https://www.ilo.org/wcmsp5/groups/public/---ed_norm/---relconf/documents/meetingdocument/wcms_886022.pdf", "International Labour Conference, resolution under article 33 on Belarus (12 June 2023)")
@@ -225,8 +227,8 @@ FLOWS.append({
          "<br><br>Neither can make a government do anything. The ILO can examine a government and publish what it finds. The United States can cut some of its own aid. This chapter shows what each has done with those powers, and then measures the result in the only way available: how many victims are found and how many traffickers are convicted."
          "<br><br>The first slide shows the limit of the ILO, using the first time it went as far as its rules allow. The second shows how the American grades are made, and that they have been changed for political reasons. "
          "The third puts the world's yearly count of convictions beside the number of people held. The gap between those two numbers is what the people further down the chain can count on."),
- "rec": "The ILO can only report, the grades are set by one government and have been altered by its diplomats, and about one person in 270 held in forced labour is identified in a year.",
- "src": [MYAN, ART33, REUT, TIP25],
+ "rec": "The ILO can only report, the grades are set by one government and have been altered by its diplomats, and about one person in 175 held in forced labour is identified in a year.",
+ "src": [MYAN, ART33, REUT, TIP26, TIP25],
  "steps": [
   {"cap": "The ILO Can Report. It Cannot Punish.",
    "t": ("The ILO's strongest tool is a commission of inquiry, a panel that examines whether a government is breaking a treaty it ratified. If the government ignores the findings, article 33 of the ILO's constitution lets the member countries decide on measures against it."
@@ -245,12 +247,12 @@ FLOWS.append({
    "y": "2000 to 2026", "p": "Washington, United States", "ll": [-77.05, 38.9], "z": 3.0, "src": [TIPAID, TIPUS, REUT, REUT2], "pl": ["statetip"],
    "pins": [[-77.05, 38.9, "Washington: the yearly grades"]],
    "m": "The labelled point is Washington. The ringed organisation is the State Department office that writes the report. The tier of each country is not shaded here, because this map does not carry the full list."},
-  {"cap": "102,000 Found, 8,000 Convicted",
-   "t": ("The same report collects the one worldwide count of what governments actually did. The table in the 2025 edition gives the figures for 2024: governments identified 102,027 victims of trafficking, and courts convicted 7,975 traffickers. Of those convictions, 1,476 were for forced labour rather than the sex trade, the highest number the report has recorded."
-         "<br><br>Set those beside the ILO's estimate. If 27.6 million people are in forced labour, then 102,027 found in a year is about one person in 270. And 7,975 convictions is one for roughly every 3,500 people held. The estimate and the counts come from different years, so this is a rough comparison, but the scale is clear."
+  {"cap": "157,000 Found, 7,600 Convicted",
+   "t": ("The same report collects the one worldwide count of what governments actually did. The 2026 edition, published in October 2026, gives the figures for 2025: governments identified 156,912 victims of trafficking, up from 102,027 the year before, and courts convicted 7,576 traffickers, down from 7,975. In 2024, the last year with a breakdown read for this story, 1,476 of the convictions were for forced labour rather than the sex trade."
+         "<br><br>Set those beside the ILO's estimate. If 27.6 million people are in forced labour, then 156,912 found in a year is about one person in 175. And 7,576 convictions is one for roughly every 3,600 people held. The estimate and the counts come from different years, so this is a rough comparison, but the scale is clear."
          "<br><br>For an employer or a recruiter, these are the odds. The earlier slide put the profit at almost 10,000 dollars a year from each person. The chance that holding that person leads to a conviction in a given year is far below one in a thousand."
          "<br><br>The world level, then, supplies a ban with exceptions, a watchdog that reports, and grades that bend. What a government does inside that space is its own choice. The next part looks at those choices."),
-   "y": "2025 report", "p": "The whole world", "ll": [20, 18], "z": 1.2, "src": [TIP25, GEMS], "pl": ["statetip", "unodc"],
+   "y": "2026 report", "p": "The whole world", "ll": [20, 18], "z": 1.2, "src": [TIP26, TIP25, GEMS], "pl": ["statetip", "unodc"],
    "m": "No countries are shaded: the two counts are world totals. The ringed organisations are the State Department office that gathers the counts and the UN Office on Drugs and Crime, which publishes its own worldwide report on detected trafficking."},
  ]})
 
@@ -709,6 +711,413 @@ GLOSS = {
     "Tier 3": "The bottom grade in the American report on trafficking: the government does not meet the minimum standards and is not trying to.",
 }
 
+# Where each organisation is placed. Coordinates are OpenStreetMap's, fetched 25 December 2026.
+# lev: "b" = the organisation's own building or office; "c" = the capital's centre point (governments);
+#      "p" = city centre point because the organisation publishes only a postal box;
+#      "u" = city centre point because the published street addresses disagree.
+# al/au: where the street address was read, when it was not OpenStreetMap's own record.
+SEATS = json.loads(r"""{
+ "ilo": {
+  "lat": 46.2292,
+  "lng": 6.13438,
+  "seat": "4 route des Morillons, Geneva",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/14363931",
+  "al": "",
+  "au": ""
+ },
+ "unodc": {
+  "lat": 48.23505,
+  "lng": 16.41779,
+  "seat": "Vienna International Centre, Vienna",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/935157118",
+  "al": "",
+  "au": ""
+ },
+ "iom": {
+  "lat": 46.23169,
+  "lng": 6.13203,
+  "seat": "17 route des Morillons, Geneva",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/133562015",
+  "al": "",
+  "au": ""
+ },
+ "ohchr": {
+  "lat": 46.21489,
+  "lng": 6.15106,
+  "seat": "Palais Wilson, Geneva",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/82681867",
+  "al": "",
+  "au": ""
+ },
+ "statetip": {
+  "lat": 38.8945,
+  "lng": -77.04847,
+  "seat": "State Department, 2201 C Street NW, Washington",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/relation/1029364",
+  "al": "",
+  "au": ""
+ },
+ "dolilab": {
+  "lat": 38.89363,
+  "lng": -77.01442,
+  "seat": "Frances Perkins Building, 200 Constitution Avenue NW, Washington",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/48040792",
+  "al": "",
+  "au": ""
+ },
+ "cbp": {
+  "lat": 38.89423,
+  "lng": -77.03069,
+  "seat": "Ronald Reagan Building, 1300 Pennsylvania Avenue NW, Washington",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/66418949",
+  "al": "USA.gov",
+  "au": "https://www.usa.gov/agencies/U-S-Customs-and-Border-Protection"
+ },
+ "ussc": {
+  "lat": 38.89059,
+  "lng": -77.00444,
+  "seat": "1 First Street NE, Washington",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/relation/286501",
+  "al": "",
+  "au": ""
+ },
+ "ukho": {
+  "lat": 51.49601,
+  "lng": -0.12983,
+  "seat": "2 Marsham Street, London",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/118720816",
+  "al": "",
+  "au": ""
+ },
+ "eucom": {
+  "lat": 50.84362,
+  "lng": 4.38254,
+  "seat": "Berlaymont building, Brussels",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/117777680",
+  "al": "",
+  "au": ""
+ },
+ "govprk": {
+  "lat": 39.01966,
+  "lng": 125.75262,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/relation/356443",
+  "al": "",
+  "au": ""
+ },
+ "goveri": {
+  "lat": 15.33897,
+  "lng": 38.93268,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/node/5621920820",
+  "al": "",
+  "au": ""
+ },
+ "govxj": {
+  "lat": 43.79217,
+  "lng": 87.62565,
+  "seat": "Regional government compound, Tianshan District, Urumqi",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/1301269523",
+  "al": "",
+  "au": ""
+ },
+ "govsau": {
+  "lat": 24.63892,
+  "lng": 46.71601,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/node/315358390",
+  "al": "",
+  "au": ""
+ },
+ "govqat": {
+  "lat": 25.28563,
+  "lng": 51.52642,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/node/1676664890",
+  "al": "",
+  "au": ""
+ },
+ "govare": {
+  "lat": 24.45384,
+  "lng": 54.3774,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/relation/4479763",
+  "al": "",
+  "au": ""
+ },
+ "govkwt": {
+  "lat": 29.37965,
+  "lng": 47.97342,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/node/544060405",
+  "al": "",
+  "au": ""
+ },
+ "govcan": {
+  "lat": 45.42088,
+  "lng": -75.69011,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/relation/4136816",
+  "al": "",
+  "au": ""
+ },
+ "libdcim": {
+  "lat": 32.89667,
+  "lng": 13.17779,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/relation/5466235",
+  "al": "",
+  "au": ""
+ },
+ "govjpn": {
+  "lat": 35.67686,
+  "lng": 139.76389,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/relation/1543125",
+  "al": "",
+  "au": ""
+ },
+ "govdeu": {
+  "lat": 52.51739,
+  "lng": 13.39513,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/relation/62422",
+  "al": "",
+  "au": ""
+ },
+ "govind": {
+  "lat": 28.6139,
+  "lng": 77.20901,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/relation/21180662",
+  "al": "",
+  "au": ""
+ },
+ "govchn": {
+  "lat": 39.90571,
+  "lng": 116.3913,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/relation/912940",
+  "al": "",
+  "au": ""
+ },
+ "xpcc": {
+  "lat": 43.80015,
+  "lng": 87.61006,
+  "seat": "Guangming Road, Tianshan District, Urumqi",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/6364946636",
+  "al": "",
+  "au": ""
+ },
+ "govtkm": {
+  "lat": 37.94046,
+  "lng": 58.38235,
+  "seat": "",
+  "lev": "c",
+  "osm": "https://www.openstreetmap.org/relation/7328329",
+  "al": "",
+  "au": ""
+ },
+ "barry": {
+  "lat": 47.39351,
+  "lng": 8.51052,
+  "seat": "Hardturmstrasse 181, Zurich",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/2357038827",
+  "al": "Barry Callebaut",
+  "au": "https://www.barry-callebaut.com/about-us/media/media-contacts"
+ },
+ "mars": {
+  "lat": 38.93733,
+  "lng": -77.18223,
+  "seat": "6885 Elm Street, McLean, Virginia",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/3584165133",
+  "al": "MapQuest listing",
+  "au": "https://phoenix.aws.mapquest.com/us/virginia/mars-incorporated-2757143"
+ },
+ "mondelez": {
+  "lat": 41.88642,
+  "lng": -87.65021,
+  "seat": "905 West Fulton Market, Chicago",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/12075629331",
+  "al": "",
+  "au": ""
+ },
+ "wcf": {
+  "lat": 38.8951,
+  "lng": -77.03638,
+  "seat": "",
+  "lev": "u",
+  "osm": "https://www.openstreetmap.org/relation/5396194",
+  "al": "",
+  "au": ""
+ },
+ "nestle": {
+  "lat": 38.89652,
+  "lng": -77.07188,
+  "seat": "1812 North Moore Street, Arlington, Virginia",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/11074440884",
+  "al": "",
+  "au": ""
+ },
+ "cargill": {
+  "lat": 44.95219,
+  "lng": -93.47673,
+  "seat": "15407 McGinty Road West, Wayzata, Minnesota",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/88313906",
+  "al": "Minnesota state notice",
+  "au": "https://mn.gov/deed/assets/warn-2025-cargill_tcm1045-710984.pdf"
+ },
+ "sai": {
+  "lat": 40.75015,
+  "lng": -73.98221,
+  "seat": "9 East 37th Street, New York",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/265424356",
+  "al": "Social Accountability International",
+  "au": "https://sa-intl.org/about/contact/"
+ },
+ "rina": {
+  "lat": 44.40009,
+  "lng": 8.93654,
+  "seat": "Via Corsica 12, Genoa",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/918049198",
+  "al": "",
+  "au": ""
+ },
+ "tuv": {
+  "lat": 50.92368,
+  "lng": 6.99366,
+  "seat": "Am Grauen Stein, Cologne",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/23237968",
+  "al": "TUV Rheinland",
+  "au": "https://www.tuv.com/germany/de/rechtliche-hinweise/impressum/"
+ },
+ "walkfree": {
+  "lat": -31.97569,
+  "lng": 115.82192,
+  "seat": "Minderoo Foundation office, Hackett Drive, Crawley, Perth",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/11917126956",
+  "al": "",
+  "au": ""
+ },
+ "rightslab": {
+  "lat": 52.93725,
+  "lng": -1.19734,
+  "seat": "Highfield House, University Park, Nottingham",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/23303322",
+  "al": "University of Nottingham",
+  "au": "https://nottingham.ac.uk/research/beacons-of-excellence/rights-lab/contact/index.aspx"
+ },
+ "ktc": {
+  "lat": 51.48593,
+  "lng": -0.11652,
+  "seat": "The Foundry, 17 Oval Way, London",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/4250845435",
+  "al": "Charity Commission",
+  "au": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/3996825/contact-information"
+ },
+ "hrw": {
+  "lat": 40.75497,
+  "lng": -73.98692,
+  "seat": "1441 Broadway, New York",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/14331734801",
+  "al": "Human Rights Watch",
+  "au": "https://hrw.org/contact"
+ },
+ "aclu": {
+  "lat": 40.70231,
+  "lng": -74.01076,
+  "seat": "125 Broad Street, New York",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/5455437321",
+  "al": "",
+  "au": ""
+ },
+ "ccc": {
+  "lat": 52.37308,
+  "lng": 4.89245,
+  "seat": "",
+  "lev": "p",
+  "osm": "https://www.openstreetmap.org/relation/271110",
+  "al": "",
+  "au": ""
+ },
+ "ipis": {
+  "lat": 51.22173,
+  "lng": 4.41533,
+  "seat": "Italiëlei 98A, Antwerp",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/494873973",
+  "al": "IPIS",
+  "au": "https://ipisresearch.be/?p=15048"
+ },
+ "epi": {
+  "lat": 38.90169,
+  "lng": -77.02916,
+  "seat": "1225 Eye Street NW, Washington",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/48115379",
+  "al": "Economic Policy Institute",
+  "au": "https://www.epi.org/about/contact/"
+ },
+ "norc": {
+  "lat": 41.7855,
+  "lng": -87.59764,
+  "seat": "1155 East 60th Street, Chicago",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/5790099277",
+  "al": "",
+  "au": ""
+ },
+ "bbs": {
+  "lat": 23.78012,
+  "lng": 90.37602,
+  "seat": "Agargaon, Dhaka",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/223065815",
+  "al": "",
+  "au": ""
+ }
+}""")
+for _p in PLAYERS:
+    _s = SEATS[_p["k"]]
+    _p.update({"lat": _s["lat"], "lng": _s["lng"], "seat": _s["seat"], "lev": _s["lev"], "osm": _s["osm"], "al": _s["al"], "au": _s["au"]})
+
 ABOUT = """
 <p><b>Still in Business</b> is a story played on this map. It explains forced labour, trafficking and child labour as one system, from the top down: the treaties, the governments, the buyers, the recruiters and the person at the bottom. It is written for a reader who is new to the subject.</p>
 <p>It has {parts} parts, {chapters} chapters and {slides} slides. Each chapter opens with a box that recaps the chapter before, sets the question and says how the slides answer it. Each slide has a note headed <i>On the map</i> saying what is drawn and why.</p>
@@ -725,7 +1134,7 @@ ABOUT = """
 <p>The list of bodies with the most weight is drawn from the sources linked on its slide. Governments are on it for the size of their imports, the number of people held, or a labour system the state runs. Companies are on it for their share of a market, which measures size and not responsibility; no source used here ranks companies by responsibility.</p>
 <p>Figures counted from this map's own records, such as the number of mining sites, are counted again each time the story is opened, so they follow the records as these are refreshed.</p>
 <h3>What Is Not Verified</h3>
-<p>The seats and coordinates of the organisations are placed from general knowledge, at city level, and so is the home page of the ILO. The list of countries that have not ratified the 1930 convention, the United States among them, is taken from an encyclopedia page that follows the ILO's register, not from the register itself. The world count of victims and convictions is the United States government's own table, built from what other governments report to it. The market shares of cocoa and chocolate companies are UNCTAD's figures for 2013 and 2014, the most recent found in a public source.</p>
+<p><b>Where the organisations sit.</b> Each organisation's dot uses OpenStreetMap's coordinates, fetched on 25 December 2026, and its card links to the OpenStreetMap record used. {n_b} are placed on their own building or office. Where OpenStreetMap does not name the organisation at that building, the card also links the page the street address was read from. The {n_c} national governments, and Libya's migration directorate, are placed at the centre point of the capital, not at a particular ministry. Two are placed at a city's centre point for want of a usable address: Clean Clothes Campaign publishes only a postal box, and two different Washington street addresses are in circulation for the World Cocoa Foundation.</p><p><b>What is second-hand.</b> The 2025 world count of victims and convictions is the United States government's table in its 2026 report, built from what other governments tell it. The State Department's site would not open, so the two totals are taken from a published summary and were checked against a second news report that gives the same numbers; the forced-labour breakdown is still the 2024 one from the 2025 edition. The list of countries that have not ratified the 1930 convention, the United States among them, is taken from an encyclopedia page that follows the ILO's register, not from the register itself. The home page of the ILO is given from general knowledge.</p><p><b>Cocoa and chocolate market shares.</b> These are UNCTAD's figures for 2013 and 2014. A search in December 2026 found newer figures only in commercial market reports, which put Barry Callebaut's share anywhere from 11 to 21 per cent depending on how each report defines the market, so none replaced UNCTAD's.</p>
 <h3>Reading Aloud</h3>
 <p><i>Read aloud</i>, on the bar at the bottom, reads each introduction and slide and moves on when it finishes. The voice comes from your own browser and device.</p>
 """

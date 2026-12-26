@@ -364,13 +364,23 @@ function markChapters() {
 /* ---------------------------------------------------------------- organisations */
 function closePop() { if (POP) { try { POP.remove(); } catch (e) {} POP = null; } }
 function flowChips(ids) { return (ids || []).map(function (id) { var f = FBY[id]; return f ? '<a href="#" class="st-chip" data-flow="' + f.id + '">Chapter ' + (f.i + 1) + ": " + esc(f.title) + "</a>" : ""; }).join(""); }
+function placedLine(p) {
+  if (!p.osm) return "";
+  var where = p.lev === "b" ? "Placed at " + esc(p.seat) + "."
+    : p.lev === "c" ? "Placed at the centre point of " + esc(p.city) + ", not at a particular building."
+    : p.lev === "p" ? "Placed at the centre point of " + esc(p.city) + ": it publishes only a postal box."
+    : "Placed at the centre point of " + esc(p.city) + ": two different street addresses are published for it.";
+  var link = function (u, t) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t) + "</a>"; };
+  return '<div class="st-plc">' + where + " Position: " + link(p.osm, "OpenStreetMap") + (p.au ? ". Address: " + link(p.au, p.al) : "") + ".</div>";
+}
 function openOrg(k) {
   var p = PBY[k], m = M(); if (!p) return;
   var t = TYPE[p.t];
   var h = "<h4>" + esc(p.n) + '</h4><div class="k">' + esc(t ? t.label : "") + " &middot; " + esc(p.city) + ", " + esc(p.c) + (p.top ? " &middot; among the bodies with the most weight" : "") + "</div>" +
     "<div>" + esc(p.d) + "</div>" +
     (p.flows && p.flows.length ? '<div class="st-mh">In these chapters</div>' + flowChips(p.flows) : "") +
-    (p.url ? '<div class="st-src"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(host(p.url)) + "</a></div>" : "");
+    (p.url ? '<div class="st-src"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(host(p.url)) + "</a></div>" : "") +
+    placedLine(p);
   closePop();
   if (!m || !window.maplibregl) return;
   try { POP = new window.maplibregl.Popup({ closeButton: true, maxWidth: "360px", className: "st-pop", offset: 12 }).setLngLat([p.lng, p.lat]).setHTML(h).addTo(m); } catch (e) {}
