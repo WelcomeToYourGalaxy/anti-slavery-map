@@ -479,7 +479,7 @@ def harvest_ports(a):
 # route. The country entry on the map already links each register.
 RECRUIT_REGISTERS = [
     ("PHL", "Department of Migrant Workers", "https://dmw.gov.ph/"),
-    ("NPL", "Foreign Employment Board", "https://fepb.gov.np/"),
+    ("NPL", "Foreign Employment Board", "https://feb.gov.np/"),
     ("BGD", "BMET", "https://bmet.gov.bd/"),
     ("LKA", "Sri Lanka Bureau of Foreign Employment", "https://www.slbfe.lk/"),
     ("IDN", "BP2MI", "https://bp2mi.go.id/"),
