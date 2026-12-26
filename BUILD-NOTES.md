@@ -4638,3 +4638,14 @@ right, the controls along the bottom, and each chapter opens with an introductio
 Files: `story-src/` (text and build), `engine/story.js`, `engine/story.css`, `engine/story_data.json`. `engine/inline.py` folds
 them in and adds one page hook, `window.__pjSrc`, beside the source filter. See `story-src/README.md`.
 
+
+# Seventy-fifth pass — the story's open items
+
+- **Chapter introduction clear of the chapter list.** Between 900 and about 1,340 px wide the introduction box now sits to the right of the chapter list instead of over it. It is centred on the screen again from there up.
+- **Top buttons clear of the basemap bar.** Between 641 and 1,290 px the three top buttons drop to a second line under the title. Before, the basemap bar covered Play the story at those widths.
+- **World Cocoa Foundation placed at its building**, 1025 Connecticut Avenue NW, the address on its own contact page. The 1411 K Street address still found in directories is its former one.
+- **Clean Clothes Campaign placed at its office**, Nieuwezijds Voorburgwal 292, the address printed in its own Changemakers brochure. Its website and annual reports give only the postal box.
+- **Cocoa company sizes.** The Cocoa Barometer 2022 (Fountain and Huetz-Adams) gives the tonnes of cocoa each company used in 2021. The closing slide and the cards for Barry Callebaut, Cargill, Mars and Mondelez now carry those figures beside UNCTAD's older market shares. ofi, which the Barometer puts first among traders and processors, is added as an organisation, and Mondelez, first among chocolate makers, joins the bodies with the most weight. A card can now link two sources.
+- **The writing.** Seventeen sentences in `story-src/story_text.py` that ended on a short line or a general saying were rewritten to state the case. "Stolen wage" became "unpaid wage".
+- **The three comparisons that are this map's own arithmetic** were recomputed and stand: 62,671 kilns at 260 working days a year is 241 years; 1 billion dollars a year detained against 169.6 billion imported is 0.59 per cent; 156,912 people identified against 27.6 million is one in 176, and 7,576 convictions is one for every 3,643.
+- The page was opened in a browser with WebGL: the map, its dots, the story and the organisation cards all draw.
