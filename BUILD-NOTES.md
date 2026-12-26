@@ -4649,3 +4649,12 @@ them in and adds one page hook, `window.__pjSrc`, beside the source filter. See 
 - **The writing.** Seventeen sentences in `story-src/story_text.py` that ended on a short line or a general saying were rewritten to state the case. "Stolen wage" became "unpaid wage".
 - **The three comparisons that are this map's own arithmetic** were recomputed and stand: 62,671 kilns at 260 working days a year is 241 years; 1 billion dollars a year detained against 169.6 billion imported is 0.59 per cent; 156,912 people identified against 27.6 million is one in 176, and 7,576 convictions is one for every 3,643.
 - The page was opened in a browser with WebGL: the map, its dots, the story and the organisation cards all draw.
+
+## Seventy-sixth pass — dead links
+
+The link check on fd29c1e listed 30 failing addresses. Each was opened in a real browser.
+
+- 14 had moved and now point at the current page: Australian Federal Police, Brazil's Disque 100, India's National Human Rights Commission, Nepal's Foreign Employment Board, FinCEN advisories, US Customs e-Allegations, the EU Forced Labour Single Portal, EU anti-trafficking coordination, the UN trafficking fund, Sheffield Hallam's forced labour reports, three ILO pages, and the Guardian Rights and Freedom feed.
+- 12 were working and only refuse the script or the GitHub runner's network. Left alone.
+- 4 are down with no replacement found, and were left as they were: Liberty Shared (site expired), Migrant CARE (maintenance page), Australia's Modern Slavery Statements Register (temporary disruption notice), India's PENCiL portal (no connection from here).
+- The ILO seafarer database blocks scripts, so the checker may report it as BLOCKED. It opens in a browser.

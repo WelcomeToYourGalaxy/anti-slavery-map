@@ -57,7 +57,7 @@
      "projects:inspect",
      "environment:inspect"
     ],
-    "url": "https://www.afp.gov.au/crimes/human-trafficking",
+    "url": "https://www.afp.gov.au/crimes/human-trafficking-and-people-smuggling/human-trafficking-and-slavery",
     "voice": "official"
    },
    {
@@ -1098,7 +1098,7 @@
     "tags": [
      "conserve:hotline"
     ],
-    "url": "https://www.gov.br/mdh/pt-br/ouvidoria",
+    "url": "https://www.gov.br/pt-br/servicos/denunciar-violacao-de-direitos-humanos",
     "voice": "official"
    },
    {
@@ -1856,7 +1856,7 @@
     "tags": [
      "courts:grievance"
     ],
-    "url": "https://nhrc.nic.in/complaints/lodge-complaint",
+    "url": "https://nhrc.nic.in/how-to-file-an-online-complaint",
     "voice": "official"
    },
    {
@@ -2373,7 +2373,7 @@
      "corporate:recruit",
      "conserve:compensation"
     ],
-    "url": "https://fepb.gov.np/",
+    "url": "https://feb.gov.np/",
     "voice": "official"
    },
    {
@@ -3000,7 +3000,7 @@
     ],
     "trust": "record",
     "type": "records-data",
-    "url": "https://www.fincen.gov/resources/advisories",
+    "url": "https://www.fincen.gov/resources/advisoriesbulletinsfact-sheets/advisories",
     "voice": "official"
    },
    {
