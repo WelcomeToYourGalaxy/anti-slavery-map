@@ -117,6 +117,7 @@ body.story #stIntro.open{display:block;}
 .st-pop .maplibregl-popup-close-button{color:#a9ad9f;font-size:20px;padding:2px 8px;background:none;}
 .st-pop .maplibregl-popup-tip{display:none;}
 .st-pop h4{font:400 16px/1.25 'Marcellus','Georgia',serif;color:#f0ece4;margin:0 0 3px;}
+.st-pop .st-plc{font-size:11px;color:#a0a493;margin-top:8px;padding-top:7px;border-top:1px solid var(--line,#2f4632);line-height:1.45;}
 .st-pop .k{font-size:11px;color:#a0a493;margin-bottom:8px;}
 
 /* ---------- the rows the story adds to the Map key and the About box ---------- */

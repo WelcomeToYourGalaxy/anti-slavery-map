@@ -126,7 +126,10 @@ def build():
 
     counts = {"parts": len(T.PARTS), "chapters": len(T.FLOWS), "slides": slides, "players": len(T.PLAYERS), "top": len(top),
               "maps": len(series)}
-    about = T.ABOUT.format(n_prev=len(pv), n_imp=len(IMPORTS), n_p029=len(P029), **counts)
+    n_b = sum(1 for p in T.PLAYERS if p["lev"] == "b")
+    n_c = sum(1 for p in T.PLAYERS if p["lev"] == "c" and p["k"].startswith("gov"))
+    assert n_b + n_c + 1 + 2 == len(T.PLAYERS), "placement levels do not add up"
+    about = T.ABOUT.format(n_prev=len(pv), n_imp=len(IMPORTS), n_p029=len(P029), n_b=n_b, n_c=n_c, **counts)
     out = {"title": T.TITLE, "lede": T.LEDE, "parts": T.PARTS, "flows": T.FLOWS, "types": T.TYPES, "players": T.PLAYERS,
            "gloss": gloss, "series": series, "about": about, "counts": counts}
     dst = os.path.join(ROOT, "engine", "story_data.json")
