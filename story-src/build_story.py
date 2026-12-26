@@ -99,6 +99,26 @@ def build():
             assert len(s["ll"]) == 2 and -180 <= s["ll"][0] <= 180
         f["nsteps"] = len(f["steps"])
 
+    # Figures counted from this map's own records. In the text they are written [[key]]; the build turns each into
+    # [[key|value today]], and the player counts them again from the records the page has loaded (window.__pjSrc.stats()).
+    pts = json.load(open(os.path.join(ROOT, "points.json"), encoding="utf-8"))["projects"]
+    ipis = [x for x in pts if x.get("source") == "ipis"]
+    n_exact = (len(pts) + len(json.load(open(os.path.join(ROOT, "bulk.json"), encoding="utf-8"))["projects"])
+               + len(json.load(open(os.path.join(ROOT, "sites.json"), encoding="utf-8"))["projects"]))
+    n_child = sum(1 for x in ipis if x.get("status") == "Child labour observed")
+    live = {"ipis": len(ipis), "ipis_child": n_child, "ipis_child_pct": round(100 * n_child / len(ipis)),
+            "ipis_forced": sum(1 for x in ipis if x.get("status") == "Forced labour observed"), "exact_round": int(round(n_exact, -2))}
+    print("live counts:", live)
+    def fill(t):
+        def one(m):
+            assert m.group(1) in live, m.group(1)
+            return "[[%s|%s]]" % (m.group(1), format(live[m.group(1)], ","))
+        return re.sub(r"\[\[(\w+)\]\]", one, t)
+    for f in T.FLOWS:
+        for k in ("sum", "kick", "rec"): f[k] = fill(f[k])
+        for st in f["steps"]:
+            for k in ("t", "m", "cap"): st[k] = fill(st[k])
+
     gloss = dict(T.GLOSS)
     for k in list(gloss):  # so a term at the start of a sentence is found too
         cap = k[0].upper() + k[1:]
