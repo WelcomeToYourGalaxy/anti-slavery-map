@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:24:08.544338+00:00",
+ "generated": "2026-12-26T21:22:25.853479+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -140131,6 +140131,16 @@
    "lng": -54.0495617,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14521420301",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Juzgado civil y agrario",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 9.9007992,
+   "lng": -83.6739561,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14523272801",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -571204,16 +571214,6 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Guardia Civil-Agencia Tributaria",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 36.155631,
-   "lng": -5.3479424,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/177905826",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
    "name": "Таможенный пункт",
    "k": "bd",
    "type": "Border / customs post",
@@ -583321,26 +583321,6 @@
    "lng": -2.4054345,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1342636530",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 36.1550957,
-   "lng": -5.3491955,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1344452145",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 36.1550308,
-   "lng": -5.3489514,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1344452146",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
