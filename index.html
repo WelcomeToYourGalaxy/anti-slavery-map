@@ -183,6 +183,9 @@ html body #indexPanel.collapsed { bottom: auto !important; }
 #hdrBtns { display: flex; gap: 6px; pointer-events: auto; flex: 0 0 auto; }
 #hdrBtns button { font: 600 11px/1 inherit; font-family: inherit; color: #dcdcd4; background: rgba(29,47,37,0.92); border: 1px solid var(--accent-soft); border-radius: 7px; padding: 6px 10px; cursor: pointer; }
 #hdrBtns button:hover { background: rgba(44,66,52,0.98); }
+#worldBtn { position: fixed; top: 54px; left: 50%; transform: translateX(-50%); z-index: 1001; font: 600 11px/1 inherit; font-family: inherit; color: #dcdcd4; background: var(--card, rgba(20,32,26,0.95)); border: 1px solid var(--line, var(--accent-soft)); border-radius: 7px; padding: 6px 14px; cursor: pointer; box-shadow: 0 2px 10px rgba(0,0,0,0.35); }
+#worldBtn:hover { background: var(--accent); }
+body.story #worldBtn { display: none; }
 
 /* Basemap, view and place names: one row, left of the zoom buttons. */
 #bmBar { position: fixed; top: 16px; z-index: 1200; display: flex; align-items: center; background: rgba(13,22,17,0.94); border: 1px solid var(--accent-soft); border-radius: 9px; padding: 4px 9px; min-height: 36px; box-sizing: border-box; }
@@ -2863,7 +2866,9 @@ const internationalBodies =[
  {"name":"ITUC Global Rights Index","url":"https://www.ituc-csi.org/global-rights-index","desc":"Annual country ratings on violations of workers' rights, built from union reporting. Where workers cannot organise, forced labour is far harder to detect from outside \u2014 which makes this a useful proxy for where the record will be thin.","kind":"institution","voice":"interpretive","skind":"union","tags":["environment:freedom","advocacy:watchdog"],"type":"institutional","trust":"record","scope":"own"},
  {"name":"Global Fishing Watch","url":"https://globalfishingwatch.org/","desc":"Open vessel-tracking and fishing-effort data, including transhipment events and vessel-identity records. The essential tool for a workplace that never comes to port \u2014 a vessel that stays at sea for a year and meets reefers offshore is a pattern you can see from the data alone.","kind":"structured","voice":"interpretive","skind":"database","tags":["osint:vessels","projects:trackers"],"type":"records-data","trust":"record","scope":"own"},
  {"name":"The Outlaw Ocean Project","url":"https://www.theoutlawocean.com/","desc":"Investigative journalism on forced labour and abuse aboard distant-water fishing fleets and in seafood processing, with the underlying evidence published alongside the stories.","kind":"journalism","voice":"interpretive","skind":"media","tags":["advocacy:journalism","osint:vessels"],"type":"investigative-journalism","trust":"record","scope":"own"},
- {"name":"Migrant-Rights.org","url":"https://www.migrant-rights.org/","desc":"Reporting and data on migrant workers in the Gulf: kafala reforms and what changed in practice, wage theft, deaths, and recruitment corridors from South and Southeast Asia. One of the few consistent public records on that region.","kind":"journalism","voice":"interpretive","skind":"media","tags":["advocacy:journalism","corporate:recruit"],"type":"investigative-journalism","trust":"record","scope":"own"}]},
+ {"name":"Migrant-Rights.org","url":"https://www.migrant-rights.org/","desc":"Reporting and data on migrant workers in the Gulf: kafala reforms and what changed in practice, wage theft, deaths, and recruitment corridors from South and Southeast Asia. One of the few consistent public records on that region.","kind":"journalism","voice":"interpretive","skind":"media","tags":["advocacy:journalism","corporate:recruit"],"type":"investigative-journalism","trust":"record","scope":"own"},
+ {"name":"GlobalIncidentMap \u2014 human trafficking incidents","url":"https://human.globalincidentmap.com/","desc":"A map of news reports about human trafficking, kept by a private company in Missouri (TransitSecurityReport.com, Inc.). Its staff find each report, read it, sort it and place it on the map by hand. Each pin is a news item, not a court or government finding, and the company says entries can carry human error. Free to view after you register and log in. Its data feeds (KML and GeoRSS) are sold to organisations on request.","kind":"aggregator","voice":"interpretive","skind":"database","tags":["projects:trackers","osint:web","advocacy:data"],"type":"aggregator","trust":"news","scope":"own"},
+ {"name":"GlobalIncidentMap \u2014 kidnapping for ransom","url":"https://kidnappingforransom.globalincidentmap.com/","desc":"The same company's map of news reports about kidnapping for ransom, built the same way: hand-entered news items, not official records. Kidnapping for ransom is a separate crime from trafficking. Free to view after you register and log in.","kind":"aggregator","voice":"interpretive","skind":"database","tags":["projects:trackers","osint:web"],"type":"aggregator","trust":"news","scope":"own"}]},
 {"name":"Survivor services & helplines (global)","lat":38.9072,"lng":-77.0369,"trackers":[
  {"name": "Global Fund to End Modern Slavery", "url": "https://www.gfems.org/", "desc": "Pools public and private money and regrants it to programmes in specific sectors and corridors \u2014 Gulf recruitment, South Asian brick kilns, Southeast Asian fishing. Publishes its evaluations, including the ones that did not work, which is rarer in this sector than it should be.", "kind": "institution", "voice": "interpretive", "skind": "ngo", "tags": ["organizing:fund"]},
  {"name": "Survivor Alliance", "url": "https://www.survivoralliance.org/", "desc": "Run by and for survivors of slavery and trafficking: leadership training, paid consultancy so survivors are not asked to tell their story for free, and a members' network. The organisation to fund, and to hire from, if you want survivor input that is not extractive.", "kind": "institution", "voice": "interpretive", "skind": "ngo", "tags": ["organizing:fund", "conserve:longterm", "organizing:experts"]},
@@ -5907,7 +5912,8 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
     var counts={}; ((pjData&&pjData.projects)||[]).forEach(function(p){ var g=pjSrcGroup(p.source); counts[g]=(counts[g]||0)+1; });
     var nRows=0; PJ_SRC.forEach(function(s){ if(counts[s.k]) nRows++; });
     // Only lock the UI once it has real rows to show; otherwise allow a later rebuild when data arrives.
-    if(box.getAttribute("data-built")==="1" && nRows>0) return;
+    // Sources arrive one file at a time: rebuild whenever the number of rows changes, not only the first time.
+    if(nRows>0 && box.getAttribute("data-built")===String(nRows)) return;
     var wasOpen=box.classList.contains("open");
     var h='<div class="psrc-head" onclick="this.parentNode.classList.toggle(\'open\')"><span>Filter by data source</span><span class="psrc-tog">\u25be</span></div><div class="psrc-body">';
     if(nRows===0){
@@ -5920,12 +5926,12 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
       });
       ordered.forEach(function(s){ if(!counts[s.k]) return;
         if(s.cat!==lastCat){ h+='<div class="psrc-cat">'+s.cat+'</div>'; lastCat=s.cat; }
-        h+='<label class="psrc-row"><input type="checkbox" data-src="'+s.k+'" checked> <span class="psrc-l">'+s.label+' <span class="psrc-n">'+counts[s.k]+'</span></span><span class="psrc-d">'+s.desc+'</span></label>';
+        h+='<label class="psrc-row"><input type="checkbox" data-src="'+s.k+'"'+(activeProjSrc.has(s.k)?' checked':'')+'> <span class="psrc-l">'+s.label+' <span class="psrc-n">'+counts[s.k]+'</span></span><span class="psrc-d">'+s.desc+'</span></label>';
       });
     }
     h+='</div>'; box.innerHTML=h;
     if(wasOpen) box.classList.add("open");
-    if(nRows>0) box.setAttribute('data-built','1');
+    if(nRows>0) box.setAttribute('data-built',String(nRows));
     box.querySelectorAll('input[data-src]').forEach(function(cb){
       cb.addEventListener("change",function(){ if(cb.checked)activeProjSrc.add(cb.dataset.src); else activeProjSrc.delete(cb.dataset.src); pjRender(); });
     });
@@ -6036,7 +6042,8 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
     var box=document.getElementById("projTypeBox"); if(!box) return;
     var counts={}; ((pjData&&pjData.projects)||[]).forEach(function(p){ var g=pjTypeCat(p); counts[g]=(counts[g]||0)+1; });
     var nRows=0; PJ_TYPES.forEach(function(t){ if(counts[t.k]) nRows++; });
-    if(box.getAttribute("data-built")==="1" && nRows>0) return;
+    // Sources arrive one file at a time: rebuild whenever the number of rows changes, not only the first time.
+    if(nRows>0 && box.getAttribute("data-built")===String(nRows)) return;
     var wasOpen=box.classList.contains("open");
     var h='<div class="psrc-head" onclick="this.parentNode.classList.toggle(\'open\')"><span>Filter by project type</span><span class="psrc-tog">\u25be</span></div><div class="psrc-body">';
     if(nRows===0){
@@ -6055,7 +6062,7 @@ try{ document.querySelectorAll('#helpPanel .help-body, #wirePanel .wire-body, #i
     }
     h+='</div>'; box.innerHTML=h;
     if(wasOpen) box.classList.add("open");
-    if(nRows>0) box.setAttribute('data-built','1');
+    if(nRows>0) box.setAttribute('data-built',String(nRows));
     box.querySelectorAll('input[data-type]').forEach(function(cb){
       cb.addEventListener("change",function(){ if(cb.checked)activeProjType.add(cb.dataset.type); else activeProjType.delete(cb.dataset.type); pjRender(); });
     });
@@ -7205,7 +7212,7 @@ function applyIntent(v){ var hint=document.getElementById('intentHint');
     w = Math.min(w, m.r - m.l, innerWidth - 24);
     b.style.width = w + "px"; b.style.maxHeight = (maxH || innerHeight - 100) + "px";
     b.style.left = Math.round(m.l + (m.r - m.l - w) / 2) + "px";
-    var mh = maxH || innerHeight - 100, top = Math.max(70, Math.round((innerHeight - Math.min(b.offsetHeight || 300, mh)) / 2));
+    var mh = maxH || innerHeight - 100, top = Math.max(topLine(), Math.round((innerHeight - Math.min(b.offsetHeight || 300, mh)) / 2));
     b.style.top = top + "px"; b.style.maxHeight = Math.min(mh, innerHeight - top - 14) + "px";
   }
 
@@ -7353,17 +7360,33 @@ function applyIntent(v){ var hint=document.getElementById('intentHint');
 
     var hdr = $("#header");
     if (hdr) {
-      var btns = mk('<div id="hdrBtns"><button type="button" id="howBtn">How to use this map</button><button type="button" id="aboutBtn">About</button><button type="button" id="worldBtn" title="Helplines, directories and complaint routes that work in every country">Worldwide</button></div>');
+      var btns = mk('<div id="hdrBtns"><button type="button" id="howBtn">How to use this map</button><button type="button" id="aboutBtn">About</button></div>');
       hdr.appendChild(btns);
+      /* Worldwide sits on its own, centred over the map just under the top bar. */
+      document.body.appendChild(mk('<button type="button" id="worldBtn" title="Helplines, directories and complaint routes that work in every country">Worldwide</button>'));
       $("#howBtn").addEventListener("click", function () { toggle(how, 640); });
       $("#aboutBtn").addEventListener("click", function () { toggle(about, 620); });
       $("#worldBtn").addEventListener("click", function () { toggle(world, 560); });
     }
     window.__uiPlace = place;
     columns();
+    placeWorld(); setTimeout(placeWorld, 600); setTimeout(placeWorld, 2500);
     addEventListener("resize", function () { place(); placeBar(); });
   }
   function toggle(b, w) { if (b.classList.contains("open")) { b.classList.remove("open"); return; } b.classList.add("open"); b.scrollTop = 0; centre(b, w); }
+
+  /* The Worldwide button: centred over the map (between the side columns), just under the top bar's buttons. */
+  function placeWorld() {
+    var w = $("#worldBtn"); if (!w) return;
+    var hb = $("#hdrBtns"), m = mid(), t = 54;
+    if (hb) { var r = hb.getBoundingClientRect(); if (r.height) t = Math.round(r.bottom + 8); }
+    w.style.top = t + "px"; w.style.left = Math.round((m.l + m.r) / 2) + "px";
+  }
+  /* Where the centre boxes start: under the Worldwide button. */
+  function topLine() {
+    var w = $("#worldBtn"); if (!w || !w.offsetHeight) return 70;
+    return Math.max(70, Math.round(w.getBoundingClientRect().bottom + 8));
+  }
 
   /* Basemap bar sits left of the zoom buttons. */
   function placeBar() {
@@ -7375,12 +7398,13 @@ function applyIntent(v){ var hint=document.getElementById('intentHint');
   /* The two centre boxes: summary on top, the child-networks section under it. */
   function place() {
     var m = mid(), w = Math.min(560, m.r - m.l), left = Math.round(m.l + (m.r - m.l - w) / 2);
-    var top = 70;
+    placeWorld();
+    var top = topLine();
     if (summary.classList.contains("open") && !summary._moved) {
       summary.style.left = left + "px"; summary.style.width = w + "px"; summary.style.top = top + "px";
       summary.style.maxHeight = Math.round(innerHeight * 0.32) + "px";
       top += summary.offsetHeight + 8;
-    } else if (summary.classList.contains("open")) top = 70;
+    } else if (summary.classList.contains("open")) top = topLine();
     if (country.classList.contains("open") && !country._moved) {
       country.style.left = left + "px"; country.style.width = w + "px"; country.style.top = top + "px";
       country.style.maxHeight = (innerHeight - top - 18) + "px";
