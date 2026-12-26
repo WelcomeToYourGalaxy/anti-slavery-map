@@ -110,7 +110,7 @@
     w = Math.min(w, m.r - m.l, innerWidth - 24);
     b.style.width = w + "px"; b.style.maxHeight = (maxH || innerHeight - 100) + "px";
     b.style.left = Math.round(m.l + (m.r - m.l - w) / 2) + "px";
-    var mh = maxH || innerHeight - 100, top = Math.max(70, Math.round((innerHeight - Math.min(b.offsetHeight || 300, mh)) / 2));
+    var mh = maxH || innerHeight - 100, top = Math.max(topLine(), Math.round((innerHeight - Math.min(b.offsetHeight || 300, mh)) / 2));
     b.style.top = top + "px"; b.style.maxHeight = Math.min(mh, innerHeight - top - 14) + "px";
   }
 
@@ -258,17 +258,33 @@
 
     var hdr = $("#header");
     if (hdr) {
-      var btns = mk('<div id="hdrBtns"><button type="button" id="howBtn">How to use this map</button><button type="button" id="aboutBtn">About</button><button type="button" id="worldBtn" title="Helplines, directories and complaint routes that work in every country">Worldwide</button></div>');
+      var btns = mk('<div id="hdrBtns"><button type="button" id="howBtn">How to use this map</button><button type="button" id="aboutBtn">About</button></div>');
       hdr.appendChild(btns);
+      /* Worldwide sits on its own, centred over the map just under the top bar. */
+      document.body.appendChild(mk('<button type="button" id="worldBtn" title="Helplines, directories and complaint routes that work in every country">Worldwide</button>'));
       $("#howBtn").addEventListener("click", function () { toggle(how, 640); });
       $("#aboutBtn").addEventListener("click", function () { toggle(about, 620); });
       $("#worldBtn").addEventListener("click", function () { toggle(world, 560); });
     }
     window.__uiPlace = place;
     columns();
+    placeWorld(); setTimeout(placeWorld, 600); setTimeout(placeWorld, 2500);
     addEventListener("resize", function () { place(); placeBar(); });
   }
   function toggle(b, w) { if (b.classList.contains("open")) { b.classList.remove("open"); return; } b.classList.add("open"); b.scrollTop = 0; centre(b, w); }
+
+  /* The Worldwide button: centred over the map (between the side columns), just under the top bar's buttons. */
+  function placeWorld() {
+    var w = $("#worldBtn"); if (!w) return;
+    var hb = $("#hdrBtns"), m = mid(), t = 54;
+    if (hb) { var r = hb.getBoundingClientRect(); if (r.height) t = Math.round(r.bottom + 8); }
+    w.style.top = t + "px"; w.style.left = Math.round((m.l + m.r) / 2) + "px";
+  }
+  /* Where the centre boxes start: under the Worldwide button. */
+  function topLine() {
+    var w = $("#worldBtn"); if (!w || !w.offsetHeight) return 70;
+    return Math.max(70, Math.round(w.getBoundingClientRect().bottom + 8));
+  }
 
   /* Basemap bar sits left of the zoom buttons. */
   function placeBar() {
@@ -280,12 +296,13 @@
   /* The two centre boxes: summary on top, the child-networks section under it. */
   function place() {
     var m = mid(), w = Math.min(560, m.r - m.l), left = Math.round(m.l + (m.r - m.l - w) / 2);
-    var top = 70;
+    placeWorld();
+    var top = topLine();
     if (summary.classList.contains("open") && !summary._moved) {
       summary.style.left = left + "px"; summary.style.width = w + "px"; summary.style.top = top + "px";
       summary.style.maxHeight = Math.round(innerHeight * 0.32) + "px";
       top += summary.offsetHeight + 8;
-    } else if (summary.classList.contains("open")) top = 70;
+    } else if (summary.classList.contains("open")) top = topLine();
     if (country.classList.contains("open") && !country._moved) {
       country.style.left = left + "px"; country.style.width = w + "px"; country.style.top = top + "px";
       country.style.maxHeight = (innerHeight - top - 18) + "px";
