@@ -56,6 +56,8 @@ html = re.sub(r'var PLATE_IMG = "data:image/webp;base64,[^"]*"', 'var PLATE_IMG 
 HOOK_AT = 'var activeProjSrc=new Set(PJ_SRC.map(function(s){return s.k;}));'
 HOOK = ("\n  window.__pjSrc={get:function(){return Array.from(activeProjSrc);},all:function(){return PJ_SRC.map(function(s){return s.k;});},"
         "counts:function(){var c={};((pjData&&pjData.projects)||[]).forEach(function(p){var g=pjSrcGroup(p.source);c[g]=(c[g]||0)+1;});return c;},"
+        "stats:function(){var g={},c=0,f=0;((pjData&&pjData.projects)||[]).forEach(function(p){var k=pjSrcGroup(p.source);g[k]=(g[k]||0)+1;"
+        "if(k==='ipis'){if(p.status==='Child labour observed')c++;else if(p.status==='Forced labour observed')f++;}});return {g:g,ipisChild:c,ipisForced:f};},"
         "set:function(a){activeProjSrc=new Set(a);try{document.querySelectorAll('input[data-src]').forEach(function(cb){cb.checked=activeProjSrc.has(cb.dataset.src);});}catch(e){}try{pjRender();}catch(e){}}};")
 html = re.sub(r'\n  window\.__pjSrc=\{.*?\}\};', '', html, count=1, flags=re.S)   # replace an earlier copy of the hook
 assert html.count(HOOK_AT) == 1, 'source filter not found'

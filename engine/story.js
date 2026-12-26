@@ -228,9 +228,32 @@ function words(h) { return strip(h).split(" ").length; }
 function stepMs(txt) { return Math.max(9000, words(txt) / 3.2 * 1000) / ST.speed; }
 function clearTimer() { if (ST.timer) { clearTimeout(ST.timer); ST.timer = null; } }
 function schedule(txt) { clearTimer(); if (!ST.playing || RD.on) return; ST.timer = setTimeout(next, stepMs(txt)); }   /* with the voice on, the voice moves the story on */
+/* Figures counted from this map's own records are written [[key|value when built]] in the text. Each time the story
+   opens or a slide is shown they are counted again from the records the page has loaded, so they follow the data
+   as it is refreshed. Until every file has loaded, or without the page's hook, the value from the build is shown. */
+function liveStats() {
+  try {
+    var st = window.__pjSrc && window.__pjSrc.stats && window.__pjSrc.stats(); if (!st || !st.g) return null;
+    var g = st.g, o = {};
+    if (g.ipis) { o.ipis = g.ipis; o.ipis_child = st.ipisChild; o.ipis_forced = st.ipisForced; o.ipis_child_pct = Math.round(100 * st.ipisChild / g.ipis); }
+    if (g.ipis && g.kilns && g.listasuja && g.ejatlas) o.exact_round = Math.round((g.ipis + g.kilns + g.listasuja + g.ejatlas) / 100) * 100;
+    return o;
+  } catch (e) { return null; }
+}
+function liveFill() {
+  var st = liveStats();
+  function one(o, k) {
+    if (typeof o[k] !== "string") return;
+    o._tpl = o._tpl || {}; if (o._tpl[k] == null) o._tpl[k] = o[k];
+    if (o._tpl[k].indexOf("[[") < 0) return;
+    o[k] = o._tpl[k].replace(/\[\[(\w+)\|([^\]]*)\]\]/g, function (m, key, built) { return (st && st[key] != null) ? Number(st[key]).toLocaleString("en-US") : built; });
+  }
+  FLOWS.forEach(function (f) { ["sum", "kick", "rec"].forEach(function (k) { one(f, k); }); f.steps.forEach(function (s) { ["t", "m", "cap"].forEach(function (k) { one(s, k); }); }); });
+}
 function startStory(fi) {
   closePop(); closeReader();
   if (!READY) setup();
+  liveFill();
   document.querySelectorAll(".uibox.open").forEach(function (x) { var c = x.querySelector(".uib-h > button"); if (c) { try { c.click(); return; } catch (e) {} } x.classList.remove("open"); });
   try { if (window.__lmap && window.__lmap.closePopup) window.__lmap.closePopup(); } catch (e) {}
   ST.on = true; document.body.classList.add("story");
@@ -281,6 +304,7 @@ function goStep(si) {
   var f = FLOWS[ST.fi], st = f.steps[si]; if (!st) return;
   ST.si = si; $("stIntro").classList.remove("open"); closePop();
   var add = null; if (st.add.length) { add = {}; st.add.forEach(function (i) { add[i] = 1; }); }
+  liveFill();
   ART = { data: st.data, add: add, pins: st.pins, arcs: st.arcs, hl: st.pl, cells: null };
   applyLay(st.lay);
   if (st.lay && st.lay.cells) { var fi0 = ST.fi; loadCells(st.lay.cells, function (c) { if (ST.on && ST.fi === fi0 && ST.si === si) { ART.cells = c; repaint(); } }); }
