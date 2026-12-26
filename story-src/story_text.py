@@ -55,6 +55,7 @@ P029TXT = S("https://assets.publishing.service.gov.uk/media/67e6c6434a226ab6c41b
 MFA = S("https://www.mfa.gov.cn/eng/xw/fyrbt/fyrbt/202405/t20240530_11349786.html", "Ministry of Foreign Affairs of China, spokesperson's remarks on the US listing of Chinese companies (August 2023)")
 SMALLF = S("https://www.foodnavigator.com/Article/2016/03/08/Professional-cocoa-sector-to-double-by-2036-ICCO/", "FoodNavigator on the International Cocoa Organization: 95 per cent of cocoa is grown by smallholders (March 2016)")
 UNCTAD = S("https://unctad.org/node/4924", "UNCTAD, Cocoa industry: Integrating small farmers into the global value chain (2016)")
+BARO = S("https://media.business-humanrights.org/media/documents/Cocoa-Barometer-2022.pdf", "Fountain and Huetz-Adams, Cocoa Barometer 2022 (December 2022)")
 KTCFB = S("https://www.business-humanrights.org/en/from-us/briefings/2026-knowthechain-food-and-beverage-benchmark/", "KnowTheChain, 2026 food and beverage benchmark (February 2026)")
 KTCICT = S("https://www.business-humanrights.org/en/from-us/briefings/2025-knowthechain-ict-benchmark/", "KnowTheChain, 2025 ICT benchmark")
 TKM = S("https://www.cottoncampaign.org/news/turkmenistan-cotton-government-reversed-preliminary-steps-to-reduce-mobilization-state-imposed-forced-labor-remains-widespread-and-systematic", "Cotton Campaign, findings on Turkmenistan's 2025 cotton harvest (May 2026)")
@@ -199,7 +200,7 @@ FLOWS.append({
   {"cap": "The 1930 Definition and Its Five Exceptions",
    "t": ("The treaty that still defines forced labour for the world is the ILO's Forced Labour Convention of 1930. In all, 181 of the ILO's 187 member countries have ratified it. The United States is one of the six that have not."
          "<br><br>Its definition is wide: all work taken from any person under the threat of a penalty, which the person did not offer to do freely. The next paragraph of the treaty then says what does not count. There are five exceptions: work under compulsory military service, normal civic duties, work required of a person convicted in a court, work in an emergency such as a war or a flood, and minor community services."
-         "<br><br>The exceptions are where governments keep their own power to compel. Prison labour is the largest. A government that wants workers who cannot refuse does not have to break the treaty. It can convict them first. A later chapter shows how many people work under that exception today."
+         "<br><br>The exceptions are where governments keep their own power to compel. Prison labour is the largest. A government can require work from anyone a court has convicted without breaking the treaty. A later chapter shows how many people work under that exception today."
          "<br><br>The treaty also contains no penalty for a government that ignores it. It sets out a promise, and leaves enforcement to each government."),
    "y": "1930", "p": "Geneva, Switzerland", "ll": [6.14, 46.2], "z": 3.2, "src": [C29, C29W], "pl": ["ilo"],
    "pins": [[6.14, 46.2, "Geneva: the Forced Labour Convention, 1930"]],
@@ -213,7 +214,7 @@ FLOWS.append({
    "m": "The ringed organisation is the Rights Lab at the University of Nottingham, which led the study. The study's country-by-country results are in its own database and are not shaded here."},
   {"cap": "The Update Most Governments Skipped",
    "t": ("In 2014 the ILO's members voted, by a very large majority, for an update to the 1930 treaty. It is called the Protocol of 2014. It asks for the things the old treaty left out: measures to prevent forced labour, protection for the people found in it, and a way for them to get compensation."
-         "<br><br>Voting for a treaty costs nothing. Ratifying it creates duties. By August 2026, twelve years after the vote, 66 of the 187 member countries had ratified the Protocol. The map shades them."
+         "<br><br>The vote did not bind any government. A government is bound only once it ratifies. By August 2026, twelve years after the vote, 66 of the 187 member countries had ratified the Protocol. The map shades them."
          "<br><br>The list of those that have not includes the United States, China, India, Japan and Indonesia. Those five countries alone hold more than a third of the world's people. India and China also have the two largest estimated numbers of people in modern slavery, at 11 million and 5.8 million."
          "<br><br>So the one modern rule that would oblige a government to compensate a victim does not apply in most of the places where victims are."),
    "y": "2014 to 2026", "p": "The whole world", "ll": [20, 18], "z": 1.2, "data": "p029", "src": [P029TXT, P029, P029N, P029L, GSI],
@@ -233,7 +234,7 @@ FLOWS.append({
   {"cap": "The ILO Can Report. It Cannot Punish.",
    "t": ("The ILO's strongest tool is a commission of inquiry, a panel that examines whether a government is breaking a treaty it ratified. If the government ignores the findings, article 33 of the ILO's constitution lets the member countries decide on measures against it."
          "<br><br>That article was used for the first time in the ILO's history in June 2000, against Myanmar. A complaint had been made in 1996. The commission reported in 1998 that the authorities, above all the army, made 'pervasive use' of forced labour. Two years later the members voted, 257 to 41, to ask governments and companies to review their dealings with the country."
-         "<br><br>It was a request. Article 33 does not say what the measures may be, and the ILO has no power to fine a government. Its governing body cannot even propose to suspend or expel a member. The measures stayed in place until 2013."
+         "<br><br>The vote was a request. Article 33 does not say what the measures may be, and the ILO has no power to fine a government. Its governing body cannot even propose to suspend or expel a member. The measures stayed in place until 2013."
          "<br><br>The article has been used twice since. In June 2023 the members voted for measures against Belarus over its treatment of trade unions. In June 2025 they voted again on Myanmar, this time over forced labour and union rights under the military authorities."
          "<br><br>For a government deciding whether to obey the forced labour treaty, this is the full risk at the world level: a report, and three times in a century a recommendation that others reconsider their business with it."),
    "y": "1996 to 2025", "p": "Geneva and Myanmar", "ll": [55, 32], "z": 2.2, "src": [MYAN, MYAN2, ART33, ART33B, ART33M], "pl": ["ilo"], "add": ["MMR"],
@@ -243,7 +244,7 @@ FLOWS.append({
    "t": ("The other checker is the Trafficking in Persons Report. The United States Department of State has published it every year since a law of 2000. It places more than 180 countries in tiers. Tier 1 means a government meets the law's minimum standards. Tier 3 means it does not and is not trying. A country in Tier 3 can lose American aid that is not humanitarian or trade-related."
          "<br><br>This is the nearest thing to a penalty in the whole system, and it belongs to one government, which applies it to others. The United States places itself in Tier 1."
          "<br><br>In 2015 the news agency Reuters found out how that year's grades had been set. The department's own trafficking analysts disagreed with senior diplomats about 17 countries, and the analysts won three of those arguments. Malaysia and Cuba were moved off the lowest tier although the analysts saw no improvement. China, India, Uzbekistan and Mexico also received better grades than the analysts proposed. The department said the grades were not political."
-         "<br><br>A grade that can be raised for a trading partner tells that partner's government what forced labour will cost it."),
+         "<br><br>In those cases the grade that can cost a country its aid was set by the diplomats who manage relations with it, over the analysts who had measured its record."),
    "y": "2000 to 2026", "p": "Washington, United States", "ll": [-77.05, 38.9], "z": 3.0, "src": [TIPAID, TIPUS, REUT, REUT2], "pl": ["statetip"],
    "pins": [[-77.05, 38.9, "Washington: the yearly grades"]],
    "m": "The labelled point is Washington. The ringed organisation is the State Department office that writes the report. The tier of each country is not shaded here, because this map does not carry the full list."},
@@ -251,7 +252,7 @@ FLOWS.append({
    "t": ("The same report collects the one worldwide count of what governments actually did. The 2026 edition, published in October 2026, gives the figures for 2025: governments identified 156,912 victims of trafficking, up from 102,027 the year before, and courts convicted 7,576 traffickers, down from 7,975. In 2024, the last year with a breakdown read for this story, 1,476 of the convictions were for forced labour rather than the sex trade."
          "<br><br>Set those beside the ILO's estimate. If 27.6 million people are in forced labour, then 156,912 found in a year is about one person in 175. And 7,576 convictions is one for roughly every 3,600 people held. The estimate and the counts come from different years, so this is a rough comparison, but the scale is clear."
          "<br><br>For an employer or a recruiter, these are the odds. The earlier slide put the profit at almost 10,000 dollars a year from each person. The chance that holding that person leads to a conviction in a given year is far below one in a thousand."
-         "<br><br>The world level, then, supplies a ban with exceptions, a watchdog that reports, and grades that bend. What a government does inside that space is its own choice. The next part looks at those choices."),
+         "<br><br>The two chapters of this part leave each government with a ban that has five exceptions, an ILO that can only report, and a yearly grade that diplomats have overruled. The next part looks at what governments do within those limits."),
    "y": "2026 report", "p": "The whole world", "ll": [20, 18], "z": 1.2, "src": [TIP26, TIP25, GEMS], "pl": ["statetip", "unodc"],
    "m": "No countries are shaded: the two counts are world totals. The ringed organisations are the State Department office that gathers the counts and the UN Office on Drugs and Crime, which publishes its own worldwide report on detected trafficking."},
  ]})
@@ -295,7 +296,7 @@ FLOWS.append({
    "t": ("The 1930 treaty allows work to be required of a person convicted in a court. The American constitution has the same exception. A study by the American Civil Liberties Union and the University of Chicago, published in 2022, measured what is done under it."
          "<br><br>About 800,000 people in American prisons work. That is roughly two in three prisoners. From the day they enter, they lose the right to refuse. The study found that they produce more than 2 billion dollars of goods a year, and more than 9 billion dollars of services that keep the prisons running: cooking, cleaning, laundry and repairs."
          "<br><br>For most jobs they are paid between 13 and 52 cents an hour. Seven states, Alabama, Arkansas, Florida, Georgia, Mississippi, South Carolina and Texas, pay nothing for most prison work. Prisoners are not covered by the minimum wage, cannot form a union and do not have the usual safety protections."
-         "<br><br>None of this breaks the forced labour treaty, and that is the point of the slide. The exception written in 1930 allows a government to run a workforce that cannot say no, as long as a court convicted each worker first."),
+         "<br><br>None of this breaks the forced labour treaty. The exception written in 1930 allows a government to require work from people who cannot refuse it, as long as a court convicted each of them first."),
    "y": "2022", "p": "United States", "ll": [-90, 35], "z": 3.2, "src": [ACLU, ACLU2], "add": ["USA"], "pl": ["aclu"],
    "pins": [[-86.8, 32.8, "Alabama"], [-92.4, 34.9, "Arkansas"], [-81.7, 28.1, "Florida"], [-83.4, 32.7, "Georgia"], [-89.7, 32.7, "Mississippi"], [-80.9, 33.9, "South Carolina"], [-99.3, 31.5, "Texas"]],
    "m": "The United States is shaded. The seven labelled points are the states that pay nothing for most prison work; each label sits near the middle of its state."},
@@ -305,7 +306,7 @@ FLOWS.append({
  "id": "visa", "part": 2, "title": "The Visa That Ties",
  "kick": "A government does not have to force anyone itself. It can write a visa that belongs to the employer, and let the worker arrive already a year's wages in debt.",
  "sum": ("Most forced labour is private. The government's part in it is the law that gives a private employer the hold. The clearest example is the work visa. A country that wants foreign workers but does not want them to settle can tie each worker's right to stay to one named employer. "
-         "From then on the employer does not need a locked door. Dismissal means deportation."
+         "From then on the employer can end the worker's right to be in the country by dismissing them."
          "<br><br>The second part of the hold is put on before the worker leaves home. Recruiters charge for the job, the worker borrows to pay, and the debt has to be cleared out of the wages of the job that the visa ties them to."
          "<br><br>The three slides follow that order. The first describes the tied visa in its plainest form, the kafala system of the Gulf. The second shows the same tie in a rich democracy, which means it is a common choice of governments and does not belong to one region. "
          "The third measures the debt. Together they explain how several countries with very few 'slaves' in the old sense appear near the top of the prevalence list."),
@@ -324,7 +325,7 @@ FLOWS.append({
    "t": ("Tying a visa to one employer is not special to the Gulf. Canada brings in farm and low-wage workers on permits that name a single employer. The number of permit holders in its Temporary Foreign Worker Program rose from about 84,000 in 2018 to nearly 136,000 in 2022."
          "<br><br>In 2023 the UN's Special Rapporteur on contemporary forms of slavery, Tomoya Obokata, spent two weeks in Canada. A special rapporteur is an independent expert appointed by the UN to report on one subject. He described the farm and low-wage parts of the programme as 'a breeding ground for contemporary forms of slavery'."
          "<br><br>His reasoning was about the permit and not about individual bad employers. A worker who is dismissed may be deported. So workers 'cannot report abuses without fear of deportation'. He was told of unpaid wages, long hours, and physical and verbal abuse. The Canadian government rejected his description."
-         "<br><br>Kafala and the Canadian permit come from different legal traditions and arrive at the same result. Wherever a government lets the employer decide whether a worker may stay in the country, the worker's complaint is also a decision to leave."),
+         "<br><br>Kafala and the Canadian permit come from different legal traditions and arrive at the same result. Under both, the employer decides whether the worker may stay in the country, so a worker who complains risks being sent home."),
    "y": "2018 to 2024", "p": "Canada", "ll": [-96, 56], "z": 2.6, "src": [CANADA, CANADA2], "add": ["CAN"], "pl": ["govcan", "ohchr"],
    "pins": [[-75.7, 45.42, "Ottawa"]],
    "m": "Canada is shaded and its capital is labelled. The UN human rights office, which supports the Special Rapporteur, is ringed in Geneva and may be off the screen."},
@@ -362,7 +363,7 @@ FLOWS.append({
    "t": ("Nigeria to Libya is one of the thickest lines on the last slide. Libya is where people from across Africa wait to cross the Mediterranean Sea to Europe. European governments want the crossings stopped, and they have paid Libyan forces to do it."
          "<br><br>A fact-finding mission set up by the UN Human Rights Council reported in March 2023. It found reasonable grounds to believe that crimes against humanity had been committed against migrants in Libya since 2016, including enslavement and sexual slavery. Migrants were held in detention centres under the 'actual or nominal control' of Libya's Directorate for Combating Illegal Migration and its coast guard. Some were traded to outside parties to work."
          "<br><br>Those same bodies, the mission said, received technical, logistical and financial support from the European Union and its member states so that they would intercept migrants. One of the mission's three members said that this support had 'aided and abetted' the abuses. The mission called on all outside parties to stop supporting the Libyan bodies involved."
-         "<br><br>The people who were intercepted had committed the offence of trying to cross a border. They ended up enslaved inside facilities that European governments helped to fund."),
+         "<br><br>The people who were intercepted had committed the offence of trying to cross a border. The mission found some of them enslaved in centres run by bodies that received European support."),
    "y": "2016 to 2023", "p": "Libya and the central Mediterranean", "ll": [14, 32], "z": 3.4, "src": [LIBYA, LIBYA2], "add": ["LBY"], "pl": ["libdcim", "eucom"],
    "pins": [[13.19, 32.89, "Tripoli: detention centres"], [12.6, 35.5, "Lampedusa, Italy"]], "arcs": [[[8.0, 9.5], [13.19, 32.89]], [[13.19, 32.89], [12.6, 35.5]]],
    "m": "Libya is shaded. The lines show the direction of travel, from Nigeria to Tripoli and from Tripoli towards Italy; they are not exact routes. The ringed organisations are Libya's migration directorate in Tripoli and the European Commission in Brussels, which may be off the screen."},
@@ -396,7 +397,7 @@ FLOWS.append({
   {"cap": "1.56 Million Children in Cocoa",
    "t": ("Ivory Coast and Ghana grow nearly 60 per cent of the world's cocoa, the bean chocolate is made from. The United States Department of Labor paid the research institute NORC, at the University of Chicago, to count the children working in it."
          "<br><br>In the 2018 to 2019 harvest NORC found 1.56 million children in child labour on cocoa farms in the two countries. Of them, 1.48 million, or 95 per cent, were doing hazardous work: using machetes, carrying heavy loads, clearing land and working with pesticides."
-         "<br><br>The trend was the wrong way. Among farming households in the cocoa regions, the share of children in child labour rose from 31 per cent to 45 per cent in ten years."
+         "<br><br>Among farming households in the cocoa regions, the share of children in child labour rose from 31 per cent to 45 per cent in ten years."
          "<br><br>This is where the fourth slide of the first chapter leads. About 95 per cent of the world's cocoa is grown by families on small farms, by the count of the International Cocoa Organization, and they sell their beans at a price they do not set. When that price does not pay for hired adults, the family's children do the work. The companies that buy the beans and set the price appear in the next part."),
    "y": "2018 to 2019", "p": "Ivory Coast and Ghana", "ll": [-4, 7.5], "z": 5.0, "src": [COCOA, COCOA2, SMALLF], "add": ["CIV", "GHA"], "pl": ["norc", "dolilab"],
    "pins": [[-5.5, 6.8, "Ivory Coast"], [-1.2, 6.7, "Ghana"]],
@@ -470,7 +471,7 @@ FLOWS.append({
    "t": ("In 2001 an American congressman, Eliot Engel, proposed a law that would have required chocolate to carry a label saying whether it was made without child labour. According to the Child Labor Coalition, the chocolate industry fought the proposal."
          "<br><br>What it accepted in its place was a voluntary agreement, named the Harkin-Engel Protocol after Engel and Senator Tom Harkin. The companies promised to end the 'worst forms of child labour' in their cocoa by 2005. No penalty was attached, and the industry was left to check its own progress."
          "<br><br>The 2005 deadline was missed. So were new ones in 2008 and 2010. The goal was then lowered to a 70 per cent cut by 2020. That was missed as well. The survey in the last part was the test of it: 1.56 million children, with the share of children working in cocoa regions up from 31 to 45 per cent."
-         "<br><br>For twenty years the agreement stood in the place where a law would have been. A buyer who would rather not be regulated can offer a promise in exchange. The promise in this case had no cost for breaking it, and the children were still in the fields when it ran out."),
+         "<br><br>For twenty years the agreement stood in the place where a law would have been. A buyer who would rather not be regulated can offer a promise in exchange, and this promise carried no penalty for breaking it."),
    "y": "2001 to 2020", "p": "Washington and West Africa", "ll": [-40, 25], "z": 2.2, "src": [COCOA3, COCOA, COCOA2], "add": ["CIV", "GHA"], "pl": ["wcf"],
    "pins": [[-77.04, 38.9, "Washington: the agreement of 2001"], [-5.5, 6.8, "Ivory Coast and Ghana: the cocoa farms"]], "arcs": [[[-5.5, 6.8], [-77.04, 38.9]]],
    "m": "Ivory Coast and Ghana are shaded. The line joins the cocoa region to Washington, where the agreement was signed. The World Cocoa Foundation, the industry's association, is ringed in Washington."},
@@ -504,7 +505,7 @@ FLOWS.append({
  "kick": "Britain's law on slavery in supply chains lets a company state that it has done nothing. The one power to enforce it has never been used.",
  "sum": ("The last chapter showed that promises, lawsuits, scores and audits have not made the buyers answer for the bottom of their chains. Governments in the buying countries could do it by law. Some have passed laws. This chapter looks at what those laws require."
          "<br><br>There are two kinds. The first asks a company to publish a statement about what it is doing. The second stops goods at the border. The two slides take one example of each: Britain's Modern Slavery Act, the best known law of the first kind, and the American import ban, the most active law of the second."
-         "<br><br>The comparison shows where a government's real powers lie. A statement costs a company a page of writing. A shipment held at the port costs it money, and the second slide shows how small a share of the trade is actually held."),
+         "<br><br>The comparison shows where a government's real powers lie. A statement costs a company little to write. A shipment held at the port costs it the value of the goods, and the second slide shows how small a share of the trade is actually held."),
  "rec": "Britain's reporting law has never been enforced, and the American import ban stops well under one per cent of the at-risk goods that arrive each year.",
  "src": [MSA, UFLPA, GSI_IMP],
  "steps": [
@@ -519,7 +520,7 @@ FLOWS.append({
   {"cap": "The One Rule With a Gate",
    "t": ("The United States bans imports made with forced labour. Customs enforces the ban in two ways. It can issue an order against the goods of a named producer. The map shades the countries whose producers are under such an order in this map's records. And under the law on Xinjiang it turns back anything linked to that region or to the 187 listed companies."
          "<br><br>This is the strongest rule in the whole system, because it does not depend on the exporting government or on a court. The goods do not enter unless the importer proves they are clean."
-         "<br><br>Now the scale. Under the Xinjiang law, customs detained shipments worth about 4 billion dollars in four years, or about 1 billion dollars a year. Walk Free estimates that the United States imports 169.6 billion dollars of at-risk goods every year. One billion out of 169.6 billion is about six tenths of one per cent."
+         "<br><br>Under the Xinjiang law, customs detained shipments worth about 4 billion dollars in four years, or about 1 billion dollars a year. Walk Free estimates that the United States imports 169.6 billion dollars of at-risk goods every year. One billion out of 169.6 billion is about six tenths of one per cent."
          "<br><br>So the strongest rule there is stops well under one hundredth of the trade it is aimed at. The remainder goes through to the shops. That is the last link in the business chain, and it leaves the person at the bottom, who is the subject of the next part."),
    "y": "2022 to 2026", "p": "The whole world", "ll": [20, 18], "z": 1.2, "src": [UFLPA, UFLPA2, GSI_IMP], "add": "CBP", "pl": ["cbp"],
    "m": "The shaded countries are those with a producer named in a US customs forced-labour order among this map's records, which are taken from a mirror of the customs list and may not be complete. The comparison of 4 billion dollars over four years with 169.6 billion dollars a year is this map's own arithmetic from the two sources, which measure different things. US Customs and Border Protection is ringed in Washington."},
@@ -546,7 +547,7 @@ FLOWS.append({
    "t": ("Half of the first chapter's figure has not been mentioned since. Of the 49.6 million people in modern slavery, 22 million are in a forced marriage: a marriage that one or both partners did not freely agree to. The number rose by 6.6 million in five years. The estimates count the marriage of a child as forced, because a child cannot give consent."
          "<br><br>It is counted with forced labour because the conditions are the same. The person did not choose, cannot leave, and is usually expected to work in the house, on the family's land and in bringing up children, without pay."
          "<br><br>The law has a part here too. A government decides the minimum age for marriage, what counts as consent, and whether forcing someone to marry is a crime. The trade union body ITUC, responding to the estimates, called for proper civil and criminal protection for victims of forced marriage in national law, which is a way of saying that many countries lack it."
-         "<br><br>The two slides of this chapter describe the largest groups of people held in private. In both, the home is where the state's rules stop being applied."),
+         "<br><br>The two slides of this chapter describe the largest groups of people held in private. In both, the government has either left the home out of its law or has not enforced the law there."),
    "y": "2021", "p": "The whole world", "ll": [20, 18], "z": 1.2, "src": [GEMS, S("https://news.un.org/en/story/2022/09/1126421", "UN News, 50 million people in modern slavery (September 2022)"), S("https://www.ituc-csi.org/modern-slavery-figures-2022", "ITUC on the 2022 modern slavery figures")], "data": "prev",
    "m": "The shading is the same as on the first slide of the story: Walk Free's estimate of people in modern slavery per 1,000, which includes forced marriage. The partners do not publish forced marriage separately for each country."},
  ]})
@@ -571,7 +572,7 @@ FLOWS.append({
   {"cap": "The Wages Never Come Back",
    "t": ("Go back to the figure from the first chapter. Private forced labour earns 236 billion dollars a year, and the ILO describes that money as wages that belong to the workers and stayed with the people exploiting them."
          "<br><br>Now follow the ways it could be returned. The 2014 Protocol is the treaty that asks governments to give victims a way to compensation, and most governments have not ratified it. In 112 countries forced labour carries no criminal penalty, so there is no conviction to attach a repayment order to. Where there is a penalty, about 8,000 traffickers a year are convicted worldwide. The buyers at the top of the chain cannot be sued in their own courts for what happened abroad."
-         "<br><br>Each of these steps was covered in an earlier chapter. In order, they show that there is almost no route by which a worker's stolen wage can be recovered. The recruiter's fee, by contrast, was paid in advance and in full."
+         "<br><br>Each of these steps was covered in an earlier chapter. In order, they show that there is almost no route by which a worker's unpaid wage can be recovered, while the recruiter's fee was collected before the work began."
          "<br><br>So the cost stays with the worker, who goes home with the debt, and the profit is kept at every level above. The final chapter puts those levels side by side."),
    "y": "2024", "p": "The whole world", "ll": [20, 18], "z": 1.2, "src": [PROFIT, RIGHTSLAB, TIP25, NESTLE, P029TXT, P029], "data": "p029",
    "m": "The shading repeats the map of the Protocol of 2014: the 66 countries that have ratified the one treaty that provides for compensation. A worker held in an unshaded country has no treaty right to it."},
@@ -595,7 +596,7 @@ FLOWS.append({
   {"cap": "The Levels in One View",
    "t": ("The map now shows one place for each level of the chain, joined in the order the story took."
          "<br><br><b>Geneva</b> is where the rules are written and watched. <b>Washington</b> is where the grades are given and where the largest share of the goods is bought. <b>Riyadh</b> stands for the governments that tie a worker's visa to an employer. <b>Dhaka</b> stands for the countries the workers leave, already in debt. <b>Abidjan</b>, in Ivory Coast, stands for the farms and mines where the price set by a buyer decides whether children work."
-         "<br><br>The lines run downward from rule to government to worker, and then back up as goods. No single place on this map is where forced labour 'happens'. It is produced by the connection between the places."
+         "<br><br>The lines run downward from rule to government to worker, and then back up as goods. Each case in this story involved more than one of these places: a rule made in one, a visa or a debt arranged in another, and a buyer in a third."
          "<br><br>That is also why no single level has ended it. A government that stops goods at its border still keeps a tied visa at home. A company that drops one supplier still sets the same price for the next one. The ILO's members voted for compensation and most of them did not ratify it."),
    "y": "2026", "p": "The whole world", "ll": [20, 25], "z": 1.3, "src": [GEMS, PROFIT, GSI_IMP],
    "pins": [[6.14, 46.2, "Geneva: rules"], [-77.03, 38.9, "Washington: grades, buying"], [46.7, 24.7, "Riyadh: visa"], [90.4, 23.8, "Dhaka: debt"], [-4.02, 5.34, "Abidjan: price"]],
@@ -607,9 +608,9 @@ FLOWS.append({
          "<br><br><b>The governments that set the terms of trade.</b> The United States, through the State Department office that grades other countries and the customs service that can stop goods. Japan and Germany, the next two largest importers of at-risk goods, at 53.1 and 44 billion dollars a year. The European Commission, which proposes the European Union's trade and border rules; the Union's own ban on goods made with forced labour applies from December 2027. And the United Kingdom's Home Office, which holds the unused power over company statements. The G20 governments together import the 468 billion dollars of at-risk goods."
          "<br><br><b>The governments with the most people held.</b> India and China, with the two largest estimated numbers, 11 million and 5.8 million. Neither has ratified the Protocol of 2014."
          "<br><br><b>The governments that compel or tie workers.</b> North Korea and Eritrea, with the highest shares of people held. The regional government of Xinjiang, and the state corps there that has been reported to grow about a third of China's cotton. Turkmenistan, where monitors report that teachers, doctors and conscripts were sent to pick cotton in the 2025 harvest. And the Gulf states whose kafala laws cover tens of millions of migrants."
-         "<br><br><b>The companies and industry bodies.</b> Here the measure is size, because size decides who sets the price. In cocoa, UNCTAD found that four processors grind more than 60 per cent of the world's beans; Barry Callebaut and Cargill are the two largest. Mars is the largest seller of chocolate and sweets. The World Cocoa Foundation speaks for the industry, and Social Accountability International owns the audit standard that certified Ali Enterprises. KnowTheChain scores the largest food and drink companies at an average of 15 out of 100 for what they do about forced labour among their suppliers."
-         "<br><br>Size is not guilt. No source used here ranks companies by responsibility, and a company's place on this list says how much of the market it holds, not what happens on any farm that supplies it. The same bodies can be switched on in the Map key after the story is closed."),
-   "y": "2026", "p": "The whole world", "ll": [20, 30], "z": 1.3, "src": [GEMS, GSI_IMP, GSI, UFLPA, XPCC, XPCC2, TKM, EUFLR, KAFALA, COCOA3, UNCTAD, KTCFB], "top": True,
+         "<br><br><b>The companies and industry bodies.</b> Here the measure is size, because size decides who sets the price. The Cocoa Barometer, written for a consortium of non-profit groups, gives the cocoa each company used in 2021. Among traders and processors it puts ofi at 1.02 million tonnes and Barry Callebaut at 988,000, and its authors estimate Cargill at 875,000. About 4.5 million tonnes passed through the six largest, in a season when about 5.1 million were ground worldwide; the companies sell to one another, so some beans are counted more than once. Among chocolate makers the authors estimate Mondelez at 400,000 tonnes, ahead of Nestle at 391,000 and Mars at 365,000. An older study by UNCTAD found that four processors ground more than 60 per cent of the world's beans in 2014. The World Cocoa Foundation speaks for the industry, and Social Accountability International owns the audit standard that certified Ali Enterprises. KnowTheChain scores the largest food and drink companies at an average of 15 out of 100 for what they do about forced labour among their suppliers."
+         "<br><br>No source used here ranks companies by responsibility, and a company's place on this list says how much of the market it holds, not what happens on any farm that supplies it. The same bodies can be switched on in the Map key after the story is closed."),
+   "y": "2026", "p": "The whole world", "ll": [20, 30], "z": 1.3, "src": [GEMS, GSI_IMP, GSI, UFLPA, XPCC, XPCC2, TKM, EUFLR, KAFALA, COCOA3, BARO, UNCTAD, KTCFB], "top": True,
    "m": "Every ringed point is one of the bodies named on this slide, at its seat. Click a point for a short description. After the story is closed, 'Bodies named in the story' in the Map key shows all the organisations, and 'Only the bodies with the most weight' shows these."},
  ]})
 
@@ -622,8 +623,8 @@ TYPES = [
     ["watch", "Researchers and monitors", "Research institutes, statistics offices and campaign groups whose findings the story rests on."],
 ]
 
-def P(k, n, t, c, city, lat, lng, d, url="", top=0):
-    return {"k": k, "n": n, "t": t, "c": c, "city": city, "lat": lat, "lng": lng, "d": d, "url": url, "top": top}
+def P(k, n, t, c, city, lat, lng, d, url="", top=0, url2=""):
+    return {"k": k, "n": n, "t": t, "c": c, "city": city, "lat": lat, "lng": lng, "d": d, "url": url, "top": top, "url2": url2}
 
 PLAYERS = [
     P("ilo", "International Labour Organization", "rule", "Switzerland", "Geneva", 46.2296, 6.1339, "The United Nations agency for work. Its member governments, employers and unions adopt the labour treaties, including the Forced Labour Convention of 1930 and its Protocol of 2014. It publishes the world estimates of forced labour and child labour. It can investigate and report but cannot fine a government. Its members have voted for measures against a government three times: Myanmar in 2000, Belarus in 2023 and Myanmar again in 2025.", "https://guide-supervision.ilo.org/defending/practice-on-the-use-of-article-33-of-the-ilo-constitution/", 1),
@@ -651,12 +652,13 @@ PLAYERS = [
     P("govchn", "Government of China", "state", "China", "Beijing", 39.9042, 116.4074, "Walk Free estimates that 5.8 million people in China are in modern slavery, the second largest number in any country. China has not ratified the Protocol of 2014. Its foreign ministry calls the allegation of forced labour in Xinjiang a lie.", "https://www.mfa.gov.cn/eng/xw/fyrbt/fyrbt/202405/t20240530_11349786.html", 1),
     P("xpcc", "Xinjiang Production and Construction Corps", "state", "China", "Urumqi", 43.7930, 87.6270, "A state body in Xinjiang that farms, builds and runs companies. It has been reported to grow about a third of China's cotton. The US Treasury placed sanctions on it in July 2020, and it has been on the American list of banned suppliers since the Xinjiang law took effect in June 2022.", "https://dhs.gov/uflpa-entity-list", 1),
     P("govtkm", "Government of Turkmenistan", "state", "Turkmenistan", "Ashgabat", 37.9601, 58.3261, "Monitors for the Cotton Campaign report that in the 2025 harvest the authorities made teachers, doctors, utility workers and conscripts pick cotton or pay for someone to pick in their place. The United States has barred all Turkmen cotton since 2018. The cotton reaches world markets mainly through mills in Turkey and Pakistan.", "https://www.cottoncampaign.org/turkmenistan", 1),
-    P("barry", "Barry Callebaut", "firm", "Switzerland", "Zurich", 47.3769, 8.5417, "The largest processor of cocoa. UNCTAD put its share of the world's cocoa grinding at 24 per cent in 2014, and found that four companies together ground more than 60 per cent.", "https://unctad.org/node/4924", 1),
-    P("mars", "Mars", "firm", "United States", "McLean, Virginia", 38.9339, -77.1773, "The largest seller of sweets and chocolate, with 9 per cent of world confectionery sales in 2013 by UNCTAD's figures. Mondelez followed with 8 per cent and Nestle with 6.", "https://unctad.org/node/4924", 1),
-    P("mondelez", "Mondelez International", "firm", "United States", "Chicago", 41.8781, -87.6298, "The second largest seller of sweets and chocolate, with 8 per cent of world confectionery sales in 2013 by UNCTAD's figures.", "https://unctad.org/node/4924"),
+    P("barry", "Barry Callebaut", "firm", "Switzerland", "Zurich", 47.3769, 8.5417, "One of the two largest traders and processors of cocoa. The Cocoa Barometer puts the cocoa it used in its 2020/21 financial year at 988,000 tonnes, second to ofi. UNCTAD put its share of the world's cocoa grinding at 24 per cent in 2014, and found that four companies together ground more than 60 per cent.", "https://media.business-humanrights.org/media/documents/Cocoa-Barometer-2022.pdf", 1, "https://unctad.org/node/4924"),
+    P("ofi", "ofi (Olam Food Ingredients)", "firm", "United Kingdom", "London", 51.5091, -0.1222, "The food ingredients group formed out of Olam in 2020, with its head office in London. The Cocoa Barometer puts the cocoa it used in 2021 at 1.02 million tonnes, the most of any trader or processor.", "https://media.business-humanrights.org/media/documents/Cocoa-Barometer-2022.pdf", 1),
+    P("mars", "Mars", "firm", "United States", "McLean, Virginia", 38.9339, -77.1773, "One of the three chocolate makers that use the most cocoa: 365,000 tonnes in 2021 by the Cocoa Barometer's figures, behind Mondelez and Nestle. By UNCTAD's figures it had the largest share of world confectionery sales in 2013, at 9 per cent; Mondelez followed with 8 per cent and Nestle with 6.", "https://media.business-humanrights.org/media/documents/Cocoa-Barometer-2022.pdf", 1, "https://unctad.org/node/4924"),
+    P("mondelez", "Mondelez International", "firm", "United States", "Chicago", 41.8781, -87.6298, "The chocolate maker that used the most cocoa in 2021: about 400,000 tonnes, by the estimate of the Cocoa Barometer's authors. By UNCTAD's figures it had 8 per cent of world confectionery sales in 2013, second to Mars.", "https://media.business-humanrights.org/media/documents/Cocoa-Barometer-2022.pdf", 1, "https://unctad.org/node/4924"),
     P("wcf", "World Cocoa Foundation", "firm", "United States", "Washington", 38.9007, -77.0437, "The association of the cocoa and chocolate industry. The industry's voluntary agreement of 2001 to end the worst child labour in cocoa missed its deadlines of 2005, 2008, 2010 and 2020.", "", 1),
     P("nestle", "Nestle USA", "firm", "United States", "Arlington, Virginia", 38.8951, -77.0709, "The American arm of the Swiss food company. Six Malians sued it over child slavery on cocoa farms that supplied it; the Supreme Court ended the case in 2021 without ruling on the facts. The company says it never engaged in the child labour alleged.", "https://law.justia.com/cases/federal/us/593/19-416/"),
-    P("cargill", "Cargill", "firm", "United States", "Wayzata, Minnesota", 44.9697, -93.5066, "An American trader of farm goods and one of the largest buyers of cocoa. UNCTAD put its share of the world's cocoa grinding at 17 per cent in 2014, second to Barry Callebaut. It was sued together with Nestle USA; the Supreme Court ended the case in 2021.", "https://law.justia.com/cases/federal/us/593/19-416/", 1),
+    P("cargill", "Cargill", "firm", "United States", "Wayzata, Minnesota", 44.9697, -93.5066, "An American trader of farm goods and one of the largest buyers of cocoa. The Cocoa Barometer's authors estimate that it used 875,000 tonnes of cocoa in 2021, third among traders and processors. UNCTAD put its share of the world's cocoa grinding at 17 per cent in 2014, second to Barry Callebaut. It was sued together with Nestle USA; the Supreme Court ended the case in 2021.", "https://law.justia.com/cases/federal/us/593/19-416/", 1, "https://media.business-humanrights.org/media/documents/Cocoa-Barometer-2022.pdf"),
     P("sai", "Social Accountability International", "firm", "United States", "New York", 40.7506, -73.9935, "The body that owns the SA8000 workplace standard. The Ali Enterprises factory in Karachi was certified under it about three weeks before the fire that killed more than 250 workers.", "", 1),
     P("rina", "RINA", "firm", "Italy", "Genoa", 44.4056, 8.9463, "The Italian inspection firm that issued the SA8000 certificate to Ali Enterprises in 2012.", ""),
     P("tuv", "TUV Rheinland", "firm", "Germany", "Cologne", 50.9375, 6.9603, "The German inspection firm whose audit of a factory in Rana Plaza, some months before the building collapsed, described it as of good construction quality. The firm has said it was not asked to inspect the building's structure.", ""),
@@ -969,14 +971,23 @@ SEATS = json.loads(r"""{
   "al": "",
   "au": ""
  },
+ "ofi": {
+  "lat": 51.50909,
+  "lng": -0.1222,
+  "seat": "The Adelphi, 1-11 John Adam Street, London",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/way/38325236",
+  "al": "ofi",
+  "au": "https://ofi.com/contact"
+ },
  "wcf": {
-  "lat": 38.8951,
-  "lng": -77.03638,
-  "seat": "",
-  "lev": "u",
-  "osm": "https://www.openstreetmap.org/relation/5396194",
-  "al": "",
-  "au": ""
+  "lat": 38.90331,
+  "lng": -77.03934,
+  "seat": "1025 Connecticut Avenue NW, Washington",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/751881374",
+  "al": "World Cocoa Foundation",
+  "au": "https://worldcocoafoundation.org/contact"
  },
  "nestle": {
   "lat": 38.89652,
@@ -1069,13 +1080,13 @@ SEATS = json.loads(r"""{
   "au": ""
  },
  "ccc": {
-  "lat": 52.37308,
-  "lng": 4.89245,
-  "seat": "",
-  "lev": "p",
-  "osm": "https://www.openstreetmap.org/relation/271110",
-  "al": "",
-  "au": ""
+  "lat": 52.37077,
+  "lng": 4.88991,
+  "seat": "Nieuwezijds Voorburgwal 292, Amsterdam",
+  "lev": "b",
+  "osm": "https://www.openstreetmap.org/node/2722211202",
+  "al": "Clean Clothes Campaign",
+  "au": "https://cleanclothes.org/file-repository/changemakers-en-v1.pdf"
  },
  "ipis": {
   "lat": 51.22173,
@@ -1134,7 +1145,7 @@ ABOUT = """
 <p>The list of bodies with the most weight is drawn from the sources linked on its slide. Governments are on it for the size of their imports, the number of people held, or a labour system the state runs. Companies are on it for their share of a market, which measures size and not responsibility; no source used here ranks companies by responsibility.</p>
 <p>Figures counted from this map's own records, such as the number of mining sites, are counted again each time the story is opened, so they follow the records as these are refreshed.</p>
 <h3>What Is Not Verified</h3>
-<p><b>Where the organisations sit.</b> Each organisation's dot uses OpenStreetMap's coordinates, fetched on 25 December 2026, and its card links to the OpenStreetMap record used. {n_b} are placed on their own building or office. Where OpenStreetMap does not name the organisation at that building, the card also links the page the street address was read from. The {n_c} national governments, and Libya's migration directorate, are placed at the centre point of the capital, not at a particular ministry. Two are placed at a city's centre point for want of a usable address: Clean Clothes Campaign publishes only a postal box, and two different Washington street addresses are in circulation for the World Cocoa Foundation.</p><p><b>What is second-hand.</b> The 2025 world count of victims and convictions is the United States government's table in its 2026 report, built from what other governments tell it. The State Department's site would not open, so the two totals are taken from a published summary and were checked against a second news report that gives the same numbers; the forced-labour breakdown is still the 2024 one from the 2025 edition. The list of countries that have not ratified the 1930 convention, the United States among them, is taken from an encyclopedia page that follows the ILO's register, not from the register itself. The home page of the ILO is given from general knowledge.</p><p><b>Cocoa and chocolate market shares.</b> These are UNCTAD's figures for 2013 and 2014. A search in December 2026 found newer figures only in commercial market reports, which put Barry Callebaut's share anywhere from 11 to 21 per cent depending on how each report defines the market, so none replaced UNCTAD's.</p>
+<p><b>Where the organisations sit.</b> Each organisation's dot uses OpenStreetMap's coordinates, fetched on 25 December 2026, and its card links to the OpenStreetMap record used. {n_b} are placed on their own building or office. Where OpenStreetMap does not name the organisation at that building, the card also links the page the street address was read from. The {n_c} national governments, and Libya's migration directorate, are placed at the centre point of the capital, not at a particular ministry.</p><p><b>What is second-hand.</b> The 2025 world count of victims and convictions is the United States government's table in its 2026 report, built from what other governments tell it. The State Department's site would not open, so the two totals are taken from a published summary and were checked against a second news report that gives the same numbers; the forced-labour breakdown is still the 2024 one from the 2025 edition. The list of countries that have not ratified the 1930 convention, the United States among them, is taken from an encyclopedia page that follows the ILO's register, not from the register itself. The home page of the ILO is given from general knowledge.</p><p><b>The size of the cocoa and chocolate companies.</b> The tonnes of cocoa each company used in 2021 are from the Cocoa Barometer 2022, which drew on a questionnaire the companies answered and on public data; its figures for Cargill and Mondelez are its authors' estimates. The companies sell to one another, so the tonnages cannot be added up into shares of the world total. The market shares are UNCTAD's for 2013 and 2014. The Barometer's 2025 edition gives no tonnages by company, and commercial market reports put Barry Callebaut's share anywhere from 11 to 21 per cent depending on how each defines the market, so neither replaced these figures.</p>
 <h3>Reading Aloud</h3>
 <p><i>Read aloud</i>, on the bar at the bottom, reads each introduction and slide and moves on when it finishes. The voice comes from your own browser and device.</p>
 """

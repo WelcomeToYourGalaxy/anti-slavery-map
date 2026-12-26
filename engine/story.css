@@ -83,7 +83,7 @@ body.story #stTab.on{display:block;}
 .st-chap-btn{display:none !important;}
 
 /* ---------- the chapter introduction, in the middle ---------- */
-#stIntro{position:fixed;z-index:1200;left:50%;top:50%;transform:translate(-50%,-50%);width:min(680px,calc(100vw - 32px));max-height:76vh;overflow-y:auto;padding:22px 28px;scrollbar-width:thin;
+#stIntro{position:fixed;z-index:1200;left:max(50vw,calc(328px + min(680px,100vw - 342px)/2));top:50%;transform:translate(-50%,-50%);width:min(680px,calc(100vw - 342px));max-height:76vh;overflow-y:auto;padding:22px 28px;scrollbar-width:thin;
   background:var(--card,rgba(12,20,14,.96));border:1px solid var(--line,#2f4632);border-radius:12px;box-shadow:0 14px 50px rgba(0,0,0,.6);color:#e0ddd5;font-family:'Marcellus','Georgia',serif;}
 body.story #stIntro.open{display:block;}
 #stIntro h2{font:400 27px/1.2 'Marcellus','Georgia',serif;color:#f0ece4;margin:4px 0 8px;}
@@ -134,5 +134,5 @@ body.story #stIntro.open{display:block;}
   #stTab{top:auto;bottom:118px;}
   .st-chap-btn{display:inline-block !important;}
   #stPos{display:none;}
-  #stIntro{max-height:70vh;padding:16px 18px;}
+  #stIntro{left:50%;width:min(680px,calc(100vw - 32px));max-height:70vh;padding:16px 18px;}
 }

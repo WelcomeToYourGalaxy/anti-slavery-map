@@ -379,7 +379,7 @@ function openOrg(k) {
   var h = "<h4>" + esc(p.n) + '</h4><div class="k">' + esc(t ? t.label : "") + " &middot; " + esc(p.city) + ", " + esc(p.c) + (p.top ? " &middot; among the bodies with the most weight" : "") + "</div>" +
     "<div>" + esc(p.d) + "</div>" +
     (p.flows && p.flows.length ? '<div class="st-mh">In these chapters</div>' + flowChips(p.flows) : "") +
-    (p.url ? '<div class="st-src"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(host(p.url)) + "</a></div>" : "") +
+    (p.url ? '<div class="st-src"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(host(p.url)) + "</a>" + (p.url2 ? ' &middot; <a href="' + esc(p.url2) + '" target="_blank" rel="noopener">' + esc(host(p.url2)) + "</a>" : "") + "</div>" : "") +
     placedLine(p);
   closePop();
   if (!m || !window.maplibregl) return;
