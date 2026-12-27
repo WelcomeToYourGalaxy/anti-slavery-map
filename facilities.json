@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T04:12:49.390863+00:00",
+ "generated": "2026-12-27T12:38:52.897583+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -143027,8 +143027,8 @@
    "name": "Eibarko epaitegia",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 43.182308,
-   "lng": -2.472002,
+   "lat": 43.1823749,
+   "lng": -2.4719577,
    "country": "",
    "url": "https://www.openstreetmap.org/way/33812713",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -310354,16 +310354,6 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Embassy of Uganda",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": -1.9458,
-   "lng": 30.1034365,
-   "country": "UG",
-   "url": "https://www.openstreetmap.org/node/281375406",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
    "name": "South African Embassy",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -436857,8 +436847,8 @@
    "name": "سفارة العراق",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 15.6081557,
-   "lng": 32.5639769,
+   "lat": 15.6081344,
+   "lng": 32.5639453,
    "country": "IQ",
    "url": "https://www.openstreetmap.org/way/132671069",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -569854,6 +569844,16 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
+   "name": "Белмытсервіс",
+   "k": "bd",
+   "type": "Border / customs post",
+   "lat": 53.5234842,
+   "lng": 23.6666627,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14525107990",
+   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
+  },
+  {
    "name": "گمرک مرزی آستارا",
    "k": "bd",
    "type": "Border / customs post",
@@ -585421,16 +585421,6 @@
    "lng": 48.0307196,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1596517118",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "China-India",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 27.8135919,
-   "lng": 91.7252568,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1596842330",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
