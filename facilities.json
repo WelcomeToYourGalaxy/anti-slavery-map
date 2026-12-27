@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:38:52.897583+00:00",
+ "generated": "2026-12-27T21:52:50.412760+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -119784,6 +119784,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Arbeitsgericht Oldenburg",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 53.1431827,
+   "lng": 8.2206987,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/11892990086",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Moe Mourt Township Court",
    "k": "ch",
    "type": "Courthouse",
@@ -140131,6 +140141,16 @@
    "lng": -83.6739561,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14523272801",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "محكمة أحوال اللطيفية",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 32.9723243,
+   "lng": 44.3570836,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14526166004",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -290297,8 +290317,8 @@
    "name": "Macroom Courthouse",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 51.9064911,
-   "lng": -8.9638216,
+   "lat": 51.9064963,
+   "lng": -8.9638284,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1244089248",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -301114,16 +301134,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "三合镇司法所",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 42.4767612,
-   "lng": 129.7361986,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1414942170",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "人民路人民法庭",
    "k": "ch",
    "type": "Courthouse",
@@ -309677,8 +309687,8 @@
    "name": "Fórum Benjamin Colucci",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -21.7603268,
-   "lng": -43.3502797,
+   "lat": -21.760338,
+   "lng": -43.3503132,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1587193650",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -310021,16 +310031,6 @@
    "lng": -45.9071524,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1597084381",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "محكمة اللطيفية",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 32.9694753,
-   "lng": 44.3565145,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1597140534",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -321541,16 +321541,6 @@
    "lng": 13.3308475,
    "country": "EC",
    "url": "https://www.openstreetmap.org/node/1880694238",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
-   "name": "Botschaft der Republik Guinea",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 52.5138775,
-   "lng": 13.3870852,
-   "country": "GN",
-   "url": "https://www.openstreetmap.org/node/1880709336",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -349694,16 +349684,6 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Հունաստանի Դեսպանատւն",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 40.1897292,
-   "lng": 44.5072965,
-   "country": "GR",
-   "url": "https://www.openstreetmap.org/node/4723778820",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
    "name": "Ambassade de la République Populaire de Chine",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -368014,16 +367994,6 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Botschaft der Republik Nicaragua",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 52.5227933,
-   "lng": 13.3589576,
-   "country": "NI",
-   "url": "https://www.openstreetmap.org/node/6345885754",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
    "name": "Jeju Chinese Visa Application Service Centre",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -385037,8 +385007,8 @@
    "name": "Ambassade de l'Ordre souverain de Malte",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 43.7483338,
-   "lng": 7.4311236,
+   "lat": 43.7297992,
+   "lng": 7.4183566,
    "country": "SMOM",
    "url": "https://www.openstreetmap.org/node/8545275467",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -435201,6 +435171,16 @@
    "lng": 2.3177505,
    "country": "TN",
    "url": "https://www.openstreetmap.org/way/104446385",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Botschaft der Republik Guinea",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 52.4619406,
+   "lng": 13.2979343,
+   "country": "GN",
+   "url": "https://www.openstreetmap.org/way/104477213",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -581937,8 +581917,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 32.5357602,
-   "lng": 35.8526824,
+   "lat": 32.535762,
+   "lng": 35.8526782,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1184876034",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
