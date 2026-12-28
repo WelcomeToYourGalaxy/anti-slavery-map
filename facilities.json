@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T04:41:26.961793+00:00",
+ "generated": "2026-12-28T11:02:19.746379+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -119494,7 +119494,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "徳島地方裁判所牟岐簡易裁判所",
+   "name": "牟岐簡易裁判所",
    "k": "ch",
    "type": "Courthouse",
    "lat": 33.6698804,
@@ -140164,6 +140164,26 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Juzgado de Paz Ingeniero Luiggi",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -35.3883826,
+   "lng": -64.4685728,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14527521312",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Pengadilan Negeri Mojokerto Kelas IA",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -7.4871918,
+   "lng": 112.4271601,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14527557101",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -158467,8 +158487,8 @@
    "name": "Amtsgericht Elmshorn",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 53.7570933,
-   "lng": 9.6526846,
+   "lat": 53.7571043,
+   "lng": 9.6527185,
    "country": "DE",
    "url": "https://www.openstreetmap.org/way/113587940",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -310131,16 +310151,6 @@
    "lng": 76.0138524,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1597641619",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Juzgado de Paz Ingeniero Luiggi",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": -35.3883821,
-   "lng": -64.4686517,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1597822354",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -484941,6 +484951,16 @@
    "lng": 3.03413,
    "country": "FR",
    "url": "https://www.openstreetmap.org/way/1597809325",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "kantor camat",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": -8.2589492,
+   "lng": 112.0743562,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1598076368",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
