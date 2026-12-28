@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:02:19.746379+00:00",
+ "generated": "2026-12-28T15:32:09.184595+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -18234,11 +18234,11 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "徳島地方裁判所徳島池田簡易裁判所;徳島家庭裁判所池田出張所",
+   "name": "池田簡易裁判所",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 34.0308451,
-   "lng": 133.807113,
+   "lat": 34.0308417,
+   "lng": 133.8070642,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1423657737",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -91574,16 +91574,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Palacio de Justicia de Central",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": -25.36648,
-   "lng": -57.526217,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/7286483835",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "Palacio de Justicia de Caazapá",
    "k": "ch",
    "type": "Courthouse",
@@ -140184,6 +140174,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "徳島家庭裁判所池田出張所",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 34.03085,
+   "lng": 133.8071666,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14528087821",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Špecializovaný trestný súd",
    "k": "ch",
    "type": "Courthouse",
@@ -149294,6 +149294,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Арбитражный суд Псковской области",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 57.8126104,
+   "lng": 28.3420494,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/66651250",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Courthouse",
    "k": "ch",
    "type": "Courthouse",
@@ -150027,8 +150037,8 @@
    "name": "Amtsgericht Lehrte",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 52.377955,
-   "lng": 9.9780259,
+   "lat": 52.3779703,
+   "lng": 9.977997,
    "country": "",
    "url": "https://www.openstreetmap.org/way/72612011",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -268117,8 +268127,8 @@
    "name": "Courthouse",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 51.1631402,
-   "lng": 71.4027962,
+   "lat": 51.1630267,
+   "lng": 71.4026394,
    "country": "KZ",
    "url": "https://www.openstreetmap.org/way/918597324",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -295391,16 +295401,6 @@
    "lng": 100.5077787,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1312215728",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Audiencia Provincial de Cádiz",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 36.1352691,
-   "lng": -5.4463379,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1312223045",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
