@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:30:59.401048+00:00",
+ "generated": "2026-12-29T23:03:50.433631+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -2361,16 +2361,6 @@
    "lng": -99.3705168,
    "country": "",
    "url": "https://www.openstreetmap.org/node/366490161",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Hall County Courthouse",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 40.923446,
-   "lng": -98.3394065,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/366490167",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -161207,8 +161197,8 @@
    "name": "Голосіївський районний суд міста Києва",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 50.3808028,
-   "lng": 30.4896611,
+   "lat": 50.3808224,
+   "lng": 30.4896093,
    "country": "",
    "url": "https://www.openstreetmap.org/way/128111897",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -167777,8 +167767,8 @@
    "name": "Courthouse",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 53.1960317,
-   "lng": -105.7543609,
+   "lat": 53.1960361,
+   "lng": -105.7542399,
    "country": "",
    "url": "https://www.openstreetmap.org/way/161943669",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -235971,6 +235961,16 @@
    "lng": -78.2574817,
    "country": "",
    "url": "https://www.openstreetmap.org/way/551776713",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Hall County Courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 40.9234455,
+   "lng": -98.3393776,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/551833518",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -310151,6 +310151,16 @@
    "lng": 117.9982066,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1598053492",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "依兰县人民法院",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 46.3224455,
+   "lng": 129.5674058,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1598536971",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -425554,6 +425564,16 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
+   "name": "Konsulat von Ungarn",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 53.6318977,
+   "lng": 11.422163,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14532542701",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
    "name": "باغ قلهک سفارت انگلستان",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -452664,7 +452684,7 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Посольство ФРГ",
+   "name": "Сафорати Ҷумҳурии Федеративии Олмон",
    "k": "dp",
    "type": "Embassy / consulate",
    "lat": 38.5809099,
@@ -469064,11 +469084,11 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Посольство исламской республики Иран",
+   "name": "Сафорати Ҷумҳурии Исломии Эрон",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 38.5824528,
-   "lng": 68.7500821,
+   "lat": 38.5824449,
+   "lng": 68.7500801,
    "country": "IR",
    "url": "https://www.openstreetmap.org/way/635171368",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -486077,8 +486097,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 46.7368089,
-   "lng": 29.9743366,
+   "lat": 46.7368393,
+   "lng": 29.9743517,
    "country": "",
    "url": "https://www.openstreetmap.org/node/255423732",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -486087,8 +486107,8 @@
    "name": "ПП \"Кучурган\"",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 46.737051,
-   "lng": 29.9758126,
+   "lat": 46.7369554,
+   "lng": 29.9758448,
    "country": "",
    "url": "https://www.openstreetmap.org/node/255424067",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -498147,18 +498167,8 @@
    "name": "Border / customs post",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 46.7371475,
-   "lng": 29.9745307,
-   "country": "",
-   "url": "https://www.openstreetmap.org/node/1682164826",
-   "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
-  },
-  {
-   "name": "Border / customs post",
-   "k": "bd",
-   "type": "Border / customs post",
-   "lat": 46.737499,
-   "lng": 29.9745334,
+   "lat": 46.7374131,
+   "lng": 29.974568,
    "country": "",
    "url": "https://www.openstreetmap.org/node/1682164834",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
@@ -502089,7 +502099,7 @@
    "type": "Border / customs post",
    "lat": 13.8946896,
    "lng": 99.0819825,
-   "country": "",
+   "country": "ไทย",
    "url": "https://www.openstreetmap.org/node/2064157008",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
@@ -540657,8 +540667,8 @@
    "name": "ПМР",
    "k": "bd",
    "type": "Border / customs post",
-   "lat": 46.7380299,
-   "lng": 29.9688978,
+   "lat": 46.7379509,
+   "lng": 29.9688777,
    "country": "",
    "url": "https://www.openstreetmap.org/node/7439554261",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
