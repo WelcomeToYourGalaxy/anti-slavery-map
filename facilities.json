@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T15:32:09.184595+00:00",
+ "generated": "2026-12-29T01:29:04.627755+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -163464,6 +163464,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 46.3623797,
+   "lng": -98.2915323,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/139119013",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Amtsgericht Steinfurt",
    "k": "ch",
    "type": "Courthouse",
@@ -269134,16 +269144,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Спасский районный суд",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 54.4177959,
-   "lng": 40.3671946,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/932844869",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "Juzgado de Paz",
    "k": "ch",
    "type": "Courthouse",
@@ -315967,8 +315967,8 @@
    "name": "Consulate General of the USA",
    "k": "dp",
    "type": "Embassy / consulate",
-   "lat": 45.5046474,
-   "lng": -73.5658213,
+   "lat": 45.5046387,
+   "lng": -73.5658144,
    "country": "US",
    "url": "https://www.openstreetmap.org/node/936010400",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
@@ -425551,6 +425551,16 @@
    "lng": 80.2702066,
    "country": "FR",
    "url": "https://www.openstreetmap.org/node/14527336376",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Consulat général de République Dominicaine",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 48.8744378,
+   "lng": 2.314615,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14528988284",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
@@ -555714,7 +555724,7 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Border / customs post",
+   "name": "Border Patrol Alamogordo 70 Interior Checkpoint",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 32.7655195,
