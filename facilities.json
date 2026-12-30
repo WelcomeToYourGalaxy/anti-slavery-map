@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T23:03:50.433631+00:00",
+ "generated": "2026-12-30T04:52:34.691373+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -311474,16 +311474,6 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
-   "name": "Russia",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 13.0321643,
-   "lng": 80.2462621,
-   "country": "RU",
-   "url": "https://www.openstreetmap.org/node/386002550",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
    "name": "Konsul Honorowy Republiki Federalnej Niemiec",
    "k": "dp",
    "type": "Embassy / consulate",
@@ -484984,6 +484974,26 @@
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
+   "name": "River House - Residency of the Consulate General of the United States of America in Chennai",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 13.0257375,
+   "lng": 80.2453989,
+   "country": "US",
+   "url": "https://www.openstreetmap.org/way/1598603477",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
+   "name": "Russian House - Residency of the Consulate General of the Russian Federation, Chennai",
+   "k": "dp",
+   "type": "Embassy / consulate",
+   "lat": 13.0322331,
+   "lng": 80.2464409,
+   "country": "RU",
+   "url": "https://www.openstreetmap.org/way/1598625022",
+   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
+  },
+  {
    "name": "МАПП Брусничное",
    "k": "bd",
    "type": "Border / customs post",
@@ -498409,7 +498419,7 @@
    "type": "Border / customs post",
    "lat": 14.3455875,
    "lng": 104.0583106,
-   "country": "",
+   "country": "ไทย",
    "url": "https://www.openstreetmap.org/node/1717690723",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
