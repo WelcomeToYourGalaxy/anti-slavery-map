@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T04:56:31.812646+00:00",
+ "generated": "2026-12-31T13:52:42.341051+00:00",
  "note": "Sector infrastructure at coordinate precision. NOT confirmed exploitation — sites in sectors where forced and child labour are documented to concentrate.",
  "projects": [
   {
@@ -46509,6 +46509,32 @@
    "type": "Brick kiln",
    "lat": 21.8635,
    "lng": 71.2148,
+   "precise": true,
+   "impact": 3,
+   "status": "Detected",
+   "state": "Indo-Gangetic Plain",
+   "url": "https://huggingface.co/datasets/SustainabilityLabIITGN/SentinelKilnDB",
+   "desc": "The position is the tile’s own reference point — the dataset records kilns as annotated boxes inside a satellite tile rather than as individual coordinates, so this locates them to within about a kilometre, not to a chimney. Detected from Sentinel-2 satellite imagery and hand-validated, from SentinelKilnDB — 62,671 kilns across the Indo-Gangetic Plain covering India, Pakistan, Bangladesh and Afghanistan. Brick kilns are the most consistently documented bonded-labour sector in South Asia: the mechanism is the peshgi advance, worked off across a whole family at a rate that never clears. <b>This is a site in a sector where forced or child labour is documented to concentrate. It is not evidence that this particular site uses it.</b>"
+  },
+  {
+   "name": "Brick kiln",
+   "source": "kilns",
+   "type": "Brick kiln",
+   "lat": 20.7871,
+   "lng": 73.4472,
+   "precise": true,
+   "impact": 3,
+   "status": "Detected",
+   "state": "Indo-Gangetic Plain",
+   "url": "https://huggingface.co/datasets/SustainabilityLabIITGN/SentinelKilnDB",
+   "desc": "The position is the tile’s own reference point — the dataset records kilns as annotated boxes inside a satellite tile rather than as individual coordinates, so this locates them to within about a kilometre, not to a chimney. Detected from Sentinel-2 satellite imagery and hand-validated, from SentinelKilnDB — 62,671 kilns across the Indo-Gangetic Plain covering India, Pakistan, Bangladesh and Afghanistan. Brick kilns are the most consistently documented bonded-labour sector in South Asia: the mechanism is the peshgi advance, worked off across a whole family at a rate that never clears. <b>This is a site in a sector where forced or child labour is documented to concentrate. It is not evidence that this particular site uses it.</b>"
+  },
+  {
+   "name": "Brick kiln",
+   "source": "kilns",
+   "type": "Brick kiln",
+   "lat": 20.8283,
+   "lng": 70.4795,
    "precise": true,
    "impact": 3,
    "status": "Detected",

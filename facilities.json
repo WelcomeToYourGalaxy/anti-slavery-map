@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T04:56:39.275779+00:00",
+ "generated": "2026-12-31T13:52:51.166940+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -180277,8 +180277,8 @@
    "name": "Welland County Courthouse",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 42.9926559,
-   "lng": -79.247945,
+   "lat": 42.9926568,
+   "lng": -79.2479295,
    "country": "",
    "url": "https://www.openstreetmap.org/way/222839846",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -187284,7 +187284,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "TAND Khu vực 12 - Thành phố Hồ Chí Minh",
+   "name": "Tòa án nhân dân khu vực 12 - Thành phố Hồ Chí Minh",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.4914736,
@@ -187534,7 +187534,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "TAND Thành phố Bà Rịa cũ",
+   "name": "Courthouse",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.4982744,
@@ -221684,11 +221684,11 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Quận 11",
+   "name": "Tòa án Nhân dân khu vực 3 - Thành phố Hồ Chí Minh (cơ sở 2)",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 10.7668877,
-   "lng": 106.6428609,
+   "lat": 10.7668501,
+   "lng": 106.6429136,
    "country": "",
    "url": "https://www.openstreetmap.org/way/457800077",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -230194,7 +230194,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân khu vực",
+   "name": "Tòa án Nhân dân khu vực 7 - Thành phố Hồ Chí Minh (cơ sở 2)",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.8663829,
@@ -232044,11 +232044,11 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Khu vực 6 - Thành phố Hồ Chí Minh",
+   "name": "Tòa án Nhân dân khu vực 6 - Thành phố Hồ Chí Minh",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 10.6746238,
-   "lng": 106.7341665,
+   "lat": 10.6746185,
+   "lng": 106.7341653,
    "country": "",
    "url": "https://www.openstreetmap.org/way/532651454",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -238544,6 +238544,16 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
+   "name": "Tòa án Nhân dân khu vực 14 - Thành phố Hồ Chí Minh",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 10.6513313,
+   "lng": 107.2461151,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/570283274",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
    "name": "Fórum da Comarca de Araranguá",
    "k": "ch",
    "type": "Courthouse",
@@ -240991,16 +241001,6 @@
    "lng": 36.8370946,
    "country": "",
    "url": "https://www.openstreetmap.org/way/594937373",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Tòa án Nhân dân thành phố Phú Mỹ",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 10.5831356,
-   "lng": 107.0532563,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/595098750",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -251414,11 +251414,11 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án nhân dân quận 8",
+   "name": "Tòa án nhân dân khu vực 10 - Thành phố Hồ Chí Minh (cơ sở 1)",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 10.7409727,
-   "lng": 106.6664086,
+   "lat": 10.7409411,
+   "lng": 106.666422,
    "country": "",
    "url": "https://www.openstreetmap.org/way/686564087",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -251464,7 +251464,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa Án Nhân Dân Quận 6",
+   "name": "Tòa án Nhân dân khu vực 3 - Thành phố Hồ Chí Minh (cơ sở 1)",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.7362935,
@@ -256864,7 +256864,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Toà án Nhân dân Huyện Cần Giờ",
+   "name": "Toà án Nhân dân khu vực 6 - Thành phố Hồ Chí Minh (cơ sở 2)",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.4127113,
@@ -259604,11 +259604,11 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Khu vực 11 - Thành phố Hồ Chí Minh",
+   "name": "Tòa án Nhân dân khu vực 11 - Thành phố Hồ Chí Minh",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 10.4031298,
-   "lng": 107.1433601,
+   "lat": 10.4031341,
+   "lng": 107.143321,
    "country": "",
    "url": "https://www.openstreetmap.org/way/790384333",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -260251,6 +260251,16 @@
    "lng": 12.5933255,
    "country": "",
    "url": "https://www.openstreetmap.org/way/799441265",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 10.5831267,
+   "lng": 107.0533607,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/799546443",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -264094,7 +264104,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Khu vực 10 - Thành phố Hồ Chí Minh",
+   "name": "Tòa án Nhân dân khu vực 10 - Thành phố Hồ Chí Minh",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.6897848,
@@ -270214,7 +270224,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Khu vực 7 - Thành phố Hồ Chí Minh",
+   "name": "Tòa án Nhân dân khu vực 7 - Thành phố Hồ Chí Minh",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.8338913,
@@ -276704,7 +276714,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Khu vực 4 - Thành phố Hồ Chí Minh",
+   "name": "Tòa án Nhân dân khu vực 4 - Thành phố Hồ Chí Minh",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.7713454,
@@ -283744,7 +283754,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân quận Tân Phú",
+   "name": "Tòa án Nhân dân khu vực 9 - Thành phố Hồ Chí Minh (cơ sở 1)",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.8136628,
@@ -283784,7 +283794,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "office_ Tòa án quân sự quân khu 7 stories 3",
+   "name": "Tòa án Quân sự Quân khu 7",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.780243,
@@ -284044,7 +284054,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Quận 7",
+   "name": "Tòa án Nhân dân khu vực 6 - Thành phố Hồ Chí Minh (cơ sở 1)",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.7328626,
@@ -287161,16 +287171,6 @@
    "lng": 73.4803629,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1201939563",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Cục Thi hành án Dân sự Tỉnh Bình Dương",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 11.0423591,
-   "lng": 106.660769,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1201959104",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -297774,16 +297774,6 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Khu vực 13 - Thành phố Hồ Chí Minh",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 10.4767381,
-   "lng": 107.2164802,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1348259477",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
    "name": "المحكمة القديمة",
    "k": "ch",
    "type": "Courthouse",
@@ -300251,16 +300241,6 @@
    "lng": 27.0486199,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1384320631",
-   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
-  },
-  {
-   "name": "Tòa án Nhân dân tỉnh BRVT (mới)",
-   "k": "ch",
-   "type": "Courthouse",
-   "lat": 10.4820616,
-   "lng": 107.1927824,
-   "country": "",
-   "url": "https://www.openstreetmap.org/way/1384554590",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -303364,7 +303344,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Khu vực 3 Thành phố Hồ Chí Minh",
+   "name": "Tòa án Nhân dân khu vực 3 - Thành phố Hồ Chí Minh",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.7542311,
@@ -307154,7 +307134,7 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Khu vực 8 - Thành phố Hồ Chí Minh",
+   "name": "Tòa án Nhân dân khu vực 8 - Thành phố Hồ Chí Minh",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.972709,
@@ -307304,17 +307284,17 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Khu vực 5 - Thành phố Hồ Chí Minh",
+   "name": "Tòa án Nhân dân khu vực 5 - Thành phố Hồ Chí Minh",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 10.8033195,
-   "lng": 106.7007888,
+   "lat": 10.8033043,
+   "lng": 106.7008079,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1544394456",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Tòa án Nhân dân Khu vực 9 - Thành phố Hồ Chí Minh",
+   "name": "Tòa án Nhân dân khu vực 9 - Thành phố Hồ Chí Minh",
    "k": "ch",
    "type": "Courthouse",
    "lat": 10.7273543,
@@ -310181,6 +310161,56 @@
    "lng": 118.0478362,
    "country": "",
    "url": "https://www.openstreetmap.org/way/1598870350",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Magistrates Office Warden",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -27.8578343,
+   "lng": 28.9635124,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1598887874",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Tòa án nhân dân Thành phố Hồ Chí Minh - Cơ sở 1",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 10.4820883,
+   "lng": 107.1927491,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1598887999",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Tòa án nhân dân Thành phố Hồ Chí Minh - Cơ sở 2",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 11.0426521,
+   "lng": 106.6619374,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1598888005",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Tòa án nhân dân khu vực 13 - Thành phố Hồ Chí Minh",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 10.4766871,
+   "lng": 107.2165646,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1598893829",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Tòa án Nhân dân khu vực 4 - Thành phố Hồ Chí Minh (cơ sở 1)",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 10.7857824,
+   "lng": 106.6552244,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/1598893832",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
