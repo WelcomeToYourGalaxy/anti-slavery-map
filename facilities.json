@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:52:51.166940+00:00",
+ "generated": "2026-12-31T23:08:36.356238+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -111137,8 +111137,8 @@
    "name": "Esperance Courthouse",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -33.863289,
-   "lng": 121.8913161,
+   "lat": -33.8632042,
+   "lng": 121.8913024,
    "country": "",
    "url": "https://www.openstreetmap.org/node/10656699109",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -140141,6 +140141,16 @@
    "lng": -82.8886102,
    "country": "",
    "url": "https://www.openstreetmap.org/node/14535243601",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Mardo Macaulay",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": -17.8995233,
+   "lng": 31.040268,
+   "country": "",
+   "url": "https://www.openstreetmap.org/node/14537337401",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -426901,16 +426911,6 @@
    "lng": 37.5920277,
    "country": "TR",
    "url": "https://www.openstreetmap.org/way/32045650",
-   "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
-  },
-  {
-   "name": "Официальная резиденция Посла Республики Куба",
-   "k": "dp",
-   "type": "Embassy / consulate",
-   "lat": 55.7620101,
-   "lng": 37.5912131,
-   "country": "CU",
-   "url": "https://www.openstreetmap.org/way/32066738",
    "desc": "Embassy or consulate — the sending country's presence in the destination country. For a migrant worker whose passport is held by an employer or agent, the consulate is often the only body that can issue replacement documents or arrange repatriation, and it can do so without the employer's consent. Several also run their own welfare funds for nationals abroad."
   },
   {
