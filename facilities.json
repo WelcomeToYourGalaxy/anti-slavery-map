@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:29:56.707020+00:00",
+ "generated": "2027-01-01T23:15:54.248773+00:00",
  "source": "OpenStreetMap via Overpass",
  "note": "Courthouses, consulates and border posts. Each has a function relevant to this subject at every instance, which is why all of them are plotted.",
  "facilities": [
@@ -32764,11 +32764,11 @@
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
-   "name": "Landgericht",
+   "name": "Landgericht Amberg",
    "k": "ch",
    "type": "Courthouse",
-   "lat": 49.4442586,
-   "lng": 11.8560703,
+   "lat": 49.444239,
+   "lng": 11.8559602,
    "country": "",
    "url": "https://www.openstreetmap.org/node/2864403192",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
@@ -95247,7 +95247,7 @@
    "name": "Defensoría General de Tribunales",
    "k": "ch",
    "type": "Courthouse",
-   "lat": -29.2330567,
+   "lat": -29.2331316,
    "lng": -61.7719975,
    "country": "",
    "url": "https://www.openstreetmap.org/node/7884635336",
@@ -225911,6 +225911,16 @@
    "lng": 7.1013098,
    "country": "",
    "url": "https://www.openstreetmap.org/way/482029622",
+   "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
+  },
+  {
+   "name": "Courthouse",
+   "k": "ch",
+   "type": "Courthouse",
+   "lat": 41.1295022,
+   "lng": 14.7869341,
+   "country": "",
+   "url": "https://www.openstreetmap.org/way/482219272",
    "desc": "Courthouse. Where prosecutions for trafficking and forced labour are heard, where wage and damages claims are filed, and where judgments are collected — the physical venue for the courts lens. Check which court has jurisdiction before travelling: labour claims and criminal trafficking cases are often heard in different buildings."
   },
   {
@@ -548564,12 +548574,12 @@
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
   {
-   "name": "Thai border control",
+   "name": "ด่านพรมแดนภูดู่",
    "k": "bd",
    "type": "Border / customs post",
    "lat": 18.1034689,
    "lng": 101.1598178,
-   "country": "",
+   "country": "ไทย",
    "url": "https://www.openstreetmap.org/node/9526212189",
    "desc": "Border or customs post. Where import bans are actually enforced and goods detained, and a named point on many documented corridors. The customs authority here is the body that acts on a withhold release order or an equivalent measure."
   },
